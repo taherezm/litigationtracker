@@ -2,6 +2,87 @@
   {
     "case_id": "umg-recordings-inc-v-suno-inc",
     "case_name": "UMG Recordings, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-30",
+    "summary": "Sony Music Entertainment, through attorney Mariah Rivera, filed a statement taking a mixed position on Suno's motion to seal court records, partially supporting and partially opposing the request, along with two supporting affidavits and a redacted deposition transcript.",
+    "significance": "minor_update",
+    "entry_number": "44",
+    "logged_at": "2026-12-01T03:55:46Z"
+  },
+  {
+    "case_id": "eight-mile-style-llc-v-suno-inc",
+    "case_name": "Eight MIle Style LLC v. Suno, Inc.",
+    "entry_date": "2026-11-30",
+    "summary": "The court granted a motion allowing attorney Andrew Hunt Davis to appear in this case on a pro hac vice basis, permitting him to practice before this court even though he is not a member of the Northern District of California bar.",
+    "significance": "minor_update",
+    "entry_number": "25",
+    "logged_at": "2026-12-01T03:55:46Z"
+  },
+  {
+    "case_id": "eight-mile-style-llc-v-suno-inc",
+    "case_name": "Eight MIle Style LLC v. Suno, Inc.",
+    "entry_date": "2026-11-30",
+    "summary": "The court granted a motion allowing attorney Arminda B. Bepko to appear in this case on a pro hac vice basis, permitting her to represent a party before the court despite not being a member of the local bar.",
+    "significance": "minor_update",
+    "entry_number": "24",
+    "logged_at": "2026-12-01T03:55:46Z"
+  },
+  {
+    "case_id": "eight-mile-style-llc-v-suno-inc",
+    "case_name": "Eight MIle Style LLC v. Suno, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "The court reassigned this case from Judge Beth Labson Freeman to Judge Rita F. Lin, effective November 25, 2026. All previously scheduled hearing and trial dates are vacated and must be renoticed before Judge Lin, though existing briefing schedules and other deadlines—such as ADR compliance and discovery cutoff—remain in place.",
+    "significance": "minor_update",
+    "entry_number": "23",
+    "logged_at": "2026-12-01T03:55:46Z"
+  },
+  {
+    "case_id": "eight-mile-style-llc-v-suno-inc",
+    "case_name": "Eight MIle Style LLC v. Suno, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "The court's clerk issued a notice that this case has been reassigned to Judge Rita F. Lin, who has scheduled an Initial Case Management Conference via Zoom videoconference for January 13, 2027, with a Case Management Statement due by January 6, 2027.",
+    "significance": "minor_update",
+    "entry_number": "22",
+    "logged_at": "2026-12-01T03:55:46Z"
+  },
+  {
+    "case_id": "eight-mile-style-llc-v-suno-inc",
+    "case_name": "Eight MIle Style LLC v. Suno, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "Judge Rita F. Lin issued an order on November 25, 2026, finding that four cases—including this one—are related and should be treated as such by the court.",
+    "significance": "minor_update",
+    "entry_number": "21",
+    "logged_at": "2026-12-01T03:55:46Z"
+  },
+  {
+    "case_id": "eight-mile-style-llc-v-suno-inc",
+    "case_name": "Eight MIle Style LLC v. Suno, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "Suno, Inc. filed a motion requesting permission for an out-of-state attorney, Arminda Bepko, to appear in this case on its behalf, along with a certificate of good standing and the required $328 filing fee.",
+    "significance": "minor_update",
+    "entry_number": "20",
+    "logged_at": "2026-12-01T03:55:46Z"
+  },
+  {
+    "case_id": "flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc",
+    "case_name": "Flinn Artificial Intelligence (AI) Technologies, LLC v. Anthropic , PBC",
+    "entry_date": "2026-11-30",
+    "summary": "The court ordered an extension of time, granting a stipulation to allow all defendants to respond to the complaint until January 19, 2027. Judge Gregory B. Williams signed the order on November 30, 2026.",
+    "significance": "minor_update",
+    "entry_number": "487186610",
+    "logged_at": "2026-12-01T03:55:46Z"
+  },
+  {
+    "case_id": "flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc",
+    "case_name": "Flinn Artificial Intelligence (AI) Technologies, LLC v. Anthropic , PBC",
+    "entry_date": "2026-11-27",
+    "summary": "Both parties filed a stipulation asking the court to extend Anthropic's deadline to respond to the complaint to January 19, 2027.",
+    "significance": "minor_update",
+    "entry_number": "10",
+    "logged_at": "2026-12-01T03:55:46Z"
+  },
+  {
+    "case_id": "umg-recordings-inc-v-suno-inc",
+    "case_name": "UMG Recordings, Inc. v. Suno, Inc.",
     "entry_date": "2026-11-25",
     "summary": "Suno, Inc. filed a declaration by attorney Brittany N. Lovejoy, along with six exhibits, in support of its reply memorandum seeking a stay of proceedings. The declaration accompanies Suno's earlier reply brief in support of its motion to stay.",
     "significance": "minor_update",
