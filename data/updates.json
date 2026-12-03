@@ -1,5 +1,50 @@
 [
   {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-12-02",
+    "summary": "The court rescheduled the hearing on Anthropic's pending motions to dismiss and to stay, moving the start time from 10:00 AM to 2:30 PM on December 17, 2026, in Courtroom 8 before Judge P. Casey Pitts in San Jose. No substantive rulings were issued; this is an administrative time change only.",
+    "significance": "minor_update",
+    "entry_number": "74",
+    "logged_at": "2026-12-03T15:55:00Z"
+  },
+  {
+    "case_id": "sony-music-entertainment-v-uncharted-labs-inc-d-b-a-udio-com",
+    "case_name": "Sony Music Entertainment v. Uncharted Labs, Inc. d/b/a Udio.com",
+    "entry_date": "2026-11-30",
+    "summary": "The court reassigned the case to Judge Jeannette A. Vargas and ordered both parties to file a joint status letter on the docket within two weeks. All previously set orders, dates, and deadlines remain in effect unless the court directs otherwise.",
+    "significance": "minor_update",
+    "entry_number": "28",
+    "logged_at": "2026-12-03T15:55:00Z"
+  },
+  {
+    "case_id": "sony-music-publishing-us-llc-v-anthropic-pbc",
+    "case_name": "Sony Music Publishing (US) LLC v. Anthropic PBC",
+    "entry_date": "2026-12-02",
+    "summary": "Both parties filed a Joint Case Management Statement on December 2, 2026, submitted through Anthropic's counsel, providing the court with a status update on the case. This is a routine administrative filing used to inform the court of the case's progress and any pending issues.",
+    "significance": "minor_update",
+    "entry_number": "55",
+    "logged_at": "2026-12-03T15:55:00Z"
+  },
+  {
+    "case_id": "sony-music-publishing-us-llc-v-anthropic-pbc",
+    "case_name": "Sony Music Publishing (US) LLC v. Anthropic PBC",
+    "entry_date": "2026-11-30",
+    "summary": "Robin C. Burrell filed a notice updating her address of record with the court on November 30, 2026. This is an administrative filing with no effect on the substance of the case.",
+    "significance": "minor_update",
+    "entry_number": "54",
+    "logged_at": "2026-12-03T15:55:00Z"
+  },
+  {
+    "case_id": "eight-mile-style-llc-v-suno-inc",
+    "case_name": "Eight MIle Style LLC v. Suno, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "Plaintiffs Eight Mile Style, LLC and Martin Affiliated LLC filed a motion seeking court permission to allow attorney David M. Niemierzycki to appear in this case on a pro hac vice basis, paying the required $350 filing fee.",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2026-12-03T15:55:00Z"
+  },
+  {
     "case_id": "reservoir-media-management-inc-v-suno-inc",
     "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
     "entry_date": "2026-11-30",
