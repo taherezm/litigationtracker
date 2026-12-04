@@ -1,5 +1,113 @@
 [
   {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-12-01",
+    "summary": "The court's clerk scheduled a videoconference hearing before Magistrate Judge Thomas S. Hixson on December 7, 2026 at 11:00 AM to address the filing at ECF 69. The hearing will be held via Zoom and is open to counsel, the public, and media, though recording or rebroadcasting is prohibited.",
+    "significance": "minor_update",
+    "entry_number": "76",
+    "logged_at": "2026-12-04T21:30:15Z"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "Plaintiffs Reservoir Media Management, Inc. , Reservoir Media Management (UK) Limited, and Shapiro, Bernstein & Co. Limited filed a motion seeking court permission for attorney David M. Niemierzycki to appear in this case on their behalf, accompanied by a $350 filing fee.",
+    "significance": "minor_update",
+    "entry_number": "30",
+    "logged_at": "2026-12-04T21:30:15Z"
+  },
+  {
+    "case_id": "daily-news-lp-v-brave-software-inc",
+    "case_name": "Daily News LP v. Brave Software, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "The Clerk's Office reviewed a pro hac vice motion seeking to admit attorney Mary L. Mullins to appear in this case and found no deficiencies in the filing. A $200 filing fee was submitted with the motion, which is now cleared for further processing.",
+    "significance": "minor_update",
+    "entry_number": "487797535",
+    "logged_at": "2026-12-04T21:30:15Z"
+  },
+  {
+    "case_id": "daily-news-lp-v-brave-software-inc",
+    "case_name": "Daily News LP v. Brave Software, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "The Clerk's Office issued a notice that the previously filed motion for attorney Robert P. Parker to appear as pro hac vice counsel is deficient and must be re-filed, because the Certificate of Good Standing from the Supreme Court of the District of Columbia has expired; the re-filed motion must include a valid Certificate of Good Standing issued within the past 30 days, along with a correct signed PDF, properly identified filer, and a proposed order.",
+    "significance": "minor_update",
+    "entry_number": "487797534",
+    "logged_at": "2026-12-04T21:30:15Z"
+  },
+  {
+    "case_id": "daily-news-lp-v-brave-software-inc",
+    "case_name": "Daily News LP v. Brave Software, Inc.",
+    "entry_date": "2026-12-03",
+    "summary": "The court granted a motion allowing attorney Mary L. Mullins to appear as outside counsel in this case, with Judge Lewis A. Kaplan signing the order on December 3, 2026.",
+    "significance": "minor_update",
+    "entry_number": "22",
+    "logged_at": "2026-12-04T21:30:15Z"
+  },
+  {
+    "case_id": "daily-news-lp-v-brave-software-inc",
+    "case_name": "Daily News LP v. Brave Software, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "Plaintiffs Chicago Tribune Company, LLC, Daily News, LP, and Orlando Sentinel Communications Company, LLC filed a motion to admit attorney Robert P. Parker pro hac vice, paying the $200 filing fee, but the submission was flagged as deficient due to a filer error and is pending review by the Clerk's Office.",
+    "significance": "minor_update",
+    "entry_number": "21",
+    "logged_at": "2026-12-04T21:30:15Z"
+  },
+  {
+    "case_id": "daily-news-lp-v-brave-software-inc",
+    "case_name": "Daily News LP v. Brave Software, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "Plaintiffs Chicago Tribune Company, LLC, Daily News, LP, and Orlando Sentinel Communications Company, LLC moved to admit attorney Mary L. Mullins to represent them in this case on a pro hac vice basis, paying the required $200 filing fee and submitting supporting documents for Clerk's Office review.",
+    "significance": "minor_update",
+    "entry_number": "20",
+    "logged_at": "2026-12-04T21:30:15Z"
+  },
+  {
+    "case_id": "the-new-york-times-co-v-brave-software-inc",
+    "case_name": "The New York Times Co. v. Brave Software, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "The Clerk's Office issued a notice that attorney Robert P. Parker's motion to appear pro hac vice (Document No. 24) was deficient because his Certificate of Good Standing from the Supreme Court of the District of Columbia had expired. The filing must be re-submitted with a valid Certificate of Good Standing issued within the past 30 days, along with the correct signed PDF, properly identified filers, and a proposed order.",
+    "significance": "minor_update",
+    "entry_number": "487740384",
+    "logged_at": "2026-12-04T21:30:15Z"
+  },
+  {
+    "case_id": "the-new-york-times-co-v-brave-software-inc",
+    "case_name": "The New York Times Co. v. Brave Software, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "The Clerk's Office reviewed a pro hac vice motion seeking to admit attorney Mary L. Mullins to appear in this case, finding no deficiencies in the submission. A $200 filing fee was paid in connection with the motion, which remains pending.",
+    "significance": "minor_update",
+    "entry_number": "487740383",
+    "logged_at": "2026-12-04T21:30:15Z"
+  },
+  {
+    "case_id": "the-new-york-times-co-v-brave-software-inc",
+    "case_name": "The New York Times Co. v. Brave Software, Inc.",
+    "entry_date": "2026-12-03",
+    "summary": "The court granted a motion allowing attorney Mary L. Mullins to appear pro hac vice, permitting her to participate in this case before the Southern District of New York despite not being a member of that court's bar. Judge Lewis A. Kaplan signed the order on December 3, 2026.",
+    "significance": "minor_update",
+    "entry_number": "25",
+    "logged_at": "2026-12-04T21:30:15Z"
+  },
+  {
+    "case_id": "the-new-york-times-co-v-brave-software-inc",
+    "case_name": "The New York Times Co. v. Brave Software, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "Plaintiff The New York Times Company moved to admit attorney Robert P. Parker pro hac vice, paying the $200 filing fee and submitting supporting documents including a declaration and proposed order for the court's review.",
+    "significance": "minor_update",
+    "entry_number": "24",
+    "logged_at": "2026-12-04T21:30:15Z"
+  },
+  {
+    "case_id": "the-new-york-times-co-v-brave-software-inc",
+    "case_name": "The New York Times Co. v. Brave Software, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "Plaintiff The New York Times Company filed a motion to admit attorney Mary L. Mullins to practice before this court on a pro hac vice basis, paying the required $200 filing fee. The motion and supporting documents, including Mullins's declaration and a proposed admission order, are pending review by the Clerk's Office.",
+    "significance": "minor_update",
+    "entry_number": "23",
+    "logged_at": "2026-12-04T21:30:15Z"
+  },
+  {
     "case_id": "shakespeare-v-anthropic-pbc",
     "case_name": "Shakespeare v. Anthropic PBC",
     "entry_date": "2026-12-02",
