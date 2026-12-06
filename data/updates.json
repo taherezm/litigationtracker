@@ -1,5 +1,23 @@
 [
   {
+    "case_id": "eight-mile-style-llc-v-suno-inc",
+    "case_name": "Eight MIle Style LLC v. Suno, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "The court granted a motion allowing attorney David M. Niemierzycki to appear in this case on a pro hac vice basis, permitting him to practice before this court even though he is not a member of its bar.",
+    "significance": "minor_update",
+    "entry_number": "27",
+    "logged_at": "2026-12-06T21:20:21Z"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-12-04",
+    "summary": "Magistrate Judge Alex G. Tse issued an order resolving True Footage's motion to dismiss (Docket No. 22) on December 4, 2026. The docket entry does not specify whether the motion was granted or denied, so the outcome remains unclear from this entry alone.",
+    "significance": "significant_ruling",
+    "entry_number": "56",
+    "logged_at": "2026-12-06T21:20:21Z"
+  },
+  {
     "case_id": "ted-entertainment-inc-v-apple-inc",
     "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
     "entry_date": "2026-12-01",
