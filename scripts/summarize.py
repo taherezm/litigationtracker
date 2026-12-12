@@ -18,8 +18,9 @@ from dotenv import load_dotenv
 
 try:
     from scripts.case_intelligence import refresh_all_case_intelligence
-    from scripts import evidence
+    from scripts import briefs, evidence
 except ModuleNotFoundError:  # pragma: no cover - supports direct script execution.
+    import briefs
     import evidence
     from case_intelligence import refresh_all_case_intelligence  # type: ignore
 
@@ -295,27 +296,6 @@ def remove_deferred_entries(
     ]
 
 
-def update_matching_updates(
-    updates: list[dict[str, Any]],
-    case: dict[str, Any],
-    entry: dict[str, Any],
-    summary: str,
-    significance: str,
-) -> None:
-    case_id = clean_text(case.get("id"))
-    entry_number = clean_text(entry.get("entry_number"))
-    entry_date = clean_text(entry.get("date"))
-    for update in updates:
-        if clean_text(update.get("case_id")) != case_id:
-            continue
-        if clean_text(update.get("entry_number")) != entry_number:
-            continue
-        if entry_date and clean_text(update.get("entry_date")) != entry_date:
-            continue
-        update["summary"] = summary
-        update["significance"] = significance
-
-
 def main() -> None:
     load_dotenv()
     cases = load_json(CASES_PATH, [])
@@ -343,7 +323,7 @@ def main() -> None:
     generated = 0
     today = utc_now().date().isoformat()
     if pending:
-        needs_anthropic = any(clean_text(entry.get("raw_text")) for _, entry in pending)
+        needs_anthropic = any(evidence.event_type(e) not in evidence.ROUTINE for _, e in pending)
         api_key = (os.environ.get("ANTHROPIC_API_KEY") or "").strip() if needs_anthropic else ""
         if needs_anthropic and not api_key:
             raise SystemExit("Missing required environment variable: ANTHROPIC_API_KEY")
@@ -359,7 +339,6 @@ def main() -> None:
 
             entry["summary"] = summary
             entry["significance"] = significance
-            update_matching_updates(updates, case, entry, summary, significance)
 
             entry["summary_method"] = result["summary_method"]
             if result.get("sources"):
@@ -373,6 +352,8 @@ def main() -> None:
     if deferred_pending:
         updates = remove_deferred_entries(cases, updates, deferred_pending)
         rollback_case_checkpoints(deferred_pending)
+        for case, _ in deferred_pending:
+            case["docket_backlog"] = True
         last_run["docket_update_complete"] = False
         last_run["docket_entry_cap_reached"] = True
         last_run["summaries_deferred"] = non_negative_int(last_run.get("summaries_deferred")) + len(
@@ -389,6 +370,7 @@ def main() -> None:
     if docket_floor:
         last_run["docket_last_run_date"] = docket_floor
 
+    briefs.refresh_history(cases, updates)
     refresh_all_case_intelligence(cases, updates)
 
     last_run["summaries_generated"] = generated

@@ -1,0 +1,1582 @@
+{
+  "73020880": {
+    "focus": "32",
+    "refs": [
+      "32",
+      "29"
+    ],
+    "through": "2026-08-26",
+    "digest": "4fe7392863fb022003cbd3a27b86321c80d4c686dd0b5b807fb2a2ee04468295",
+    "label": "Dismissal motion granted",
+    "stage": "significant_ruling",
+    "development": "Judge Breyer granted motion 21 to dismiss Beaulier’s complaint against Meta after Beaulier opposed it.",
+    "effect": "The order records a decision on the motion. The docket line does not describe a settlement.",
+    "limit": "The motion and full order are needed to identify the affected claims and whether Beaulier can amend."
+  },
+  "73359710": {
+    "focus": "53",
+    "refs": [
+      "53",
+      "47",
+      "48"
+    ],
+    "through": "2026-10-26",
+    "digest": "432e0b1264f55555f6805719c5ec4773148ea6878aa5bc6eddb4b842fa13f23f",
+    "label": "Discovery",
+    "stage": "discovery",
+    "development": "After signing orders on electronic evidence and confidentiality, Judge Corley scheduled an informal discovery hearing in Tanzer v. Adobe.",
+    "effect": "The orders govern how the parties handle evidence during the case.",
+    "limit": "The notice supplies a hearing date. It does not say what happened at the hearing."
+  },
+  "73352930": {
+    "focus": "34",
+    "refs": [
+      "34",
+      "13",
+      "16"
+    ],
+    "through": "2026-09-23",
+    "digest": "04386157d271203c96aafc37b0ffa54122f7ebade10f7644f506ba2ec6384af3",
+    "label": "Dismissal notice",
+    "stage": "motion_practice",
+    "development": "Kimberly Kay Hoang filed a voluntary dismissal notice in Kwon v. Anthropic. The earlier stay had a time limit.",
+    "effect": "The June order paused the case until a ruling by Judge Pitts or 60 days, whichever came first. A separate order addressed deadlines.",
+    "limit": "The September notice names Hoang. Its docket line does not establish a dismissal of every plaintiff’s claims or a settlement."
+  },
+  "73034151": {
+    "focus": "47",
+    "refs": [
+      "47",
+      "38"
+    ],
+    "through": "2026-10-02",
+    "digest": "fa60e5ee7f0b7f4254816b6a55536c2376d4e345c091cbf164c039b6cbe4f905",
+    "label": "Dismissal motion granted",
+    "stage": "significant_ruling",
+    "development": "Judge Freeman granted motion 30 to dismiss in Beaulier v. Roblox. Beaulier had opposed the motion.",
+    "effect": "The order resolves the dismissal request. The docket line does not describe a settlement.",
+    "limit": "The entry omits the court’s reasons, the scope of dismissal and whether an amended complaint is permitted."
+  },
+  "73043521": {
+    "focus": "30",
+    "refs": [
+      "30",
+      "20",
+      "21",
+      "24",
+      "26"
+    ],
+    "through": "2026-09-01",
+    "digest": "96941a8309565f5a91bee8db12f47915d99f8c4e16f3e244c7fb4694be95c430",
+    "label": "Two separate motions",
+    "stage": "motion_to_dismiss",
+    "development": "NVIDIA asked to dismiss the complaint and separately to pause discovery. Beaulier opposed both requests. The clerk reset the hearing.",
+    "effect": "The judge could address evidence gathering separately from whether the pleading is sufficient.",
+    "limit": "The hearing notice supplies no ruling on either motion."
+  },
+  "73061569": {
+    "focus": "23",
+    "refs": [
+      "23",
+      "21"
+    ],
+    "through": "2026-08-25",
+    "digest": "29d7f92fcdfbc9bc03ddc60e7ac36fba2aeb88abb0f1f5f8b03cf44a78021679",
+    "label": "Dismissal briefing",
+    "stage": "motion_to_dismiss",
+    "development": "Beaulier responded to Microsoft’s motion to dismiss. Microsoft had also requested oral argument.",
+    "effect": "The response puts the plaintiff’s position before the judge.",
+    "limit": "The available entries do not give the grounds for the motion or a decision on it."
+  },
+  "73145933": {
+    "focus": "61",
+    "refs": [
+      "61",
+      "35",
+      "46",
+      "57",
+      "62"
+    ],
+    "through": "2026-12-01",
+    "digest": "fb34163b52938358c5c1111016d9178ec148162cecb8ddaacba253429d1c2d4b",
+    "label": "Dismissal denied",
+    "stage": "significant_ruling",
+    "development": "Judge Richard Seeborg denied Apple’s motion to dismiss the amended complaint after the plaintiffs opposed it and the judge heard argument on October 1.",
+    "effect": "The amended complaint cleared this challenge. Apple later filed a stipulation seeking more time to answer.",
+    "limit": "The docket line gives no reason for the denial and establishes no finding of infringement. The stipulation alone does not confirm a new deadline.",
+    "issue_refs": [
+      "28",
+      "35",
+      "61"
+    ],
+    "issue": "Which challenge did the court decide? The order identifies motion 35 against the amended complaint, separate from Apple’s earlier motion 28."
+  },
+  "72505713": {
+    "focus": "177",
+    "refs": [
+      "177",
+      "179",
+      "150"
+    ],
+    "through": "2026-11-19",
+    "digest": "6e71cebfa17c76b062e468082ee8ae320d885be3af7a2778d1da8415450cd3cc",
+    "label": "Expert discovery",
+    "stage": "discovery",
+    "development": "Judge Chhabria approved an expert discovery stipulation covering three cases. Meta separately filed proposed dates for expert depositions.",
+    "effect": "The order concerns the exchange of expert evidence. The earlier multi-case conference entry discusses different requests in different actions.",
+    "limit": "A schedule in a related case does not establish closure here. The proposed deposition dates require separate confirmation.",
+    "issue_refs": [
+      "63",
+      "177"
+    ],
+    "issue": "The amended complaint names Meta. The later order covers expert discovery across several cases."
+  },
+  "73339887": {
+    "focus": "34",
+    "refs": [
+      "34",
+      "12",
+      "24"
+    ],
+    "through": "2026-09-14",
+    "digest": "c46fd8ae5ad63b9f05e6f886af2201d9556d4010acc9513cb161391de1459ba5",
+    "label": "Stay and scheduling",
+    "stage": "stayed",
+    "development": "In Cruz, the court approved a pause in deadlines and proceedings. Judge Pitts later ordered consolidated briefing and signed a case management order.",
+    "effect": "The court continued to manage related briefing after the stay order.",
+    "limit": "The short case management entry does not say which activities remained paused."
+  },
+  "73294478": {
+    "focus": "33",
+    "refs": [
+      "33",
+      "22"
+    ],
+    "through": "2026-09-17",
+    "digest": "c3819fcd94e3e06e97a1b5bd37f9b5b1485fa35f5f6b6a68631a587596c1dfc3",
+    "label": "Stay and scheduling",
+    "stage": "stayed",
+    "development": "The court stayed Cognella’s action and directed the parties to propose how to resume after a severance ruling. Judge Pitts later ordered consolidated briefing.",
+    "effect": "The severance question concerns which claims or parties should proceed separately.",
+    "limit": "The scheduling entry does not say whether the stay ended or how severance was decided."
+  },
+  "73391100": {
+    "focus": "23",
+    "refs": [
+      "23"
+    ],
+    "through": "2026-05-26",
+    "digest": "6f2b13a1ab6561f6c945814ee17c028f48e62ded628ae8b6acf126d80741c4ec",
+    "label": "Transfer received",
+    "stage": "service_or_initial_admin",
+    "development": "The Southern District of New York received Gardner’s case against Runway AI from the Central District of California.",
+    "effect": "The transfer changes the court handling the dispute.",
+    "limit": "The transfer entry does not describe the claims or any decision on them."
+  },
+  "73314131": {
+    "focus": "16",
+    "refs": [
+      "16"
+    ],
+    "through": "2026-06-26",
+    "digest": "569d6482a4ec11365df98b5dd79da7e3558407b5863347f49b13c07f148daa47",
+    "label": "Stay proposed",
+    "stage": "motion_practice",
+    "development": "Chicken Soup for the Soul filed a stipulation with a proposed order to pause deadlines and proceedings against Anthropic.",
+    "effect": "The filing presents an agreed request for a pause.",
+    "limit": "The stored entry does not include a signed order granting a stay."
+  },
+  "72344359": {
+    "focus": "23",
+    "refs": [
+      "23"
+    ],
+    "through": "2026-06-09",
+    "digest": "798e7586e70c15c6938351aab2e2c373a6bbf4c62a63972a41870f752c710a34",
+    "label": "Consolidation ordered",
+    "stage": "motion_practice",
+    "development": "Judge Kaplan granted a consolidation request in the group of Runway AI cases that includes Businessing.",
+    "effect": "The court can coordinate work across the associated dockets.",
+    "limit": "The entry does not identify the scope of consolidation or resolve any claim."
+  },
+  "73328849": {
+    "focus": "18",
+    "refs": [
+      "18",
+      "17"
+    ],
+    "through": "2026-06-16",
+    "digest": "ca7e0f5efc8b477f3a6896bfdcbb6e1278af184046ede67a08ac11eb850380d6",
+    "label": "Pleading schedule",
+    "stage": "motion_practice",
+    "development": "Judge Castel granted Suno’s extension request and approved a schedule for a second amended complaint and an answer.",
+    "effect": "The parties have a framework for revising and responding to the pleading.",
+    "limit": "The schedule does not confirm that either filing was made."
+  },
+  "73294740": {
+    "focus": "101",
+    "refs": [
+      "101"
+    ],
+    "through": "2026-09-25",
+    "digest": "ccb1f31ce4157751a5153155d786b61d4389fb23111c171b71ba6502ea91e929",
+    "label": "Transfer ordered",
+    "stage": "significant_ruling",
+    "development": "Judge Castel granted Meta’s and Mark Zuckerberg’s requests to move the Elsevier action to the Northern District of California.",
+    "effect": "The judge directed the New York clerk to transfer the action and close that docket administratively. The dispute can continue in California.",
+    "limit": "Check the receiving docket for later filings and decisions. The transfer does not resolve the claims."
+  },
+  "73284844": {
+    "focus": "104",
+    "refs": [
+      "104"
+    ],
+    "through": "2026-10-30",
+    "digest": "2db6207052e8eec8ed4a7d9c16e5e05a13dd7c790dc1cd4403ecc461950d555a",
+    "label": "Stay under consideration",
+    "stage": "motion_practice",
+    "development": "Judge Stein asked the Carreyrou plaintiffs to explain why their case should proceed while other cases in the same litigation await summary judgment rulings.",
+    "effect": "The court sought the parties’ views before deciding whether to pause this case.",
+    "limit": "The order to show cause does not itself impose a stay. Later coordinated filings can concern several different actions."
+  },
+  "73145732": {
+    "focus": "48",
+    "refs": [
+      "48"
+    ],
+    "through": "2026-10-28",
+    "digest": "a3080774ee78a23ea43cbbe1ac4afa5641092779d4bf0ca2ec765f0e860fd367",
+    "label": "Dismissal notice",
+    "stage": "motion_practice",
+    "development": "Ted Entertainment filed a notice of voluntary dismissal in its OpenAI case.",
+    "effect": "The docket attributes this step to Ted Entertainment. The filing is separate from the case against Apple.",
+    "limit": "The entry does not identify a settlement, the full scope of dismissal or whether claims could be brought again."
+  },
+  "73243293": {
+    "focus": "40",
+    "refs": [
+      "40"
+    ],
+    "through": "2026-11-06",
+    "digest": "843c9bdc1144c0dcdf7ca0ed0614e712a0fa4793659edf07607674d0d4131aa6",
+    "label": "Related-case referral",
+    "stage": "service_or_initial_admin",
+    "development": "Judge Breyer referred the SEIU pension plan’s case against Adobe for a related-case determination.",
+    "effect": "The referral asks whether the cases should be handled together.",
+    "limit": "The referral does not establish consolidation or resolve the plan’s allegations."
+  },
+  "72492986": {
+    "focus": "29",
+    "refs": [
+      "29"
+    ],
+    "through": "2026-10-30",
+    "digest": "6e3aee31f78a2c236c0d97704d8ce75734f5a7420e82304529af4f68a76b28ca",
+    "label": "Stay ordered",
+    "stage": "stayed",
+    "development": "Judge Stein stayed proceedings and deadlines in the Encyclopaedia Britannica action pending summary judgment rulings in other cases in the multidistrict litigation.",
+    "effect": "The parties must report back after those rulings and propose how the Encyclopaedia Britannica case should proceed.",
+    "limit": "A decision elsewhere could shape the next steps. This entry does not resolve this action or confirm when it resumed."
+  },
+  "72384605": {
+    "focus": "30",
+    "refs": [
+      "30"
+    ],
+    "through": "2026-10-26",
+    "digest": "5632a9e3ae852bcdc8b0bbc13edb67372a4060d48ae5dfa77c0a58da0b860e35",
+    "label": "Stay ordered",
+    "stage": "stayed",
+    "development": "Judge Stein stayed proceedings and deadlines in the Gracenote action pending summary judgment rulings in other cases in the multidistrict litigation.",
+    "effect": "The parties must report back after those rulings and propose how the Gracenote case should proceed.",
+    "limit": "A decision elsewhere could shape the next steps. This entry does not resolve this action or confirm when it resumed."
+  },
+  "74687027": {
+    "focus": "24",
+    "refs": [
+      "24"
+    ],
+    "through": "2026-11-06",
+    "digest": "d32a24103919bff110d65ef66dda4699c99ca64f2f77c49d4e9a7d94a8b308d0",
+    "label": "Stay ordered",
+    "stage": "stayed",
+    "development": "Judge Stein stayed proceedings and deadlines in the wikiHow action pending summary judgment rulings in other cases in the multidistrict litigation.",
+    "effect": "The parties must report back after those rulings and propose how the wikiHow case should proceed.",
+    "limit": "A decision elsewhere could shape the next steps. This entry does not resolve this action or confirm when it resumed."
+  },
+  "74754553": {
+    "focus": "19",
+    "refs": [
+      "19"
+    ],
+    "through": "2026-09-28",
+    "digest": "e84f7ba7697556ef729acf9408c3cfd5775b70f5abc5823610d86fd23d5c1925",
+    "label": "Stay ordered",
+    "stage": "stayed",
+    "development": "Judge Stein stayed proceedings and deadlines in the The Seattle Times action pending summary judgment rulings in other cases in the multidistrict litigation.",
+    "effect": "The parties must report back after those rulings and propose how the The Seattle Times case should proceed.",
+    "limit": "A decision elsewhere could shape the next steps. This entry does not resolve this action or confirm when it resumed."
+  },
+  "72377338": {
+    "focus": "32",
+    "refs": [
+      "32",
+      "21",
+      "22",
+      "31"
+    ],
+    "through": "2026-07-27",
+    "digest": "f3c9c36fc1fb39dec9ee3a2f9a99b2a969bf2440ef0ef8b3e8bed37dca400f50",
+    "label": "Dismissal briefing",
+    "stage": "motion_to_dismiss",
+    "development": "Google sought dismissal. Judge Harjani explained the plaintiffs’ response options and later allowed an additional brief, which the plaintiffs filed.",
+    "effect": "The permission to file a sur-reply let the plaintiffs address Google’s arguments again.",
+    "limit": "The judge granted leave to file that brief. These entries do not decide Google’s dismissal motion.",
+    "issue_refs": [
+      "21",
+      "25",
+      "31"
+    ],
+    "issue": "Google challenged the complaint. The plaintiffs opposed dismissal and asked to file another response."
+  },
+  "73446028": {
+    "focus": "45",
+    "refs": [
+      "45"
+    ],
+    "through": "2026-08-20",
+    "digest": "f7144359e88b9b9acdb045091470a8a61e4de89348159206a4f7632368422984",
+    "label": "Partial dismissal",
+    "stage": "motion_practice",
+    "development": "The musicians’ federation voluntarily dismissed its claims against Warner Music Group without prejudice.",
+    "effect": "The notice expressly limits the dismissal to Warner Music Group.",
+    "limit": "This notice does not establish the outcome for other defendants or show a settlement."
+  },
+  "72505829": {
+    "focus": "67",
+    "refs": [
+      "67",
+      "41",
+      "45",
+      "46"
+    ],
+    "through": "2026-11-11",
+    "digest": "bc2bc4980386ddcf39b9633bc500622dce994462c234ba02c55e30c7f547e42e",
+    "label": "Discovery and briefing",
+    "stage": "discovery",
+    "development": "BMG and Anthropic submitted positions on book scanning after the judge adopted phased discovery. BMG later proposed a schedule for dismissal briefing.",
+    "effect": "The scanning dispute concerns what evidence the parties can obtain. The proposed schedule concerns when to argue dismissal.",
+    "limit": "The entries do not decide whether the scanning was lawful or how the dismissal request was resolved."
+  },
+  "72379655": {
+    "focus": "252",
+    "refs": [
+      "252",
+      "250",
+      "251",
+      "476188986"
+    ],
+    "through": "2026-08-27",
+    "digest": "9d44225c552998a54d9ede890d2374658a50bb0d6a368a24e51050cddd8d2bbe",
+    "label": "Judgment entered",
+    "stage": "judgment",
+    "development": "Judge Lin entered final relief and judgment in Anthropic’s case against the Department of War. The clerk recorded termination of the docket.",
+    "effect": "The order on the competing summary judgment motions explicitly grants a separate request to supplement the administrative record.",
+    "limit": "The docket titles do not identify who prevailed on each issue or the terms of relief. Read the judgment and final relief order."
+  },
+  "72502129": {
+    "focus": "61",
+    "refs": [
+      "61"
+    ],
+    "through": "2026-08-04",
+    "digest": "60b5d5f5b3df67f95ebc3abac5c215fd8fff3b4b4b6d6e853720f07773eef368",
+    "label": "Injunction vacated",
+    "stage": "appeal",
+    "development": "The Ninth Circuit vacated Amazon’s preliminary injunction against Perplexity and sent the case back to the district court.",
+    "effect": "The panel questioned Amazon’s likelihood of success on the computer access issue and found the other factors insufficient to support the injunction.",
+    "limit": "The appeal decided interim relief. The opinion leaves further proceedings to the district court.",
+    "issue_refs": [
+      "61"
+    ],
+    "issue": "The appeal concerns limits on computer access under the CFAA and CDAFA and whether temporary relief was justified."
+  },
+  "73402641": {
+    "focus": "39",
+    "refs": [
+      "39",
+      "30",
+      "37",
+      "38"
+    ],
+    "through": "2026-09-29",
+    "digest": "47e7fa7b3314c8659ef785f7b64e75c1637606f99cd15fbc8d8469fbb53a952b",
+    "label": "Partial dismissal requested",
+    "stage": "motion_to_dismiss",
+    "development": "Perplexity challenged counts II through V of CNN’s complaint. CNN opposed the motion, and the court allowed extra time for a reply.",
+    "effect": "The request targets four counts. The judge’s grant concerned briefing time.",
+    "limit": "The extension order does not establish that any count was dismissed."
+  },
+  "73231690": {
+    "focus": "56",
+    "refs": [
+      "56"
+    ],
+    "through": "2026-12-04",
+    "digest": "c296e4ee0ade7429fb0f19384c64e85998ad5661aad6c997cd03e30f63e05c74",
+    "label": "Order entered",
+    "stage": "significant_ruling",
+    "development": "Judge Tse issued an order resolving motion 22 to dismiss in True Footage v. Automax AI.",
+    "effect": "The docket identifies the motion the judge addressed.",
+    "limit": "The entry says only “resolving.” The order is needed to learn whether any claim was dismissed or could be amended."
+  },
+  "72518947": {
+    "focus": "58",
+    "refs": [
+      "58"
+    ],
+    "through": "2026-11-17",
+    "digest": "918be5fe7ac9ddc3229c2593722a3c070e7b5eaaf118c1c35c2fb95de66f12e9",
+    "label": "Appellate briefing",
+    "stage": "appeal",
+    "development": "X.AI responded to a letter citing additional legal authorities in its Ninth Circuit appeal against Bonta.",
+    "effect": "The filing gives the appellate panel the appellant’s position on the additional authorities.",
+    "limit": "The entry does not say how the panel evaluated the authorities or decided the appeal."
+  },
+  "72495765": {
+    "focus": "96",
+    "refs": [
+      "96",
+      "70"
+    ],
+    "through": "2026-10-20",
+    "digest": "1016a4e54c3c070ba2490a344ed5b4002b7197bd6198cce8462e949c31728a10",
+    "label": "Two motions denied",
+    "stage": "significant_ruling",
+    "development": "After hearing argument, Judge Pitts denied both the request for an evidence preservation order and the request to pause the case pending a transfer decision.",
+    "effect": "The defendants did not secure their requested temporary pause. The court also declined to issue the requested preservation order.",
+    "limit": "The hearing entry gives no reasons for the denials and does not decide the underlying transfer question."
+  },
+  "73488419": {
+    "focus": "23",
+    "refs": [
+      "23"
+    ],
+    "through": "2026-11-09",
+    "digest": "63dc17693326ec2a5cf4b94b3fabf88ed795f2baacdd3c75d5dfc0a6867342c8",
+    "label": "Default judgment",
+    "stage": "judgment",
+    "development": "Judge Marrero entered default judgment for 13 plaintiffs against the defendants on direct copyright infringement and awarded $19.5 million in total statutory damages.",
+    "effect": "The judgment sets $150,000 per work for ten works per plaintiff, totaling $1.5 million each.",
+    "limit": "This was a default judgment. The docket entry does not establish collection of damages or the outcome of any appeal."
+  },
+  "73494355": {
+    "focus": "73",
+    "refs": [
+      "73",
+      "67",
+      "70"
+    ],
+    "through": "2026-12-02",
+    "digest": "337bc00624e05cbf0b50af01bbeb0a5e5692e50cec10bc1992a82396d911c74b",
+    "label": "Discovery pause requested",
+    "stage": "discovery",
+    "development": "Anthropic asked to pause discovery while a dismissal motion was under consideration. The plaintiffs opposed the pause. The court separately approved private dispute resolution.",
+    "effect": "The discovery motion concerns exchanging evidence. Choosing a private dispute resolution process does not decide that motion.",
+    "limit": "The cited order does not grant a stay, dismiss any claims or report a settlement.",
+    "issue_refs": [
+      "1",
+      "67"
+    ],
+    "issue": "The complaint lists an exhibit of allegedly infringed works. The immediate dispute is whether discovery should wait."
+  },
+  "73528019": {
+    "focus": "468920420",
+    "refs": [
+      "468920420",
+      "43"
+    ],
+    "through": "2026-06-26",
+    "digest": "1391fa5d6c3a050bf57e857147c63b32e769e3e417e3ddfe99bcec33da4cbf41",
+    "label": "Coordinated proceedings",
+    "stage": "motion_practice",
+    "development": "The clerk associated Richner’s copyright action against Microsoft and others with a multidistrict proceeding in New York.",
+    "effect": "The association allows coordinated handling of related cases.",
+    "limit": "The docket association alone does not establish a stay or apply a ruling in another case to Richner."
+  },
+  "73547746": {
+    "focus": "17",
+    "refs": [
+      "17"
+    ],
+    "through": "2026-08-13",
+    "digest": "85f8a546728915e1c42d6e1bd7eba94e137a92e4b5c2880b8184524f162d7eb4",
+    "label": "Dismissal notice",
+    "stage": "motion_practice",
+    "development": "Jamendo filed a voluntary dismissal notice in its action against Suno.",
+    "effect": "The docket describes a step taken by the plaintiff.",
+    "limit": "The notice entry gives no reason, settlement terms or indication of whether the dismissal was with prejudice."
+  },
+  "73540242": {
+    "focus": "1",
+    "refs": [
+      "1"
+    ],
+    "through": "2026-06-30",
+    "digest": "20018ad8c953b5cadfa018e209ec9e6475941d567cda224198523090f6b43fc1",
+    "label": "Subpoena enforcement",
+    "stage": "discovery",
+    "development": "Dow Jones and NYP Holdings asked the court to compel compliance with a nonparty subpoena involving Perplexity and Pieter Abbeel.",
+    "effect": "This proceeding concerns evidence sought from a third party.",
+    "limit": "The motion does not establish that the court compelled production or resolved the underlying lawsuit."
+  },
+  "73566709": {
+    "focus": "36",
+    "refs": [
+      "36",
+      "1",
+      "19",
+      "35"
+    ],
+    "through": "2026-12-08",
+    "digest": "ec1d69e3394f2083167063f5a05df8ff8e4f668b86b7487a7690993c3f77d592",
+    "label": "Conference scheduled",
+    "stage": "motion_practice",
+    "development": "After Abnormal AI answered Anthropic’s trademark and unfair competition complaint, Judge Kim scheduled a settlement conference for January 21, 2027.",
+    "effect": "The parties have an opportunity to negotiate. Abnormal AI requested a jury in its answer.",
+    "limit": "A scheduled conference gives no indication that the parties reached an agreement or that the court closed the case.",
+    "issue_refs": [
+      "1"
+    ],
+    "issue": "Anthropic alleges trademark infringement, unfair competition and false designation of origin."
+  },
+  "73603888": {
+    "focus": "54",
+    "refs": [
+      "54",
+      "28",
+      "52"
+    ],
+    "through": "2026-11-23",
+    "digest": "dc811277cf1b210a7ec31da4c5b1a8e6c61a6f7b0ba9b49de4e6ab8b2116d631",
+    "label": "Protective order",
+    "stage": "discovery",
+    "development": "Judge Preska entered an order governing confidential material in Hachette’s case against Google after extending the briefing schedule.",
+    "effect": "The order sets rules for handling sensitive information. Google had separately asked for a conference about a possible stay.",
+    "limit": "The protective order does not decide the copyright claims or say whether a stay was imposed."
+  },
+  "73641108": {
+    "focus": "28",
+    "refs": [
+      "28",
+      "10"
+    ],
+    "through": "2026-11-30",
+    "digest": "4c70e24a6a3cf3d8fdd483a2422a9f8808dc28b239e732795bece5e22e761e33",
+    "label": "Reassignment",
+    "stage": "service_or_initial_admin",
+    "development": "The court reassigned Sony Music’s copyright case against Uncharted Labs, which does business as Udio.",
+    "effect": "The notice keeps prior orders, dates and deadlines in place unless the judge directs otherwise.",
+    "limit": "The reassignment supplies no decision on the disputed use of the works."
+  },
+  "73645114": {
+    "focus": "25",
+    "refs": [
+      "25",
+      "23",
+      "24"
+    ],
+    "through": "2026-10-30",
+    "digest": "6733589a7cd84fb4ffb6d6f954b17548cc5a6feebfaf56cd589a06fde70d61f1",
+    "label": "Dismissal briefing",
+    "stage": "motion_to_dismiss",
+    "development": "After the research foundation opposed dismissal and Anthropic replied, Anthropic asked for oral argument on motion 19.",
+    "effect": "The parties dispute whether the pleading states a claim. The later request concerns how the court will hear the dispute.",
+    "limit": "The request neither confirms a hearing nor establishes a ruling on dismissal."
+  },
+  "73698332": {
+    "focus": "24",
+    "refs": [
+      "24"
+    ],
+    "through": "2026-09-15",
+    "digest": "e53c7a0d12c83a254040a872eb7af4609a1820f03889aac9e1b309078af5e916",
+    "label": "Counsel admitted",
+    "stage": "service_or_initial_admin",
+    "development": "Judge Kronstadt allowed an out-of-state attorney to appear for Midjourney and designated local counsel.",
+    "effect": "The order addresses representation in the EVOX case.",
+    "limit": "The only available entry does not describe the claims, defenses or their disposition."
+  },
+  "73703849": {
+    "focus": "51",
+    "refs": [
+      "51",
+      "1"
+    ],
+    "through": "2026-11-13",
+    "digest": "b08049f7added8ecf35ebb56fe622fb78fe1f3887479cf66dbbc994d054cf1e0",
+    "label": "Intervention requested",
+    "stage": "motion_practice",
+    "development": "In Berliner’s stockholder derivative action, the court called for responses to a request by Kamille Rodney and the Treppel Family Trust to intervene and pause the case.",
+    "effect": "The applicants seek permission to participate and a stay. The judge requested briefing on those issues.",
+    "limit": "This entry does not grant intervention or a stay. The complaint is needed to identify the alleged misconduct."
+  },
+  "74653939": {
+    "focus": "1",
+    "refs": [
+      "1"
+    ],
+    "through": "2026-08-14",
+    "digest": "733c610e496badf475be109edf6cd197fd5e0ee27d3a159eb9cf2f169cf31622",
+    "label": "Derivative complaint",
+    "stage": "newly_filed",
+    "development": "Rosen filed a verified stockholder derivative complaint naming Kate Adams and other defendants.",
+    "effect": "A stockholder is pursuing claims on behalf of a company.",
+    "limit": "The complaint title does not establish the conduct at issue or a finding against any defendant."
+  },
+  "74652896": {
+    "focus": "30",
+    "refs": [
+      "30",
+      "11"
+    ],
+    "through": "2026-10-26",
+    "digest": "ca8aef0c3ec1a39b176ccceabce08420d5be7d8df2ddcb07103d95974c236d05",
+    "label": "Oral argument requested",
+    "stage": "motion_practice",
+    "development": "Microsoft asked to present oral argument on the book and news plaintiffs’ partial summary judgment motions in the coordinated litigation.",
+    "effect": "Microsoft’s filing concerns how existing motions should be heard. It is separate from the plaintiffs’ requests for judgment.",
+    "limit": "The shared docket entry does not say how those motions affect Sullivan individually or how the judge ruled."
+  },
+  "74658311": {
+    "focus": "40",
+    "refs": [
+      "40",
+      "1"
+    ],
+    "through": "2026-10-19",
+    "digest": "0da44366fd5973367386246bdcd0531a8438588ef84a8f97ab870059302bd7ad",
+    "label": "Proposed schedule",
+    "stage": "motion_practice",
+    "development": "Round Hill’s complaint alleges copyright infringement, circumvention of protection measures and changes to copyright management information. The parties proposed a timetable for amendment and dismissal briefing.",
+    "effect": "The filing lays out how Anthropic could challenge a revised pleading.",
+    "limit": "The proposed order does not establish court approval, a dismissal or proof of the alleged conduct."
+  },
+  "74658569": {
+    "focus": "45",
+    "refs": [
+      "45",
+      "44",
+      "1"
+    ],
+    "through": "2026-10-19",
+    "digest": "7363a24ee13e280e30c57665e3942bd7afc50c31b62eb279db3090959920c8f3",
+    "label": "Amended complaint",
+    "stage": "motion_practice",
+    "development": "The Round Hill plaintiffs filed a dismissal notice naming two Bright Data entities and filed an amended complaint against Suno.",
+    "effect": "The notice is limited to the Bright Data entities. The amended pleading separately names Suno.",
+    "limit": "Read the amended complaint to determine which of the original copyright and circumvention theories remain.",
+    "issue_refs": [
+      "1"
+    ],
+    "issue": "The original complaint alleged direct and contributory infringement, circumvention and changes to copyright management information."
+  },
+  "74659885": {
+    "focus": "479193924",
+    "refs": [
+      "479193924",
+      "1"
+    ],
+    "through": "2026-09-23",
+    "digest": "f6b222c577dc5074bcfd67a97810364831ce1720246cf2a1dce3037d570a56e5",
+    "label": "Docket closed",
+    "stage": "resolved",
+    "development": "Judge Schydlower granted motion 13 to dismiss and directed the clerk to close Neural AI’s subpoena proceeding against X.AI.",
+    "effect": "The closed docket concerned a request to enforce a subpoena served on a third party.",
+    "limit": "The text order gives no reason for dismissal and does not establish how the underlying litigation ended."
+  },
+  "74661488": {
+    "focus": "19",
+    "refs": [
+      "19",
+      "1",
+      "18"
+    ],
+    "through": "2026-10-07",
+    "digest": "947d615dc08da8319dd644b47ac8b70d8b1347d9416648e42f6735e9b83f32b5",
+    "label": "Discovery order",
+    "stage": "discovery",
+    "development": "Judge Tse issued an order concerning Neural AI’s motion to compel. OAI International filed a response to the order.",
+    "effect": "The docket links the response to the judge’s order on motion 1.",
+    "limit": "The order’s title does not specify what OAI had to produce or whether the judge granted the motion."
+  },
+  "74659430": {
+    "focus": "12",
+    "refs": [
+      "12",
+      "6"
+    ],
+    "through": "2026-08-31",
+    "digest": "4f3dd56ec3d1f9ed5b790a955ebb5532da5e0897606136eb63a17b6045bac4c5",
+    "label": "Subpoena briefing",
+    "stage": "discovery",
+    "development": "Neural AI filed a reply supporting its corrected request to enforce a subpoena served on Tesla as a third party.",
+    "effect": "The dispute concerns Tesla’s obligations to provide evidence.",
+    "limit": "The reply does not establish a ruling or confirm what evidence Tesla provided."
+  },
+  "74668509": {
+    "focus": "5",
+    "refs": [
+      "5",
+      "10"
+    ],
+    "through": "2026-08-20",
+    "digest": "59b7f59b2dbd4ee9ecd07b2f4bd643e3d6b9cbc3901885919f753a1e97645a74",
+    "label": "Pretrial schedule",
+    "stage": "discovery",
+    "development": "The pretrial order lists February 18, 2027 for discovery and March 25, 2027 for motions that could resolve claims in FALI Rehab’s case.",
+    "effect": "The order plans for evidence gathering before motions that could narrow or end the dispute.",
+    "limit": "These are dates in the original order. Check the court docket for changes before relying on them."
+  },
+  "74694928": {
+    "focus": "23",
+    "refs": [
+      "23",
+      "19",
+      "24"
+    ],
+    "through": "2026-11-17",
+    "digest": "58bf5ac34ee7c5c1cab51274c02301226d146b995ca5248c0c5f44837c4ad37f",
+    "label": "Motion moot",
+    "stage": "motion_to_dismiss",
+    "development": "Judge Fitzgerald denied Luma AI’s dismissal motion as moot after the plaintiffs filed a first amended complaint.",
+    "effect": "The motion challenged the original pleading’s Lanham Act, unfair competition and secondary copyright liability claims. The court did not need to decide that challenge.",
+    "limit": "The ruling does not establish the sufficiency of the revised claims. The amended complaint is needed to see what changed.",
+    "issue_refs": [
+      "19",
+      "23"
+    ],
+    "issue": "Luma AI challenged three theories in the original complaint. The plaintiffs then changed the pleading."
+  },
+  "74720572": {
+    "focus": "49",
+    "refs": [
+      "49",
+      "45",
+      "46"
+    ],
+    "through": "2026-12-02",
+    "digest": "d56cefc91c0057d84de3c48140badb16b82e6e5ec89d142e371b4206ba73d6b9",
+    "label": "Briefing schedule",
+    "stage": "motion_practice",
+    "development": "Judge Lee approved a schedule for amendment and dismissal briefing in Sony Music Publishing’s case against Anthropic, then modified briefing arrangements across two cases.",
+    "effect": "The judge granted scheduling stipulations. The orders determine when the parties can argue over dismissal.",
+    "limit": "The orders do not show that the court dismissed a copyright claim.",
+    "issue_refs": [
+      "45",
+      "46"
+    ],
+    "issue": "The parties asked the court to approve a timetable for revising the complaint and briefing dismissal."
+  },
+  "74728439": {
+    "focus": "38",
+    "refs": [
+      "38",
+      "33",
+      "34",
+      "39"
+    ],
+    "through": "2026-12-08",
+    "digest": "ac61a330fc4c36abf90519400b5da9a7e1db7fcef44b52e4c32105cc1acf17ad",
+    "label": "Renewed dismissal motion",
+    "stage": "motion_to_dismiss",
+    "development": "After Lowery amended the complaint, Judge Kelley denied Suno’s first dismissal motion. Suno then filed a new motion challenging the amended complaint.",
+    "effect": "Motion 38 targets the revised pleading. Entry 39 gives Suno’s supporting arguments for that new motion.",
+    "limit": "The first denial does not resolve the new motion. The supporting memorandum records no decision on it.",
+    "issue_refs": [
+      "33",
+      "34",
+      "38"
+    ],
+    "issue": "Which complaint is at issue? The second motion targets the version filed on November 24."
+  },
+  "74734995": {
+    "focus": "19",
+    "refs": [
+      "19",
+      "16"
+    ],
+    "through": "2026-11-24",
+    "digest": "ca97ff873e4f14830661bfb9f349727b55f0735a281d3b3c957e174c8f860c4f",
+    "label": "Discovery planning",
+    "stage": "discovery",
+    "development": "After allowing BTF IP Holdings to amend, Judge Koeltl directed the parties to submit a report on how discovery should proceed.",
+    "effect": "The court requested a plan for exchanging information in the Eleven Labs case.",
+    "limit": "The order does not establish whether an amended complaint or the requested report was filed."
+  },
+  "74802532": {
+    "focus": "9",
+    "refs": [
+      "9",
+      "1"
+    ],
+    "through": "2026-09-17",
+    "digest": "654360a35784414376927d54728bc9875aaa8b62c25577412a6b2ec8f9fab6e3",
+    "label": "Copyright filing",
+    "stage": "newly_filed",
+    "development": "The New York court reported the opening of Times Publishing’s copyright action against Microsoft and other defendants to the Register of Copyrights.",
+    "effect": "The notice identifies the type of action.",
+    "limit": "The form does not specify the disputed uses or establish infringement."
+  },
+  "74812464": {
+    "focus": "46",
+    "refs": [
+      "46",
+      "30",
+      "45"
+    ],
+    "through": "2026-12-10",
+    "digest": "7fc09ad4cc336c535465a8880614d0996c3c57deafc5df546744290fe88b8917",
+    "label": "Stay briefing",
+    "stage": "motion_practice",
+    "development": "The record labels sought permission to file an additional brief opposing part of Suno’s request for a stay. A separate order granted a sealing motion.",
+    "effect": "Sealing concerns access to materials. The request for another brief concerns the arguments over a pause.",
+    "limit": "The sealing order does not decide the stay. The filing does not establish permission to submit the extra brief.",
+    "issue_refs": [
+      "1",
+      "30"
+    ],
+    "issue": "UMG’s complaint lists an exhibit of asserted works. Suno later asked the court to pause proceedings."
+  },
+  "74935682": {
+    "focus": "91",
+    "refs": [
+      "91",
+      "1"
+    ],
+    "through": "2026-11-03",
+    "digest": "b07f36f51cfb61bb2fb9ecb5b86e544a6c764c210241420ed1b3c52888735a82",
+    "label": "Additional filers requested",
+    "stage": "motion_practice",
+    "development": "Several organizations and individuals asked to be added as filers of a particular document on the USA Today docket.",
+    "effect": "The motion identifies document 2421 as the subject of the request.",
+    "limit": "The entry does not establish that the applicants joined the underlying lawsuit or that any claim was decided."
+  },
+  "74958474": {
+    "focus": "18",
+    "refs": [
+      "18",
+      "1",
+      "484558505"
+    ],
+    "through": "2026-11-05",
+    "digest": "6fa03fa2a1558ffba1ae612a2f9fb9dbaff79103d2e923346c7f136da8fff9ee",
+    "label": "Subpoena transferred",
+    "stage": "resolved",
+    "development": "Judge DeMarchi transferred Apple’s challenge to a deposition subpoena issued by Suno to Massachusetts. The California clerk marked this docket terminated.",
+    "effect": "The California proceeding concerned where the subpoena dispute would be decided.",
+    "limit": "Closure here does not establish the outcome of the Massachusetts lawsuit or that the subpoena was quashed."
+  },
+  "74987312": {
+    "focus": "7",
+    "refs": [
+      "7"
+    ],
+    "through": "2026-11-17",
+    "digest": "288229f4f55f125eeab90c7a1623df3749991a262ea0e3285d4272cb3228f203",
+    "label": "Service waiver",
+    "stage": "service_or_initial_admin",
+    "development": "The plaintiffs filed an executed waiver of service in Reno v. Meta.",
+    "effect": "The entry concerns how notice of the suit was handled.",
+    "limit": "The waiver does not admit any allegation. The complaint and response are missing from the stored record."
+  },
+  "74984924": {
+    "focus": "5",
+    "refs": [
+      "5"
+    ],
+    "through": "2026-10-26",
+    "digest": "f00170c434f8bef792489e77ba4dafaddb0b427f82517d5038619d65914235ae",
+    "label": "Related-case referral",
+    "stage": "service_or_initial_admin",
+    "development": "Judge Krishnan referred Older’s case against Meta for review of its relationship to an earlier case.",
+    "effect": "The referral asks the court to evaluate whether the matters belong together.",
+    "limit": "The entry does not establish consolidation or describe the outcome of either case."
+  },
+  "74985885": {
+    "focus": "7",
+    "refs": [
+      "7"
+    ],
+    "through": "2026-10-30",
+    "digest": "bfdd868bf61302355f88d216fc3bc18b64a302b6be38d2e7a1ca58c451c26ed4",
+    "label": "Reassignment",
+    "stage": "service_or_initial_admin",
+    "development": "The court assigned Sheard’s case against Meta to Judge Vince Chhabria.",
+    "effect": "The order changes the judge responsible for future filings.",
+    "limit": "The only stored entry does not describe the allegations or an outcome."
+  },
+  "75002053": {
+    "focus": "20",
+    "refs": [
+      "20",
+      "22"
+    ],
+    "through": "2026-12-02",
+    "digest": "6210336ad3c208fa47a3a68cb929ecfc84f4116a6bececa2a331e026d9d6f6a7",
+    "label": "Amended complaint",
+    "stage": "motion_practice",
+    "development": "Reservoir Media filed an amended complaint against Suno, followed by exhibits comparing the pleadings.",
+    "effect": "The revised complaint is the place to look for the claims Reservoir is pursuing.",
+    "limit": "The entries do not spell out which allegations changed or how Suno responded."
+  },
+  "75015434": {
+    "focus": "7",
+    "refs": [
+      "7",
+      "1"
+    ],
+    "through": "2026-10-23",
+    "digest": "a8f72910e0c5e0a14023ffddafac19bd00ae5efabcc90aec017c5e59a32a17dc",
+    "label": "Interim relief requested",
+    "stage": "motion_practice",
+    "development": "Hewlett Packard Enterprise accused Brian Wheeler of trade secret misappropriation and breach of contract and sought a temporary restraining order and preliminary injunction.",
+    "effect": "HPE asked the court to intervene before a final decision on its allegations.",
+    "limit": "The motion does not establish that the court granted relief or found misuse of trade secrets."
+  },
+  "75052983": {
+    "focus": "4",
+    "refs": [
+      "4"
+    ],
+    "through": "2026-11-05",
+    "digest": "afb66ff884033d7c072941e943050106aa49bbd16032fc3ad17126d7d482fe9b",
+    "label": "Dismissed without prejudice",
+    "stage": "resolved",
+    "development": "Judge Kness recorded Rosen’s voluntary dismissal without prejudice and terminated the Illinois case.",
+    "effect": "The entry says Rosen filed the notice before an answer or a summary judgment motion. Each side bears its own fees and costs.",
+    "limit": "This order concerns the Illinois docket. It gives no decision on the underlying allegations and reports no settlement."
+  },
+  "75055933": {
+    "focus": "31",
+    "refs": [
+      "31",
+      "32",
+      "14"
+    ],
+    "through": "2026-12-09",
+    "digest": "7ff1b20d9e85cd45334d610777cfffb0b2428af5f2f57b86e8b8ed95620c7c43",
+    "label": "Counsel withdrawal requested",
+    "stage": "motion_practice",
+    "development": "Brave Software asked to withdraw a law firm as counsel in the New York Times case. A declaration supports that request.",
+    "effect": "The request concerns who represents Brave. An earlier order addressed the filing of an exhibit to the complaint.",
+    "limit": "The request does not establish that counsel withdrew or that the court decided any copyright issue."
+  },
+  "75087642": {
+    "focus": "21",
+    "refs": [
+      "21"
+    ],
+    "through": "2026-12-02",
+    "digest": "3caf80aea48fedd4b4fb5cc1ef04e7e27449c09dacf8583328809177c5e58b44",
+    "label": "Related cases",
+    "stage": "motion_practice",
+    "development": "Judge Lin found the Eight Mile Style action against Suno related to three other cases.",
+    "effect": "The order identifies four matters for related treatment.",
+    "limit": "It does not establish that all claims have been combined or that the same outcome applies to every case."
+  },
+  "75100967": {
+    "focus": "5",
+    "refs": [
+      "5",
+      "1"
+    ],
+    "through": "2026-11-10",
+    "digest": "9d4eb3708d410c672477dbfb0e23ad651f647c575fd189368149fa4733f6204c",
+    "label": "Subpoenas challenged",
+    "stage": "discovery",
+    "development": "NVentures and NVIDIA sought to quash subpoenas. NVIDIA also requested a protective order as an alternative.",
+    "effect": "The dispute concerns the scope of evidence that third parties may have to provide.",
+    "limit": "The requests do not establish that either subpoena was set aside or that the court granted protection."
+  },
+  "75106069": {
+    "focus": "19",
+    "refs": [
+      "19",
+      "1"
+    ],
+    "through": "2026-12-07",
+    "digest": "14698836847c83119bc1ec4f5ea971f34844604f348fbad84761af06a4b51612",
+    "label": "Schedule proposed",
+    "stage": "motion_practice",
+    "development": "The defendants proposed a schedule in Rosen’s California stockholder derivative action involving Alphabet and individual defendants.",
+    "effect": "The California filing identifies a derivative action and a proposed timetable for the parties.",
+    "limit": "The filing does not show the court adopted the proposal. The Illinois dismissal belongs to a different docket."
+  },
+  "75107003": {
+    "focus": "487186610",
+    "refs": [
+      "487186610",
+      "10",
+      "1"
+    ],
+    "through": "2026-11-30",
+    "digest": "981f09c522e62215ef36e5be1f7944d6a1b56ac07f7b0b765b3019c692c46162",
+    "label": "Response extended",
+    "stage": "motion_practice",
+    "development": "Judge Williams extended the time to respond to Flinn’s patent complaint against Anthropic to January 19, 2027.",
+    "effect": "The order changes the response date. It leaves the infringement allegation undecided.",
+    "limit": "The deadline in this order may change. The complaint is needed to identify the patent claims and accused technology.",
+    "issue_refs": [
+      "1",
+      "3"
+    ],
+    "issue": "The court’s report identifies five patents. Flinn also demanded a jury."
+  },
+  "75130431": {
+    "focus": "1",
+    "refs": [
+      "1"
+    ],
+    "through": "2026-11-18",
+    "digest": "b2a34728b53880f210f10a912c1d852d66dbf0f2a5c117a16792072ae7a9607f",
+    "label": "Complaint filed",
+    "stage": "newly_filed",
+    "development": "LeBron James and LBJ Trademarks filed a complaint against PlayVision, Anish Gupta and Marc Zoghby.",
+    "effect": "The docket identifies the people and companies on each side of the case.",
+    "limit": "The complaint entry does not specify which legal rights or uses are in dispute."
+  },
+  "75480719": {
+    "focus": "17",
+    "refs": [
+      "17",
+      "16"
+    ],
+    "through": "2026-12-09",
+    "digest": "5eb7eb984d51fc425b1b97e325f3d02d8b78061fcceb3fba03758fb0f6d01b6d",
+    "label": "Transfer received",
+    "stage": "motion_practice",
+    "development": "The Southern District of New York received Boone Newsmedia’s case from Mississippi following a conditional transfer order.",
+    "effect": "The filing puts the case in the New York multidistrict proceeding.",
+    "limit": "The transfer does not establish a stay, dismissal or decision on Boone’s claims."
+  },
+  "75490763": {
+    "focus": "1",
+    "refs": [
+      "1"
+    ],
+    "through": "2026-12-10",
+    "digest": "24794b2af93a5c88977b15a756539a5bf01ec2c6c2e2db26ff89dfbcd547bd7d",
+    "label": "Proposed class action",
+    "stage": "newly_filed",
+    "development": "King filed a class action complaint against Snowflake.",
+    "effect": "The complaint seeks to proceed on behalf of a group.",
+    "limit": "The filing alone does not establish class certification or identify the precise claims and class definition."
+  },
+  "73384790": {
+    "focus": "1",
+    "refs": [
+      "1"
+    ],
+    "through": "2026-05-22",
+    "digest": "bfd213288c176d73f863b4cd501221862f054781f9f8a27a9c2fc91c99b25453",
+    "label": "Complaint filed",
+    "stage": "newly_filed",
+    "development": "Jeff Hobbs and Alfred Stone sued Meta, Mark Zuckerberg, Guillaume Lample, Joelle Pineau and unnamed defendants.",
+    "effect": "The complaint names both the company and individuals.",
+    "limit": "The docket description does not explain the allegations against each defendant."
+  },
+  "73399431": {
+    "focus": "3",
+    "refs": [
+      "3",
+      "1"
+    ],
+    "through": "2026-05-27",
+    "digest": "7179e1d903c82299ada43abbbf6d84f20fd86a8538d841f810493516690d813b",
+    "label": "Patent complaint",
+    "stage": "newly_filed",
+    "development": "Tesseract Systems sued SoundHound for patent infringement and demanded a jury. The court’s report identifies patent 10,984,320.",
+    "effect": "The report identifies the intellectual property at issue. A jury demand states a preference for how factual disputes should be tried.",
+    "limit": "The docket entries do not identify the accused features, the asserted patent claims or any finding of infringement."
+  },
+  "73654724": {
+    "focus": "3",
+    "refs": [
+      "3",
+      "1"
+    ],
+    "through": "2026-07-22",
+    "digest": "828adf32b0f9c2cf547a8a63cbb8fbe16b0dea9cab44e263d9ffe8f44a43957c",
+    "label": "Patent complaint",
+    "stage": "newly_filed",
+    "development": "NumberAI sued Flai Technologies for patent infringement and demanded a jury. The court’s report identifies patents 10,917,483 and 11,553,055.",
+    "effect": "The report identifies the intellectual property at issue. A jury demand states a preference for how factual disputes should be tried.",
+    "limit": "The docket entries do not identify the accused features, the asserted patent claims or any finding of infringement."
+  },
+  "73686323": {
+    "focus": "3",
+    "refs": [
+      "3",
+      "1"
+    ],
+    "through": "2026-07-29",
+    "digest": "b30b883ff2dd3c6de3acf6b6788e254e97c6bb77a1e1f98f230cb8be83e2ac18",
+    "label": "Patent complaint",
+    "stage": "newly_filed",
+    "development": "Unwired Global Systems sued SAP America for patent infringement and demanded a jury. The court’s report identifies patent 8,488,624.",
+    "effect": "The report identifies the intellectual property at issue. A jury demand states a preference for how factual disputes should be tried.",
+    "limit": "The docket entries do not identify the accused features, the asserted patent claims or any finding of infringement."
+  },
+  "75328393": {
+    "focus": "3",
+    "refs": [
+      "3",
+      "1"
+    ],
+    "through": "2026-12-04",
+    "digest": "40b832aaec1cf2b97814c383fad0f693a15528e27b833c5927aafeee21fbd84f",
+    "label": "Patent complaint",
+    "stage": "newly_filed",
+    "development": "XSELL Technologies sued Cresta Intelligence for patent infringement and demanded a jury. The court’s report identifies patent 10,586,237.",
+    "effect": "The report identifies the intellectual property at issue. A jury demand states a preference for how factual disputes should be tried.",
+    "limit": "The docket entries do not identify the accused features, the asserted patent claims or any finding of infringement."
+  },
+  "72392052": {
+    "focus": "1",
+    "refs": [
+      "1"
+    ],
+    "through": "2026-03-11",
+    "digest": "2a60e6d207bbeeae841ba2e39ca556f61bb5b9bb5e78ae7e5bc5d2f741deeaa4",
+    "label": "Patent complaint",
+    "stage": "newly_filed",
+    "development": "Poulin Holdings filed a patent complaint against Databricks with exhibits identifying the ’977 and ’090 patents and a claim chart for each.",
+    "effect": "The charts are where to look for how Poulin links the patent language to the accused technology.",
+    "limit": "The entry names the exhibits without reproducing the comparison or establishing infringement."
+  },
+  "73166286": {
+    "focus": "1",
+    "refs": [
+      "1"
+    ],
+    "through": "2026-04-09",
+    "digest": "3fda6e129c3b61f8cea70c8162f2d9c739875280cceb098067c235753a018022",
+    "label": "Complaint filed",
+    "stage": "newly_filed",
+    "development": "Valtrus Innovations and Key Patent Innovations filed a joint complaint and requested a jury in the Lumen Technologies case.",
+    "effect": "The filing includes a series of exhibits. The jury demand does not set a trial date.",
+    "limit": "The docket lists the exhibits by number without describing the technology or the legal theories."
+  },
+  "73569472": {
+    "focus": "11",
+    "refs": [
+      "11",
+      "1"
+    ],
+    "through": "2026-09-14",
+    "digest": "ce5c63de4a9f1ae094bbd43e43077ba9413adb897f045857fd64d428f4ccc2f1",
+    "label": "Copyright filing",
+    "stage": "newly_filed",
+    "development": "EVOX filed a complaint with four exhibits. The docket also records the opening of a copyright action.",
+    "effect": "The copyright report identifies the area of dispute.",
+    "limit": "The exhibit titles do not identify which works or alleged uses are at issue."
+  },
+  "73695126": {
+    "focus": "5",
+    "refs": [
+      "5",
+      "1"
+    ],
+    "through": "2026-07-30",
+    "digest": "84d7a51fbdafe84a64667a133abe0b9c0b78327c35d2c7687f98fb957d13836d",
+    "label": "Summons issued",
+    "stage": "service_or_initial_admin",
+    "development": "The clerk issued a summons to Myntra Designs in Content Aware’s patent infringement action.",
+    "effect": "The summons is a step toward notifying Myntra Designs of the suit. Its issuance alone does not confirm delivery.",
+    "limit": "The complaint and exhibits are needed to identify the accused features and the patent claims at issue."
+  },
+  "73695241": {
+    "focus": "5",
+    "refs": [
+      "5",
+      "1"
+    ],
+    "through": "2026-07-30",
+    "digest": "9a6eb90d168c1afd7e52ea360267207c270c2f0db921d4154d5de7782410d9e7",
+    "label": "Summons issued",
+    "stage": "service_or_initial_admin",
+    "development": "The clerk issued a summons to Snitch Apparels in Content Aware’s patent infringement action.",
+    "effect": "The summons is a step toward notifying Snitch Apparels of the suit. Its issuance alone does not confirm delivery.",
+    "limit": "The complaint and exhibits are needed to identify the accused features and the patent claims at issue."
+  },
+  "73695251": {
+    "focus": "5",
+    "refs": [
+      "5",
+      "1"
+    ],
+    "through": "2026-07-30",
+    "digest": "b333182654c064a69fd1e698052f1e96ec15822d445c707e57550deaa93be516",
+    "label": "Summons issued",
+    "stage": "service_or_initial_admin",
+    "development": "The clerk issued a summons to Rakuten Group in Content Aware’s patent infringement action.",
+    "effect": "The summons is a step toward notifying Rakuten Group of the suit. Its issuance alone does not confirm delivery.",
+    "limit": "The complaint and exhibits are needed to identify the accused features and the patent claims at issue."
+  },
+  "73695129": {
+    "focus": "5",
+    "refs": [
+      "5",
+      "1"
+    ],
+    "through": "2026-07-30",
+    "digest": "58e27ab43e14ffedca4f710658326d78601c30b00f0548e655a4b76c8cd45408",
+    "label": "Summons issued",
+    "stage": "service_or_initial_admin",
+    "development": "The clerk issued a summons to Neuroelectrics Barcelona in Genesis Growth Tech’s patent infringement action.",
+    "effect": "The summons is a step toward notifying Neuroelectrics Barcelona of the suit. Its issuance alone does not confirm delivery.",
+    "limit": "The complaint and exhibits are needed to identify the accused features and the patent claims at issue."
+  },
+  "74646616": {
+    "focus": "6",
+    "refs": [
+      "6",
+      "1"
+    ],
+    "through": "2026-08-13",
+    "digest": "c8516515975340b051dd8efee180281a924d88abfa0886021b197c6e5531ef33",
+    "label": "Summons issued",
+    "stage": "service_or_initial_admin",
+    "development": "The clerk issued a summons to PayPal in FinTegrity’s patent infringement action.",
+    "effect": "The summons is a step toward notifying PayPal of the suit. Its issuance alone does not confirm delivery.",
+    "limit": "The complaint and exhibits are needed to identify the accused features and the patent claims at issue."
+  },
+  "74673781": {
+    "focus": "5",
+    "refs": [
+      "5",
+      "1"
+    ],
+    "through": "2026-08-20",
+    "digest": "013828195913d1ce043c7c0cab86d085c63b2e248045e3aff6e2d3df5daec7d3",
+    "label": "Summons issued",
+    "stage": "service_or_initial_admin",
+    "development": "The clerk issued a summons to Arctic Wolf Networks in Taasera Licensing’s patent infringement action.",
+    "effect": "The summons is a step toward notifying Arctic Wolf Networks of the suit. Its issuance alone does not confirm delivery.",
+    "limit": "The complaint and exhibits are needed to identify the accused features and the patent claims at issue."
+  },
+  "74697348": {
+    "focus": "5",
+    "refs": [
+      "5",
+      "1"
+    ],
+    "through": "2026-08-25",
+    "digest": "16d0a7b089f7b17b9b285fa83e601880930dba4b07bf06507c86aa9c494be315",
+    "label": "Summons issued",
+    "stage": "service_or_initial_admin",
+    "development": "The clerk issued a summons to Kialo in Convergence’s patent infringement action.",
+    "effect": "The summons is a step toward notifying Kialo of the suit. Its issuance alone does not confirm delivery.",
+    "limit": "The complaint and exhibits are needed to identify the accused features and the patent claims at issue."
+  },
+  "74785211": {
+    "focus": "5",
+    "refs": [
+      "5",
+      "1"
+    ],
+    "through": "2026-09-14",
+    "digest": "7dad799fc576ce297afda8013c27910831e35c090a107e20fef66eadbb325e36",
+    "label": "Summons issued",
+    "stage": "service_or_initial_admin",
+    "development": "The clerk issued a summons to Planner5D in Arbor Systems’s patent infringement action.",
+    "effect": "The summons is a step toward notifying Planner5D of the suit. Its issuance alone does not confirm delivery.",
+    "limit": "The complaint and exhibits are needed to identify the accused features and the patent claims at issue."
+  },
+  "74785168": {
+    "focus": "5",
+    "refs": [
+      "5",
+      "1"
+    ],
+    "through": "2026-09-14",
+    "digest": "9b934ec3f65369174a8fdd00b1923208291e656a5b96fa68139ee414a47bfdbc",
+    "label": "Summons issued",
+    "stage": "service_or_initial_admin",
+    "development": "The clerk issued a summons to nDreams in Arbor Systems’s patent infringement action.",
+    "effect": "The summons is a step toward notifying nDreams of the suit. Its issuance alone does not confirm delivery.",
+    "limit": "The complaint and exhibits are needed to identify the accused features and the patent claims at issue."
+  },
+  "74809321": {
+    "focus": "5",
+    "refs": [
+      "5",
+      "1"
+    ],
+    "through": "2026-09-17",
+    "digest": "f7f5e11a655ada44b100385f5c7983145a122d92faffb9a59a3d9e61243d61e4",
+    "label": "Summons issued",
+    "stage": "service_or_initial_admin",
+    "development": "The clerk issued a summons to ASRock in ExactoJoin’s patent infringement action.",
+    "effect": "The summons is a step toward notifying ASRock of the suit. Its issuance alone does not confirm delivery.",
+    "limit": "The complaint and exhibits are needed to identify the accused features and the patent claims at issue."
+  },
+  "74687894": {
+    "focus": "1",
+    "refs": [
+      "1"
+    ],
+    "through": "2026-08-23",
+    "digest": "ce061ba356706590b777055590fd848cc0e54f5601ddbe160ef3351ef965f38d",
+    "label": "Patent complaint",
+    "stage": "newly_filed",
+    "development": "IOT Innovations listed six patent use charts in its complaint against Signify Netherlands, including a chart for reissue patent RE44,742.",
+    "effect": "The charts describe the plaintiff’s theory of how the patents are used.",
+    "limit": "The docket lists the charts without showing the comparisons or establishing infringement."
+  },
+  "74693452": {
+    "focus": "2",
+    "refs": [
+      "2",
+      "1"
+    ],
+    "through": "2026-08-24",
+    "digest": "d383021403b6af26b2529df9168c1c7aedb7ee152a7b4c48a7b798c3346ce53b",
+    "label": "Patent action",
+    "stage": "newly_filed",
+    "development": "Wyoming Technology Licensing requested a jury in its case against FCA US and filed a notice of patent litigation with the patent office.",
+    "effect": "The notice identifies the dispute as a patent case.",
+    "limit": "The notice and complaint title do not say which vehicle features, if any, are accused of infringement."
+  },
+  "74693451": {
+    "focus": "2",
+    "refs": [
+      "2",
+      "1"
+    ],
+    "through": "2026-08-24",
+    "digest": "e6ecc3c111f27718abd63fd172dfb62a025c53f6c941524cd8f6a2c0d0262b54",
+    "label": "Patent action",
+    "stage": "newly_filed",
+    "development": "Wyoming Technology Licensing requested a jury in its case against Hyundai Motor America and filed a notice of patent litigation with the patent office.",
+    "effect": "The notice identifies the dispute as a patent case.",
+    "limit": "The notice and complaint title do not say which vehicle features, if any, are accused of infringement."
+  },
+  "74702403": {
+    "focus": "2",
+    "refs": [
+      "2",
+      "1"
+    ],
+    "through": "2026-08-26",
+    "digest": "ff51e81ab5251b93dd15dd6dc9208372fa24b12578002a3921aeac1406448e65",
+    "label": "Patent complaint",
+    "stage": "service_or_initial_admin",
+    "development": "Outleads filed a patent infringement complaint and a proposed summons for Salesforce.",
+    "effect": "The proposed summons is an initial step toward notifying Salesforce.",
+    "limit": "The filing does not confirm service or identify which Salesforce technology is at issue."
+  },
+  "74725556": {
+    "focus": "9",
+    "refs": [
+      "9",
+      "1",
+      "6"
+    ],
+    "through": "2026-11-18",
+    "digest": "2217ca65144092761c934a3bc139b27ca4e3e771c67ab06717ad117e7adbad01",
+    "label": "Case management",
+    "stage": "service_or_initial_admin",
+    "development": "After Gerencia 360 Music filed its complaint against Suno, the clerk requested a copyright report and the court set an initial case management schedule.",
+    "effect": "These steps concern recording the suit and planning its progress.",
+    "limit": "The entries do not identify the specific works, describe their alleged use or decide infringement."
+  },
+  "74727267": {
+    "focus": "4",
+    "refs": [
+      "4",
+      "1"
+    ],
+    "through": "2026-08-31",
+    "digest": "79d3e42d3815ccc56b2d6e606711ff7ed135567da975c4c22d3601fe36faa9c7",
+    "label": "Jury demand",
+    "stage": "newly_filed",
+    "development": "Many Worlds 2T Innovations demanded a jury after filing a patent infringement complaint against OpenAI OpCo.",
+    "effect": "The demand concerns how disputed facts would be decided if the case went to trial.",
+    "limit": "The entry does not set a trial date or identify an accused OpenAI product."
+  },
+  "74759067": {
+    "focus": "5",
+    "refs": [
+      "5",
+      "1"
+    ],
+    "through": "2026-09-09",
+    "digest": "b9c564a4368f684f48370a32f9482c2a302e4aebea6a5d3c057951f05da8754a",
+    "label": "Filing procedures",
+    "stage": "service_or_initial_admin",
+    "development": "Vicor filed a patent infringement complaint against Flex. The court posted its standing order on sealed filings and redacted public versions.",
+    "effect": "The order describes how parties handle confidential material when filing.",
+    "limit": "A standing order does not establish that a particular document was sealed or that the patent allegations were proved."
+  },
+  "74770684": {
+    "focus": "4",
+    "refs": [
+      "4",
+      "1",
+      "3"
+    ],
+    "through": "2026-09-10",
+    "digest": "cbcd8e81c0d0e231087a3c2e3df9937643bbfeecf87171f138022d2fc754d982",
+    "label": "Rights identified",
+    "stage": "newly_filed",
+    "development": "The Association of Corporate Counsel demanded a jury in its case against The Suite. The docket lists copyright number TX0009611029 and two numbers in a separate patent and trademark report.",
+    "effect": "Those reports help identify which rights to check when reading the complaint.",
+    "limit": "The docket titles do not say how the defendant allegedly used the protected material."
+  },
+  "74791076": {
+    "focus": "1",
+    "refs": [
+      "1"
+    ],
+    "through": "2026-09-15",
+    "digest": "96d8136070731f9da0243d0a05daeca3a6af457d5d4d5cb5e34be83e5c5094f9",
+    "label": "Complaint filed",
+    "stage": "newly_filed",
+    "development": "Miada Yousfi filed a complaint in Maryland against the defendants in the Meta case, attaching six exhibits.",
+    "effect": "The docket lists a summons and exhibits with the opening complaint.",
+    "limit": "The exhibits have no descriptive titles here. Their contents and the specific allegations require the underlying documents."
+  },
+  "74863260": {
+    "focus": "1",
+    "refs": [
+      "1",
+      "2"
+    ],
+    "through": "2026-09-28",
+    "digest": "dae1d457672e7f647157ee4319affa18e03ae6daced2d09abbba5bf340cdf66e",
+    "label": "Complaint filed",
+    "stage": "newly_filed",
+    "development": "Emmanuel Bass named OpenAI, Anthropic, xAI, Sam Altman, Dario Amodei and Elon Musk in a single complaint.",
+    "effect": "The caption groups several organizations and individuals in one action.",
+    "limit": "The brief filing description does not explain the alleged conduct of any particular defendant."
+  },
+  "74864939": {
+    "focus": "5",
+    "refs": [
+      "5",
+      "1",
+      "3"
+    ],
+    "through": "2026-09-29",
+    "digest": "54bbf4e705f7864ad496a616f3e15fb1069253ce508e5a5cd7db2f6d835b71c4",
+    "label": "Patent complaint",
+    "stage": "service_or_initial_admin",
+    "development": "PulseLink attached five patent exhibits and five claim charts to its complaint against NVIDIA. It requested a jury, and the clerk issued a summons.",
+    "effect": "The charts are the place to look for the link between particular patent claims and NVIDIA technology.",
+    "limit": "The docket descriptions do not identify accused products or establish the accuracy of the comparisons."
+  },
+  "74987828": {
+    "focus": "2",
+    "refs": [
+      "2",
+      "1"
+    ],
+    "through": "2026-10-20",
+    "digest": "15cd9bbcc079691af9cb991ad81b6222a2048b0f0939116a57286fd01e663647",
+    "label": "Copyright filing",
+    "stage": "newly_filed",
+    "development": "Levine filed a complaint against Meta. The docket includes a report to the Register of Copyrights.",
+    "effect": "The report identifies the filing as a copyright matter.",
+    "limit": "The short entries do not specify the works involved or describe Meta’s alleged use of them."
+  },
+  "74984099": {
+    "focus": "7",
+    "refs": [
+      "7",
+      "1",
+      "2"
+    ],
+    "through": "2026-11-03",
+    "digest": "5864c9bfe9176cf4332b87bec947d68429438d5586db1544d4c698890b92b411",
+    "label": "Reassignment",
+    "stage": "service_or_initial_admin",
+    "development": "The court assigned Winspear’s copyright case against Meta to Judge Vince Chhabria.",
+    "effect": "The new assignment identifies the judge responsible for future proceedings.",
+    "limit": "The reassignment does not establish how the judge will treat any claim or whether other cases will be combined."
+  },
+  "75002159": {
+    "focus": "12",
+    "refs": [
+      "12",
+      "1",
+      "2"
+    ],
+    "through": "2026-12-11",
+    "digest": "898b8e9ce5ce1f1733304a47504cf35e1afb1afce2d17e2191575c462ef533f1",
+    "label": "Related cases requested",
+    "stage": "motion_practice",
+    "development": "Anthropic gave notice of a request to consider whether Reservoir Media’s copyright action should be related to other cases.",
+    "effect": "Related treatment could affect who manages the cases.",
+    "limit": "The notice does not identify a decision granting the request or resolve the copyright dispute."
+  },
+  "75056336": {
+    "focus": "486242002",
+    "refs": [
+      "486242002",
+      "1"
+    ],
+    "through": "2026-12-03",
+    "digest": "cd4e9a4ca16d974c34c00f09a5c6aeed35293aae31470649a072048dc228209e",
+    "label": "Conference scheduled",
+    "stage": "service_or_initial_admin",
+    "development": "Daily News, Chicago Tribune and Orlando Sentinel publishers filed a complaint against Brave Software with copyright registration exhibits. The court scheduled an initial conference.",
+    "effect": "The exhibits identify registrations the publishers rely on. The conference concerns case management.",
+    "limit": "The entries do not establish how Brave allegedly used the works or whether the court accepted that account."
+  },
+  "75073720": {
+    "focus": "6",
+    "refs": [
+      "6",
+      "1",
+      "2"
+    ],
+    "through": "2026-11-17",
+    "digest": "d63ad969f5a021b1ce980c58bcc689c6eacf575a6e0bd555f78d568e9f716d45",
+    "label": "Service waived",
+    "stage": "service_or_initial_admin",
+    "development": "The Cambronne plaintiffs filed executed waivers of service in their copyright case against SpaceX Super Intelligence entities. The complaint lists an exhibit of the plaintiffs’ works.",
+    "effect": "The waivers address how the defendants received notice.",
+    "limit": "The waivers establish no admission about the use of those works. The exhibit itself is needed to identify them."
+  },
+  "75109515": {
+    "focus": "6",
+    "refs": [
+      "6",
+      "1",
+      "3"
+    ],
+    "through": "2026-11-13",
+    "digest": "0194001934e17d3455e654e7b3502d1bea101f33fc6df547315a970cdbcaee3c",
+    "label": "Service recorded",
+    "stage": "service_or_initial_admin",
+    "development": "Flinn sued OpenAI OpCo for patent infringement. The patent report lists five patents, and a returned summons records service on November 13.",
+    "effect": "The service return confirms a procedural step beyond merely issuing a summons.",
+    "limit": "The entries do not identify which features allegedly infringe or indicate how OpenAI answered."
+  },
+  "75307458": {
+    "focus": "4",
+    "refs": [
+      "4",
+      "1"
+    ],
+    "through": "2026-12-04",
+    "digest": "5169609fa3c85fe80c964092c3e1dd57759f8f75edf10554d915e314cd2b915f",
+    "label": "Copyright filing",
+    "stage": "newly_filed",
+    "development": "Great Bowery, doing business as Trunk Archive, filed a copyright action naming Goodfire AI and ten unidentified defendants.",
+    "effect": "The complaint lists exhibits A through E. Those materials may help identify the works in dispute.",
+    "limit": "The docket does not describe the exhibits or identify the alleged uses of the works."
+  }
+}

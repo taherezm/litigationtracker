@@ -77,9 +77,14 @@ def status_change(raw):
     s = text(raw).lower().lstrip("* ")
     if re.fullmatch(r"civil case terminated\.?(?: \(.*)?", s):
         return "resolved"
+    if (s.startswith("joint stipulation and order staying ") and "so ordered" in s
+            and "all proceedings and deadlines in the above-captioned action are hereby stayed" in s):
+        return "stayed"
     if not court_entry(s) or re.search(
         r"\b(?:if|unless|would|should|may be|not (?:hereby )?(?:dismissed|stayed)|"
-        r"other (?:action|case)|related case|as to|only as|in part|in the event|"
+        r"other (?:action|case)|related case|as to|only as|in part|in the event|limited to|"
+        r"except|with leave to amend|with respect to|only against|against (?:one|defendant)|without closing|"
+        r"in associated cases|in case [0-9]|to the extent|in another case|some claims|"
         r"show cause|recommendation|remand(?:ed)?|on appeal|appeal from|"
         r"motion to reopen (?:is )?denied|denying .*?motion to reopen)\b", s
     ):
@@ -105,12 +110,17 @@ def event_type(entry):
     change = status_change(s)
     if change:
         return {"active": "resumed", "resolved": "closed", "stayed": "stay"}[change]
+    if re.search(r"^(?:filed in error|disregard|notice of filing error|filing error|electronic filing error)", s):
+        return "administrative"
     if re.match(r"^(?:first |second |third |consolidated |class action |verified |amended )*complaint\b", s):
         return "complaint"
     if re.match(r"^(?:notice of )?(?:partial )?(?:voluntary dismissal|stipulation of dismissal)", s):
         return "dismissal_notice"
     if re.match(r"^(?:amended )?answer\b", s):
         return "answer"
+    if re.search(r"\bfiled (?:a |the )?motion to dismiss\b", s) and not court_entry(s) and not re.match(
+            r"^(?:notice|order|memorandum|brief|declaration|response|reply|opposition|minute|motion)\b", s):
+        return "dismissal_request"
     if ADMIN.search(s[:140]):
         return "administrative"
     if re.match(r"^(?:memorandum|brief|declaration|reply|response|opposition|sur-?reply|affidavit)", s):
@@ -121,9 +131,13 @@ def event_type(entry):
         if re.match(r"^(?:notice of motion and |renewed |emergency |joint |unopposed |amended )*motion to dismiss\b", s):
             return "dismissal_request"
         return "request"
+    if "summons" in s or "service of" in s or "waiver of service" in s:
+        return "service"
     if re.match(r"^(?:joint |proposed )*(?:stipulation|proposed|letter motion|request)\b", s) and not court_entry(s):
         return "proposal"
     if court_entry(s):
+        if "in associated cases:" in s or s.startswith("order: in case "):
+            return "order"
         # Tie the operative verb directly to its object. Never combine unrelated
         # appearances of "granted" and "dismiss" in the same minute entry.
         if not re.search(r"\b(?:in part|as to|without prejudice|except|leave to amend|as moot|"
@@ -141,8 +155,6 @@ def event_type(entry):
         if re.search(r"(?:set|reset|reschedul|continu|time to|extension|extend|stipulation regarding briefing|scheduling|schedule)", s):
             return "scheduling"
         return "order"
-    if "summons" in s or "service of" in s or "waiver of service" in s:
-        return "service"
     return "other"
 
 
@@ -232,7 +244,11 @@ def supported_summary(result, evidence, kind):
                  r"because|therefore|deadline\w*|due|must|days?|weeks?|months?|"
                  r"stayed|lifted|appeal granted|awarded|sanctioned|ignore|instructions?)\b", s):
         return False
-    if re.search(r"\d|[$%]", s):
+    if re.search(r"\d|[$%]", s) or re.search(
+        r"\b(?:january|february|march|april|june|july|august|september|october|november|december|"
+        r"tomorrow|yesterday|next week|will|prevails|proved|dismissal of all claims|"
+        r"unlawful|ruled against|ruled for|thrown out|case ended|prevailing party)\b", s
+    ):
         return False
     quote = cited[target].lower()
     for stem, verb in [("den", r"den(?:ied|ies|ying|ial)"), ("grant", r"grant(?:ed|s|ing)?")]:
@@ -250,12 +266,14 @@ def supported_summary(result, evidence, kind):
             return False
         if ("granted" if kind == "grant" else "denied") not in s:
             return False
-    elif re.search(r"\b(?:ruled|ordered|decided|held that|found|approved|rejected|barred|allowed|"
+    if re.search(r"\b(?:ruled|ordered|decided|held that|found|approved|rejected|barred|allowed|"
                    r"invalidated|resolved|threw out|enjoined|blocked|struck|overruled|compelled)\b", s):
         return False
     if kind in {"request", "dismissal_request", "discovery_request", "proposal"} and not re.search(
         r"\b(?:filed|ask\w*|move[ds]|request\w*|seeks?|sought|propos\w*)\b", s
     ):
+        return False
+    if kind == "complaint" and not re.search(r"\b(?:fil\w*|alleg\w*|assert\w*|su(?:ed|es)|accus\w*)\b", s):
         return False
     if kind == "dismissal_request" and "dismiss" not in s:
         return False
@@ -266,6 +284,14 @@ def supported_summary(result, evidence, kind):
     ):
         return False
     combined = " ".join(cited.values()).lower()
+    # Reject a new proper name even when unrelated valid quotes were attached.
+    names = combined + " " + evidence["caption"].lower() + " " + evidence["court"].lower()
+    for word in re.findall(r"\b[A-Z][a-zA-Z]{2,}\b", summary):
+        if word.lower() not in names and word.lower() not in {
+            "the", "court", "judge", "plaintiff", "plaintiffs", "defendant", "defendants",
+            "both", "parties", "counsel", "after", "following", "this", "magistrate", "district"
+        }:
+            return False
     for term in ("amended", "copyright", "patent", "trademark", "discovery", "injunction",
                  "fraud", "defamation", "damages", "moot", "partial", "settlement", "appeal",
                  "antitrust", "privacy", "fair use", "infringement", "preliminary", "permanent"):

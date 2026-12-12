@@ -290,7 +290,8 @@ def main() -> None:
     pollable_cases = [
         case
         for case in cases
-        if case.get("status") != "resolved" and clean_text(case.get("courtlistener_docket_id"))
+        if (case.get("status") != "resolved" or case.get("docket_backlog"))
+        and clean_text(case.get("courtlistener_docket_id"))
     ]
     if not pollable_cases:
         last_run["entries_updated"] = 0
@@ -401,6 +402,11 @@ def main() -> None:
             )
         if case_new_entries:
             changed_case_count += 1
+        # Do not let a closure on the newest page strand older pages behind a cap.
+        if fully_fetched:
+            case.pop("docket_backlog", None)
+        else:
+            case["docket_backlog"] = True
         if rate_limited:
             docket_update_complete = False
             courtlistener_rate_limited = True

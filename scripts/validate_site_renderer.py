@@ -9,6 +9,10 @@ from pathlib import Path
 
 SUMMARY_RENDER = "escapeHtml(item.plain_language_summary || '')"
 REQUIRED_SNIPPETS = (
+    "renderBrief(item)",
+    "What remains unclear",
+    "entry.raw_text",
+    "data-ref=",
     "Activity Dates",
     "renderActivityDays(activityDays)",
     "publicEntryText(entry)",
@@ -16,6 +20,7 @@ REQUIRED_SNIPPETS = (
     "latestActivityDate(state.cases)",
 )
 FORBIDDEN_SNIPPETS = (
+    "statusLabel(status)",
     "Case Timeline",
     "Summary pending.",
     "Needs Review",

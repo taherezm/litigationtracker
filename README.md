@@ -20,7 +20,7 @@ Live tracker: [undergradtechlaw.org/tools/litigation-tracker](https://www.underg
 
 ## Current Public Version
 
-The public tracker is the static UI in `taherezm/undergradtechlaw` at `tools/litigation-tracker/`. This repository owns the canonical data and automation; each workflow run that reaches publication copies `data/cases.json` and `data/updates.json` into the site repo. Publication precedes the strict discovery-freshness check, so a run can publish valid progress and still end red when an incomplete discovery sweep has aged beyond its grace window. The browser page renders case counts, court counts, significant-ruling totals, and `Latest Activity` from the newest qualifying case activity. Per-case docket checkpoints remain in the canonical data for resumable polling but are not shown as a public statistic.
+The public tracker is the static UI in `taherezm/undergradtechlaw` at `tools/litigation-tracker/`. This repository owns the canonical data and automation; each workflow run that reaches publication copies `data/cases.json` and `data/updates.json` into the site repo. Publication precedes the strict discovery-freshness check, so a run can publish valid progress and still end red when an incomplete discovery sweep has aged beyond its grace window. The browser page renders case counts, court counts, stored docket entry totals, and `Latest Activity` from the newest qualifying case activity. Per-case docket checkpoints remain in the canonical data for resumable polling but are not shown as a public statistic.
 
 Daily docket polling and discovery run in separate rolling-hour quota windows. Per-case checkpoints, a discovery cursor that preserves query/page progress, durable pending classifier candidates, and a persisted request ledger let interrupted or budget-limited work continue without restarting a sweep. A successful run does not guarantee a visible activity change: new cards or entries appear only when qualifying cases or docket activity are found.
 
@@ -55,6 +55,9 @@ The static site repository (`taherezm/undergradtechlaw`) owns the browser UI. Th
 | `scripts/summarize.py` | Model-backed entry summaries, significance, posture/status updates, key rulings, and case-summary refresh. |
 | `scripts/discover_cases.py` | Paginated CourtListener/RSS search, resumable query/page state, durable classification work, rejection cache, and case creation. |
 | `scripts/run_discovery_passes.py` | Bounded automatic discovery drain; repeats resumable candidate-cap passes and stops on completion, quota/provider deferral, no progress, or job limits. |
+| `scripts/briefs.py` | Structured briefs, record limits, historical regeneration and citation checks. |
+| `scripts/evidence.py` | Source order, context selection, quote validation and conservative event classification. |
+| `scripts/record_notes.json` | Docket-specific historical interpretations with source numbers and a fingerprint of the reviewed record. |
 | `scripts/case_intelligence.py` | Deterministic case-card intelligence and public plain-language summaries. |
 | `scripts/regenerate_case_summaries.py` | Maintenance-only regeneration of case intelligence from existing data; not part of the scheduled job. |
 | `scripts/validate_tracker_data.py` | Publication guard for case/update shape, summaries, uniqueness, and pipeline warning state. |
@@ -68,7 +71,7 @@ The tracker uses three ETL stages across two daily workflow runs:
 1. `scripts/update_dockets.py`
    Polls CourtListener docket entries for every non-resolved tracked case from each case's own `docket_last_checked` checkpoint, appends new entries, and prepends recent activity records into `data/updates.json`. Run via `scripts/run_docket_update_passes.py`, which alternates docket and summarization passes.
 2. `scripts/summarize.py`
-   Summarizes unsummarized docket entries, classifies their litigation significance, updates procedural posture, records key rulings, marks resolved cases when appropriate, and regenerates structured case-level intelligence and public case summaries from the latest docket state.
+   Summarizes new entries using earlier evidence and rebuilds briefs. Docket evidence controls tracking status. Claude has no authority to set it.
 3. `scripts/discover_cases.py`
    Runs in a later quota window, searches every result page for new candidate cases, classifies AI/IP relevance, normalizes accepted candidates into case records, initializes `case_intelligence`, and writes them into `data/cases.json`. A persisted query/page/RSS cursor and durable pending candidates resume incomplete work; same-day reruns skip discovery only when no active cursor remains unless `FORCE_DISCOVERY` is set.
    The scheduled phase invokes it through `scripts/run_discovery_passes.py`, which automatically drains resumable five-candidate batches within explicit pass and wall-clock limits.
@@ -151,7 +154,7 @@ Accepted candidates are normalized into public case records. Each record gets:
 - structured `case_intelligence`;
 - a public plain-language case summary.
 
-Case-level summaries are deterministic and are generated from `case_intelligence`, not from a generic AI/IP template. When parsed materials identify only the caption and claim type, the summary uses a transparent fallback such as: "The complaint has been docketed, but the available parsed materials do not yet identify the specific AI system, works, data, or training/output theory at issue." Legacy non-boilerplate summary sentences may be used as source material during backfill, but banned boilerplate is never republished.
+Each card has a source-linked `brief`, a plain-language summary and a compatible `case_intelligence` record. A new case without docket descriptions displays the caption, filing metadata and a record limitation. Discovery labels alone do not establish legal claims.
 
 ## Docket Monitoring
 
@@ -222,77 +225,31 @@ At the same time, a recent-activity record is prepended to `data/updates.json`:
 
 Those `summary: null` values are an internal, same-run state only. `scripts/summarize.py` fills them before validation and publication. Validation blocks any unsummarized or placeholder docket activity from reaching the live tracker.
 
-### Status Inference
+### Status and scope
 
-Docket text is used to infer public case status directly. Terminal docket language such as dismissal, final judgment, mandate issuance, or settlement marks the case `resolved`; stay orders mark it `stayed`; later docket language lifting a stay returns it to `active`. The updater keeps polling every non-resolved case so stayed cases can move back to active automatically when the docket changes.
+The status field controls polling. `active` means keep checking, including when the outcome is uncertain. `stayed` records an explicit stay order and keeps polling. `resolved` requires affirmative docket-level closure evidence, and any unfinished pages still get fetched. The public label identifies a supported development. A party filing, settlement conference, partial dismissal, appellate remand or grant of a dismissal motion alone cannot close a case.
 
-The summarization stage may also classify an entry as `case_resolved` or return a posture update such as `Stayed`, `Dismissed`, `Settled`, or `Judgment`, and those structured values update the case status before publication.
+## Summarization and legal precision
 
-## Summarization and Legal Precision
+Claude receives a caption, court, target entry and up to seven earlier docket descriptions. References to the motion, responses and hearing take priority. The input excludes generated narratives and present-day case state. Same-day context requires known, lower court entry numbers. CourtListener IDs used for unnumbered entries cannot establish ordering that day.
 
-`summarize.py` processes docket entries that have raw text but no summary, up to the configured `MAX_SUMMARIES_PER_RUN` budget. It prompts the configured model provider to return strict JSON:
+The model can supply one factual sentence and up to four exact source excerpts. The script rejects missing or mismatched citations, unsupported decision language and extra fields such as proposed holdings and status. One repair is allowed. Administrative activity, failures and rejected drafts fall back to labeled excerpts. Semantic accuracy still requires checking the docket. A matching quotation does not prove every implication of a paraphrase.
 
-```json
-{
-  "summary": "The court denied the motion to dismiss.",
-  "significance": "significant_ruling",
-  "posture_update": "Motion Practice",
-  "key_holding": "The complaint plausibly alleged copyright infringement."
-}
-```
+## Case briefs
 
-Allowed significance values:
+The `brief` stores the development, its meaning, limits, source numbers, highlighted date, latest available date and record coverage. Each reference resolves to raw text inside that case. The associated page also links to the full CourtListener docket. These materials are docket descriptions. They can omit allegations, reasoning and entire filings.
 
-- `minor_update`
-- `significant_ruling`
-- `case_resolved`
+For the December 12 snapshot, 108 AI-assisted historical interpretations are keyed by CourtListener docket ID and anchored to the dated entries used. The other eight cases have only metadata. A source change invalidates its note. Later substantive activity takes priority while earlier context stays separately dated. Regeneration never sends the historical collection to Claude. It preserves raw entries, identifiers, filing dates and polling checkpoints. Unmatched legacy updates are marked separately and excluded from briefs.
 
-Allowed posture values:
-
-- `Filed`
-- `Motion Practice`
-- `Discovery`
-- `Summary Judgment`
-- `Trial`
-- `Appeal`
-- `Settled`
-- `Dismissed`
-- `Judgment`
-
-### Guardrails
-
-The summarizer is constrained by legal-precision rules:
-
-- describe docket activity, not ultimate liability, unless the entry itself reports a ruling;
-- use actor-specific phrasing (`Plaintiff filed`, `The court ordered`, `The judge denied`);
-- avoid saying a party "violated" the law unless a court has held that;
-- do not invent claims, holdings, deadlines, settlement posture, or procedural posture;
-- preserve uncertainty for notices, filings, scheduling entries, and administrative docket activity.
-
-Generated summaries are post-processed. The code removes repeated sentence blocks, rejects known bad phrases such as "violated copyright infringement rights," and falls back to a clipped raw-text summary when the model returns malformed or legally unsafe output.
-
-When an entry is classified as `significant_ruling`, a deduplicated key-ruling record is added to the case. When classified as `case_resolved`, the case is marked `resolved`. Matching records in `updates.json` are updated with the generated summary and significance.
-
-After docket-entry summarization, `summarize.py` refreshes every case's `case_intelligence` and regenerates `plain_language_summary`. This keeps case cards aligned with the most meaningful docket event rather than leaving them at the initial discovery summary.
-
-## Case-Level Intelligence
-
-`scripts/case_intelligence.py` owns deterministic case-card intelligence. It builds:
-
-- `claim_category`: a normalized category such as `copyright_training_data`, `copyright_news_or_publishing`, `patent_ai_software`, `trade_secret_or_transparency`, `privacy_or_consumer_protection`, or `unknown`.
-- `procedural_stage`: a machine-readable stage such as `newly_filed`, `motion_to_dismiss`, `discovery`, `stayed`, `appeal`, `significant_ruling`, `judgment`, or `resolved`.
-- `latest_meaningful_event`: the latest substantive event selected from key rulings, docket entries, and updates.
-- `case_theory`, `current_posture`, `why_it_matters`, and `latest_change`, which are composed into the public `plain_language_summary`.
-- `missing_information` and `confidence_level`, so low-information cases publish transparent limitations rather than generic prose.
-
-Meaningful-event selection prefers complaints, amended complaints, dispositive motions, substantive orders, stays, transfers, consolidation, severance, discovery orders, appeal activity, settlement notices, dismissals, and judgments. Routine items such as cover sheets, summonses, AO-121 notices, judge assignment, pro hac vice motions, appearances, filing-fee records, and hearing acknowledgments are ignored unless no substantive event is available.
-
-Regenerate all case-level intelligence and public case summaries from existing data with:
+To regenerate locally with no API credentials, run
 
 ```bash
 python scripts/regenerate_case_summaries.py
 python scripts/validate_tracker_data.py
+python -m unittest discover -s tests
 ```
+
+The site renderer lives in `taherezm/undergradtechlaw` under `tools/litigation-tracker/index.html`. Coordinate both repositories at release. The pipeline validates the renderer before it copies the JSON data. If daily updates have moved ahead, keep the newer canonical data, rerun the local regeneration and copy that result to the site. Keep the current quota ledger and cursor files.
 
 ## Scheduler State
 
@@ -407,7 +364,7 @@ This validates the generated JSON before it is published:
 - docket numbers cannot be duplicated within the same court.
 - case summaries, docket-entry summaries, update summaries, and key-ruling summaries cannot repeat the same sentence block.
 - placeholder summaries such as "no docket entry text" cannot leak into public data.
-- every case must have `case_intelligence` and a non-empty `plain_language_summary`.
+- every case must have a reproducible `brief`, `case_intelligence` and a non-empty `plain_language_summary`. The validator checks source references, status, provenance and Claude quotes against docket text.
 - case summaries cannot contain old boilerplate such as "The tracker is monitoring" or generic catch-all phrases about "AI systems, model outputs, or training data."
 - low-confidence intelligence must explain what information is missing.
 - stayed cases must mention the stay in `current_posture` or `plain_language_summary`.
@@ -418,6 +375,8 @@ This validates the generated JSON before it is published:
 
 This validates that the site repository still contains the expected tracker renderer contract before data is copied into it. It checks for required snippets such as:
 
+- `renderBrief(item)` and the uncertainty section
+- `entry.raw_text` and citation controls
 - `Activity Dates`
 - `renderActivityDays(activityDays)`
 - `publicEntryText(entry)`
@@ -434,6 +393,8 @@ This prevents the pipeline from publishing data into a site template that no lon
 ## Data Model
 
 ### Case Object
+
+- `brief` contains the source-linked reading and its limits.
 
 `data/cases.json` is the canonical case index. Each object contains:
 
@@ -459,6 +420,8 @@ This prevents the pipeline from publishing data into a site template that no lon
 - `discovered_date`: discovery date.
 
 ### Docket Entry Object
+
+- `summary_method` is `excerpt` or `claude`. Claude summaries also have exact `sources`.
 
 Each `docket_entries` item stores:
 

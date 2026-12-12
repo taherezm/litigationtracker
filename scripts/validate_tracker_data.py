@@ -14,8 +14,10 @@ from pathlib import Path
 from typing import Any
 
 try:
+    from scripts import briefs
     from scripts.case_intelligence import summary_boilerplate_fingerprint, validate_case_summary
 except ModuleNotFoundError:  # pragma: no cover - supports direct script execution.
+    import briefs
     from case_intelligence import summary_boilerplate_fingerprint, validate_case_summary  # type: ignore
 
 
@@ -119,6 +121,7 @@ def validate_cases(cases: Any) -> list[str]:
             errors.append(f"{label}: duplicate docket number {docket_number} in {court or 'unknown court'}.")
         seen_dockets.add(docket_key)
 
+        errors.extend(f"{label}: {message}" for message in briefs.errors(case))
         errors.extend(validate_case_summary(case))
         summary_text = clean_text(case.get("plain_language_summary")).lower()
         fingerprint = summary_boilerplate_fingerprint(case)

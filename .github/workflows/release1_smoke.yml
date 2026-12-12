@@ -1,13 +1,13 @@
-name: Release 1 read-only API check
+name: Release 1 offline checks
 on:
   push:
     branches: [codex/release-1-case-briefs]
-    paths: [.github/workflows/release1_smoke.yml]
+  pull_request:
+    branches: [main]
 permissions:
   contents: read
 jobs:
   check:
-    if: github.repository == 'taherezm/litigationtracker' && github.ref == 'refs/heads/codex/release-1-case-briefs'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
@@ -19,10 +19,6 @@ jobs:
           python-version: '3.11'
       - run: python -m pip install -r requirements.txt
       - run: python -m unittest discover -s tests
-      - name: Verify docket and Claude responses with production settings
-        env:
-          COURTLISTENER_API_KEY: ${{ secrets.COURTLISTENER_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          LEGAL_AI_MODEL: ${{ secrets.LEGAL_AI_MODEL }}
-        run: python -m scripts.smoke_briefs
-      - run: git diff --exit-code -- data/
+      - run: python scripts/regenerate_case_summaries.py
+      - run: python scripts/validate_tracker_data.py
+      - run: git diff --exit-code --stat -- data/

@@ -9,9 +9,11 @@ from pathlib import Path
 from typing import Any
 
 try:
+    from scripts.briefs import refresh_history
     from scripts.case_intelligence import refresh_all_case_intelligence
     from scripts.validate_tracker_data import validate_cases, validate_pipeline_state, validate_updates
 except ModuleNotFoundError:  # pragma: no cover - supports direct script execution.
+    from briefs import refresh_history
     from case_intelligence import refresh_all_case_intelligence  # type: ignore
     from validate_tracker_data import validate_cases, validate_pipeline_state, validate_updates  # type: ignore
 
@@ -23,14 +25,9 @@ UPDATES_PATH = DATA_DIR / "updates.json"
 LAST_RUN_PATH = DATA_DIR / "last_run.json"
 
 
-def load_json(path: Path, default: Any) -> Any:
-    if not path.exists():
-        return default
-    try:
-        with path.open("r", encoding="utf-8") as handle:
-            return json.load(handle)
-    except json.JSONDecodeError:
-        return default
+def load_json(path: Path) -> Any:
+    with path.open("r", encoding="utf-8") as handle:
+        return json.load(handle)
 
 
 def write_json(path: Path, data: Any) -> None:
@@ -48,9 +45,9 @@ def regenerate_cases(cases: list[dict[str, Any]], updates: list[dict[str, Any]])
 
 
 def main() -> int:
-    cases = load_json(CASES_PATH, [])
-    updates = load_json(UPDATES_PATH, [])
-    last_run = load_json(LAST_RUN_PATH, {})
+    cases = load_json(CASES_PATH)
+    updates = load_json(UPDATES_PATH)
+    last_run = load_json(LAST_RUN_PATH)
 
     if not isinstance(cases, list):
         print("cases.json must contain a list.", file=sys.stderr)
@@ -61,8 +58,10 @@ def main() -> int:
     if not isinstance(last_run, dict):
         last_run = {}
 
+    if not cases:
+        raise ValueError("Cannot regenerate an empty tracker.")
+    refresh_history(cases, updates)
     regenerate_cases(cases, updates)
-    write_json(CASES_PATH, cases)
 
     errors = validate_cases(cases)
     errors.extend(validate_updates(updates))
@@ -73,6 +72,8 @@ def main() -> int:
             print(f"- {error}", file=sys.stderr)
         return 1
 
+    write_json(CASES_PATH, cases)
+    write_json(UPDATES_PATH, updates)
     print(f"Regenerated case intelligence and public summaries for {len(cases)} cases.")
     return 0
 
