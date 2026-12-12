@@ -32,42 +32,6 @@ DOCKET_REFETCH_OVERLAP_DAYS = 2
 CHANGE_DETECTION_CHUNK_SIZE = 20
 CHANGE_DETECTION_MAX_PAGES = 3
 
-RESOLVED_PATTERNS = (
-    r"\bdismissed with prejudice\b",
-    r"\b(?:case|action|complaint) (?:is |was |hereby )?dismissed\b",
-    r"\border of dismissal\b",
-    r"\bnotice of voluntary dismissal\b",
-    r"\bclerk'?s judgment\b",
-    r"\b(?:final )?judgment (?:is |was |has been )?(?:entered|affirmed|reversed)\b",
-    r"\b(?:entered|enters) judgment\b",
-    r"\bmandate issued\b",
-    r"\bnotice of settlement\b",
-    r"\bcase (?:has been |is |was )?settled\b",
-    r"\bsettlement (?:has been |was |is )?(?:reached|approved)\b",
-)
-STAYED_PATTERNS = (
-    r"\bcase (?:is |was |hereby )?stayed\b",
-    r"\b(?:all )?(?:proceedings|deadlines|discovery|action) (?:are|is|be|shall be) (?:hereby )?stayed\b",
-    r"\bstaying (?:this )?(?:case|action|proceedings|deadlines|discovery)\b",
-    r"\border(?:ed)?[^.]{0,120}\bstay(?:ing|ed)? (?:this )?(?:case|action|proceedings|deadlines|discovery)\b",
-)
-STAY_LIFTED_PATTERNS = (
-    r"\bstay (?:is |was |has been )?(?:lifted|terminated|vacated|dissolved)\b",
-    r"\b(?:lifts|lifted|terminates|terminated|vacates|vacated|dissolves|dissolved) (?:the )?stay\b",
-    r"\bcase (?:is |was |has been )?reopened\b",
-)
-SUMMARY_JUDGMENT_PATTERNS = (
-    r"\b(?:filed|moves?|moved) (?:a |the )?motion for summary judgment\b",
-    r"\bsummary judgment motion\b",
-)
-APPEAL_PATTERNS = (
-    r"\bappellant\b",
-    r"\bappellee\b",
-    r"\bnotice of appeal\b",
-    r"\bappeal pending\b",
-)
-
-
 def utc_now() -> datetime:
     return datetime.now(timezone.utc)
 
@@ -310,37 +274,6 @@ def seed_missing_case_checkpoints(cases: list[dict[str, Any]], since: str) -> No
             case["docket_last_checked"] = since
 
 
-def matches_any(patterns: tuple[str, ...], text: str) -> bool:
-    return any(re.search(pattern, text, flags=re.IGNORECASE | re.DOTALL) for pattern in patterns)
-
-
-def infer_case_status(raw_text: str) -> str | None:
-    """Infer public case status from docket language without a manual review bucket."""
-    if matches_any(RESOLVED_PATTERNS, raw_text):
-        return "resolved"
-    if matches_any(STAY_LIFTED_PATTERNS, raw_text):
-        return "active"
-    if matches_any(STAYED_PATTERNS, raw_text):
-        return "stayed"
-    return None
-
-
-def infer_case_posture(raw_text: str, status: str | None = None) -> str | None:
-    if status == "stayed":
-        return "Stayed"
-    if status == "resolved":
-        if matches_any((r"\bsettlement\b", r"\bsettled\b"), raw_text):
-            return "Settled"
-        if matches_any((r"\bdismiss",), raw_text):
-            return "Dismissed"
-        return "Judgment"
-    if matches_any(SUMMARY_JUDGMENT_PATTERNS, raw_text):
-        return "Summary Judgment"
-    if matches_any(APPEAL_PATTERNS, raw_text):
-        return "Appeal"
-    return None
-
-
 def main() -> None:
     load_dotenv()
     cases = load_json(CASES_PATH, [])
@@ -449,14 +382,12 @@ def main() -> None:
                 "summary": None,
                 "significance": None,
             }
+            if raw_entry.get("id"):
+                new_entry["courtlistener_entry_id"] = str(raw_entry["id"])
+            if not first_value(raw_entry, ("entry_number", "entryNumber", "number")):
+                new_entry["unnumbered"] = True
             case.setdefault("docket_entries", []).append(new_entry)
             case_new_entries += 1
-            inferred_status = infer_case_status(raw_text)
-            if inferred_status:
-                case["status"] = inferred_status
-            inferred_posture = infer_case_posture(raw_text, inferred_status or clean_text(case.get("status")))
-            if inferred_posture:
-                case["procedural_posture"] = inferred_posture
             new_updates.append(
                 {
                     "case_id": case.get("id"),

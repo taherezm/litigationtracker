@@ -1,0 +1,28 @@
+name: Release 1 read-only API check
+on:
+  push:
+    branches: [codex/release-1-case-briefs]
+    paths: [.github/workflows/release1_smoke.yml]
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.repository == 'taherezm/litigationtracker' && github.ref == 'refs/heads/codex/release-1-case-briefs'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - name: Check three public docket entries and Claude summaries
+        env:
+          COURTLISTENER_API_KEY: ${{ secrets.COURTLISTENER_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LEGAL_AI_MODEL: ${{ secrets.LEGAL_AI_MODEL }}
+        run: python -m scripts.smoke_briefs
+      - run: git diff --exit-code -- data/
