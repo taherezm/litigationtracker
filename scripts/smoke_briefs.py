@@ -23,9 +23,14 @@ def check(client, model, cases, docket, ref, kind):
     target = next(e for e in case["docket_entries"] if evidence.number(e) == ref)
     # Same v4 endpoint, response normalization, client, credentials and quota ledger as polling.
     page = client.get_json(update_dockets.DOCKET_ENTRIES_URL,
-                           params={"docket": docket, "date_filed__gte": target["date"],
+                           params={"docket": docket, "entry_number": ref, "date_filed__gte": target["date"],
+                                   "date_filed__lte": target["date"],
                                    "order_by": "-entry_number", "page_size": 50})
-    item = next(r for r in page["results"] if update_dockets.normalize_entry_number(r) == ref)
+    rows = [r for r in page["results"] if update_dockets.normalize_entry_number(r) == ref]
+    if len(rows) != 1:
+        print(f"Expected one docket match, received {len(rows)} of {len(page['results'])} rows")
+        return False
+    item = rows[0]
     if update_dockets.entry_date(item) != target["date"] or update_dockets.entry_text(item) != target["raw_text"]:
         raise ValueError("docket mismatch")
     target["raw_text"] = update_dockets.entry_text(item)

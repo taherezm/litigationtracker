@@ -13,7 +13,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-from anthropic import Anthropic
+from anthropic import APIConnectionError, Anthropic
 from dotenv import load_dotenv
 
 try:
@@ -145,7 +145,9 @@ def anthropic_message(client: Anthropic, prompt: str, max_tokens: int) -> str:
             return "".join(parts).strip()
         except Exception as exc:
             status = getattr(exc, "status_code", None)
-            if (status == 429 or (isinstance(status, int) and status >= 500)) and attempt < MAX_RETRIES:
+            transient = (isinstance(exc, APIConnectionError) or status == 429
+                         or (isinstance(status, int) and status >= 500))
+            if transient and attempt < MAX_RETRIES:
                 backoff_sleep(attempt)
                 continue
             raise
@@ -192,7 +194,8 @@ Record follows.
         try:
             response = anthropic_message(client, prompt, max_tokens=750)
         except Exception as exc:
-            print(f"Model unavailable ({type(exc).__name__}). Using docket excerpt.")
+            cause = type(exc.__cause__).__name__
+            print(f"Model unavailable ({type(exc).__name__}, {cause}). Using docket excerpt.")
             break
         try:
             result = parse_json_object(response)
