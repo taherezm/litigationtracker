@@ -1,7 +1,6 @@
 """Read three public entries and check the actual production Claude adapter, without publishing."""
 
 import json
-import os
 import shutil
 import tempfile
 from pathlib import Path
@@ -51,9 +50,9 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         dest = Path(tmp) / "requests.json"
         shutil.copyfile(summarize.DATA_DIR / "cl_request_log.json", dest)
-        client = CourtListenerClient(os.environ["COURTLISTENER_API_KEY"], ledger=RequestLedger(dest),
+        client = CourtListenerClient(summarize.require_env("COURTLISTENER_API_KEY"), ledger=RequestLedger(dest),
                                      time_budget_seconds=90)
-        model = Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"], timeout=30, max_retries=0)
+        model = Anthropic(api_key=summarize.require_env("ANTHROPIC_API_KEY"), timeout=30, max_retries=0)
         passed = 0
         for sample in SAMPLES:
             try:
