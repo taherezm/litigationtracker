@@ -1,5 +1,77 @@
 [
   {
+    "case_id": "king-v-snowflake-inc",
+    "case_name": "King v. Snowflake Inc.",
+    "entry_date": "2026-12-10",
+    "summary": "The court issued a summons to Snowflake Inc. , formally notifying the company that it has been sued and must respond to the complaint filed by plaintiff King.",
+    "significance": "minor_update",
+    "entry_number": "6",
+    "logged_at": "2026-12-12T06:35:41Z"
+  },
+  {
+    "case_id": "king-v-snowflake-inc",
+    "case_name": "King v. Snowflake Inc.",
+    "entry_date": "2026-12-10",
+    "summary": "The court assigned this case to Magistrate Judge Lisa J. Cisneros and issued standard new-case administrative instructions, including a requirement that plaintiff's counsel serve the complaint, summons, and standing orders on the opposing party. The parties must consent to or decline magistrate judge jurisdiction by December 24, 2026, and a scheduling order will follow within two business days.",
+    "significance": "minor_update",
+    "entry_number": "5",
+    "logged_at": "2026-12-12T06:35:41Z"
+  },
+  {
+    "case_id": "king-v-snowflake-inc",
+    "case_name": "King v. Snowflake Inc.",
+    "entry_date": "2026-12-10",
+    "summary": "The court filed a standard administrative report notifying the U. S. Copyright Office of a copyright-related action in this case, as required by federal procedure. This is a routine notice and does not reflect any ruling or determination on the merits.",
+    "significance": "minor_update",
+    "entry_number": "4",
+    "logged_at": "2026-12-12T06:35:41Z"
+  },
+  {
+    "case_id": "king-v-snowflake-inc",
+    "case_name": "King v. Snowflake Inc.",
+    "entry_date": "2026-12-10",
+    "summary": "Plaintiff Ross King filed a Certificate of Interested Entities, a standard disclosure identifying any persons or organizations with a financial interest in the outcome of the case.",
+    "significance": "minor_update",
+    "entry_number": "3",
+    "logged_at": "2026-12-12T06:35:41Z"
+  },
+  {
+    "case_id": "king-v-snowflake-inc",
+    "case_name": "King v. Snowflake Inc.",
+    "entry_date": "2026-12-10",
+    "summary": "Plaintiff's attorney David Wissbroecker filed a proposed summons in this case on December 10, 2026, a standard early-stage administrative step used to formally notify the defendant of the lawsuit.",
+    "significance": "minor_update",
+    "entry_number": "2",
+    "logged_at": "2026-12-12T06:35:41Z"
+  },
+  {
+    "case_id": "king-v-snowflake-inc",
+    "case_name": "King v. Snowflake Inc.",
+    "entry_date": "2026-12-10",
+    "summary": "Plaintiff Ross King filed a class action complaint against Snowflake Inc. in the Northern District of California on December 10, 2026, paying the $411 filing fee to initiate the lawsuit.",
+    "significance": "minor_update",
+    "entry_number": "1",
+    "logged_at": "2026-12-12T06:35:41Z"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-12-11",
+    "summary": "Plaintiffs Reservoir Media Management, Inc. , Reservoir Media Management (UK) Limited, and Shapiro, Bernstein & Co. Limited filed a motion seeking permission for attorney Andrew H. Davis to appear in this case on a one-time basis, accompanied by a $350 filing fee.",
+    "significance": "minor_update",
+    "entry_number": "25",
+    "logged_at": "2026-12-12T06:35:41Z"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-12-11",
+    "summary": "Plaintiffs Reservoir Media Management, Inc. , Reservoir Media Management (UK) Limited, and Shapiro, Bernstein & Co. Limited filed a motion seeking court permission for attorney David Niemierzycki to appear in this case on a pro hac vice basis, along with the required $350 filing fee.",
+    "significance": "minor_update",
+    "entry_number": "24",
+    "logged_at": "2026-12-12T06:35:41Z"
+  },
+  {
     "case_id": "boone-newsmedia-inc-v-microsoft-corporation",
     "case_name": "Boone Newsmedia, Inc. v. Microsoft Corporation",
     "entry_date": "2026-12-09",
