@@ -84,6 +84,7 @@ def main() -> int:
     total_summaries_generated = 0
     caught_up = False
     stopped_on_rate_limit = False
+    rotated = False
 
     # The flag describes this run only; clear any carryover from a previous
     # run so one throttled job does not mark every later job as rate-limited.
@@ -115,7 +116,12 @@ def main() -> int:
             )
             break
 
-    if not caught_up and not stopped_on_rate_limit:
+        if last_run.get("docket_rotation_remaining") and not last_run.get("docket_entry_cap_reached"):
+            rotated = True
+            print(f"Direct batch finished. {last_run['docket_rotation_remaining']} dockets remain in rotation.")
+            break
+
+    if not caught_up and not stopped_on_rate_limit and not rotated:
         emit_warning(
             f"Docket update still incomplete after {max_passes} passes; publishing summarized data and "
             "retrying the remaining window on the next run."

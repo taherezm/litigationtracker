@@ -21,6 +21,8 @@ class WorkflowContractTests(unittest.TestCase):
         cls.readme = README_PATH.read_text(encoding="utf-8")
 
     def test_quota_heavy_phases_use_separate_schedules(self) -> None:
+        self.assertIn("- cron: '17 1 * * *'", self.workflow)
+        self.assertIn("github.event.schedule == '17 1 * * *'", self.workflow)
         self.assertIn("- cron: '17 13 * * *'", self.workflow)
         self.assertIn("- cron: '47 18 * * *'", self.workflow)
         self.assertIn("github.event.schedule == '17 13 * * *' || inputs.phase == 'dockets'", self.workflow)
@@ -50,9 +52,11 @@ class WorkflowContractTests(unittest.TestCase):
         health_at = self.workflow.index("python scripts/validate_tracker_data.py --enforce-pipeline-freshness")
         self.assertLess(publish_at, health_at)
 
-    def test_quota_configuration_is_tier_aware_and_batching_stays_disabled(self) -> None:
+    def test_daily_budget_and_no_checkpoint_advancement_from_search(self) -> None:
         self.assertIn("CL_REQUESTS_PER_HOUR: ${{ vars.CL_REQUESTS_PER_HOUR }}", self.workflow)
-        self.assertIn("CL_BATCHED_CHANGE_DETECTION: 0", self.workflow)
+        self.assertIn("MAX_DIRECT_DOCKETS: 28", self.workflow)
+        self.assertNotIn("CL_BATCHED_CHANGE_DETECTION: 1", self.workflow)
+        self.assertIn("ref: main", self.workflow)
         self.assertNotIn("10 / 100 / 250", self.workflow)
 
     def test_readme_badge_tracks_the_latest_main_pipeline_run(self) -> None:

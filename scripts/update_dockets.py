@@ -30,7 +30,6 @@ COURTLISTENER_SEARCH_URL = f"{COURTLISTENER_BASE}/api/rest/v4/search/"
 DEFAULT_MAX_SUMMARIES_PER_RUN = 100
 DOCKET_REFETCH_OVERLAP_DAYS = 2
 CHANGE_DETECTION_CHUNK_SIZE = 20
-CHANGE_DETECTION_MAX_PAGES = 3
 
 def utc_now() -> datetime:
     return datetime.now(timezone.utc)
@@ -136,7 +135,7 @@ def fetch_new_entries(
     seen_urls: set[str] = set()
     while next_url:
         if next_url in seen_urls:
-            break
+            raise ValueError("CourtListener returned a repeated page")
         seen_urls.add(next_url)
         try:
             data = client.get_json(next_url, params=params)
@@ -144,7 +143,9 @@ def fetch_new_entries(
             print(f"Warning: stopped docket update after CourtListener rate limit: {docket_id} ({exc})")
             return new_entries, False, True
         results = data.get("results")
-        if isinstance(results, list):
+        if not isinstance(results, list):
+            raise ValueError("CourtListener docket response is missing results")
+        if results:
             for item in results:
                 if not isinstance(item, dict):
                     continue
@@ -166,82 +167,46 @@ def fetch_new_entries(
     return new_entries, True, False
 
 
-def batched_change_detection_enabled() -> bool:
-    return (os.environ.get("CL_BATCHED_CHANGE_DETECTION") or "").strip().lower() in {"1", "true", "yes"}
+def recent_docket_ids(client: CourtListenerClient, cases: list[dict[str, Any]], today: date) -> set[str]:
+    """Use indexed RECAP activity only for priority. Never advance a checkpoint here."""
+    ids = [str(case["courtlistener_docket_id"]) for case in cases]
+    result = set()
+    floor = (today - timedelta(days=1)).isoformat()
+    # Type r groups documents by docket. Take only one page per group to
+    # leave room in the shared budget for direct reads and new-case discovery.
+    for start in range(0, len(ids), CHANGE_DETECTION_CHUNK_SIZE):
+        chunk = ids[start:start + CHANGE_DETECTION_CHUNK_SIZE]
+        params = {"type": "r", "page_size": 20,
+                  "q": f"docket_id:({' OR '.join(chunk)}) AND entry_date_filed:[{floor} TO *]"}
+        try:
+            data = client.get_json(COURTLISTENER_SEARCH_URL, params=params)
+        except RateLimitExceeded:
+            raise
+        except Exception as exc:
+            print(f"Warning: recent activity lookup unavailable ({type(exc).__name__}). Using direct polling.")
+            break
+        rows = data.get("results") if isinstance(data, dict) else None
+        if not isinstance(rows, list):
+            print("Warning: unexpected activity lookup response. Using direct polling.")
+            break
+        for row in rows:
+            if isinstance(row, dict):
+                docket_id = clean_text(first_value(row, ("docket_id", "docketId", "docket")))
+                if docket_id in chunk:
+                    result.add(docket_id)
+    return result
 
 
-def detect_active_docket_ids(
-    client: CourtListenerClient,
-    pollable_cases: list[dict[str, Any]],
-    since_lookup: dict[str, str],
-) -> set[str] | None:
-    """Use the RECAP search API to find which tracked dockets have fresh entries.
-
-    One fielded search query can cover ~20 dockets at once, so on quiet days
-    the whole 40+ docket sweep costs a handful of requests instead of one per
-    docket — freeing most of the daily quota for backfills and discovery.
-
-    Returns the set of courtlistener_docket_ids with activity on/after each
-    chunk's oldest checkpoint, or None on any error or unexpected response
-    shape, in which case the caller falls back to the per-docket loop.
-    False positives are harmless (that docket just gets polled normally);
-    the fallback path exists because a silent false negative would not be.
-    """
-    docket_ids = [clean_text(case.get("courtlistener_docket_id")) for case in pollable_cases]
-    docket_ids = [docket_id for docket_id in docket_ids if docket_id]
-    if not docket_ids:
-        return set()
-
-    active: set[str] = set()
-    for start in range(0, len(docket_ids), CHANGE_DETECTION_CHUNK_SIZE):
-        chunk = docket_ids[start : start + CHANGE_DETECTION_CHUNK_SIZE]
-        floors = [since_lookup.get(docket_id, "") for docket_id in chunk]
-        floors = [floor for floor in floors if floor]
-        if not floors:
-            return None
-        floor = min(floors)
-        id_clause = " OR ".join(chunk)
-        params: dict[str, Any] | None = {
-            "q": f"docket_id:({id_clause}) AND entry_date_filed:[{floor} TO *]",
-            "type": "r",
-            "page_size": 50,
-        }
-        next_url = COURTLISTENER_SEARCH_URL
-        seen_urls: set[str] = set()
-        pages = 0
-        while next_url and pages < CHANGE_DETECTION_MAX_PAGES:
-            if next_url in seen_urls:
-                break
-            seen_urls.add(next_url)
-            try:
-                data = client.get_json(next_url, params=params)
-            except RateLimitExceeded:
-                raise
-            except Exception as exc:  # Any API-shape surprise means: fall back.
-                print(f"Warning: batched change detection failed ({exc}); falling back to per-docket polling.")
-                return None
-            results = data.get("results")
-            if not isinstance(results, list):
-                print("Warning: batched change detection returned unexpected shape; falling back.")
-                return None
-            for item in results:
-                if not isinstance(item, dict):
-                    continue
-                hit = clean_text(first_value(item, ("docket_id", "docketId", "docket")))
-                if hit:
-                    active.add(hit)
-            pages += 1
-            next_value = clean_text(data.get("next"))
-            if next_value.startswith("/"):
-                next_url = f"{COURTLISTENER_BASE}{next_value}"
-            else:
-                next_url = next_value
-            params = None
-        if next_url and pages >= CHANGE_DETECTION_MAX_PAGES:
-            # Too much activity to page through cheaply; treat the whole chunk
-            # as active so nothing is skipped on a false negative.
-            active.update(chunk)
-    return active
+def daily_batch(cases, recent, limit, since):
+    """Reserve half the batch for the oldest checkpoints, even on a busy day."""
+    oldest = sorted(cases, key=lambda case: case_since_date(case, since))
+    if not limit or len(oldest) <= limit:
+        return oldest
+    priority = [c for c in oldest if c.get("docket_backlog") or str(c["courtlistener_docket_id"]) in recent]
+    first = priority[:limit // 2]
+    selected = {str(c["courtlistener_docket_id"]) for c in first}
+    rest = [c for c in oldest if str(c["courtlistener_docket_id"]) not in selected]
+    return (first + rest)[:limit]
 
 
 def last_run_date(last_run: dict[str, Any]) -> str:
@@ -270,7 +235,7 @@ def case_since_date(case: dict[str, Any], global_since: str) -> str:
 
 def seed_missing_case_checkpoints(cases: list[dict[str, Any]], since: str) -> None:
     for case in cases:
-        if not parse_iso_date(case.get("docket_last_checked")):
+        if not parse_iso_date(case.get("docket_last_checked")) and case.get("docket_entries"):
             case["docket_last_checked"] = since
 
 
@@ -293,6 +258,8 @@ def main() -> None:
         if (case.get("status") != "resolved" or case.get("docket_backlog"))
         and clean_text(case.get("courtlistener_docket_id"))
     ]
+    last_run["docket_rotation_remaining"] = 0
+    last_run["dockets_checked"] = 0
     if not pollable_cases:
         last_run["entries_updated"] = 0
         last_run["docket_update_complete"] = True
@@ -319,43 +286,24 @@ def main() -> None:
     now = utc_now().replace(microsecond=0).isoformat().replace("+00:00", "Z")
     today = utc_now().date().isoformat()
 
-    # Stalest checkpoints first so a rate-limited run still rotates coverage
-    # across every open docket instead of starving the cases listed last.
-    pollable_cases.sort(key=lambda case: case_since_date(case, since))
-
-    # Optional cheap pre-pass: one batched search per ~20 dockets tells us
-    # which dockets actually have new activity. Quiet dockets get their
-    # checkpoints advanced without a per-docket request.
-    active_docket_ids: set[str] | None = None
-    if batched_change_detection_enabled():
-        since_lookup = {
-            clean_text(case.get("courtlistener_docket_id")): case_since_date(case, since)
-            for case in pollable_cases
-        }
+    # A rolling daily quota is shared with discovery. Even if RECAP has no
+    # indexed documents for a case, it stays in the oldest-first rotation.
+    limit = max(0, int(os.environ.get("MAX_DIRECT_DOCKETS") or 0))
+    total = len(pollable_cases)
+    recent = set()
+    if limit and total > limit:
         try:
-            active_docket_ids = detect_active_docket_ids(client, pollable_cases, since_lookup)
-        except RateLimitExceeded as exc:
-            print(f"Warning: stopped docket update during change detection: {exc}")
-            docket_update_complete = False
+            recent = recent_docket_ids(client, pollable_cases, utc_now().date())
+        except RateLimitExceeded:
             courtlistener_rate_limited = True
-            active_docket_ids = None
+            docket_update_complete = False
             pollable_cases = []
-        if active_docket_ids is not None:
-            quiet = 0
-            for case in pollable_cases:
-                docket_id = clean_text(case.get("courtlistener_docket_id"))
-                if docket_id and docket_id not in active_docket_ids:
-                    case["docket_last_checked"] = today
-                    quiet += 1
-            pollable_cases = [
-                case
-                for case in pollable_cases
-                if clean_text(case.get("courtlistener_docket_id")) in active_docket_ids
-            ]
-            print(
-                f"Change detection: {len(pollable_cases)} docket(s) with activity, "
-                f"{quiet} quiet docket(s) advanced without polling."
-            )
+    pollable_cases = daily_batch(pollable_cases, recent, limit, since)
+    remaining = total - len(pollable_cases)
+    if remaining:
+        docket_update_complete = False
+        last_run["docket_rotation_remaining"] = remaining
+        print(f"Indexed activity on {len(recent)} dockets. Checking {len(pollable_cases)} of {total} directly.")
 
     for case in pollable_cases:
         budget = summary_cap - len(new_updates)
@@ -413,6 +361,7 @@ def main() -> None:
             break
         if fully_fetched:
             case["docket_last_checked"] = today
+            last_run["dockets_checked"] += 1
         else:
             docket_update_complete = False
             docket_entry_cap_reached = True
@@ -435,6 +384,7 @@ def main() -> None:
             f"Warning: summary cap reached at {summary_cap}; "
             "remaining dockets resume from their saved checkpoints on the next pass."
         )
+    print(f"Completed {last_run['dockets_checked']} direct docket checks.")
     print(f"Updated {len(new_updates)} entries across {changed_case_count} cases.")
 
 

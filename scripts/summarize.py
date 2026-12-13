@@ -93,7 +93,7 @@ def docket_floor_from_case_checkpoints(cases: list[dict[str, Any]]) -> str | Non
     checkpoints = [
         parsed
         for case in cases
-        if isinstance(case, dict)
+        if isinstance(case, dict) and (case.get("status") != "resolved" or case.get("docket_backlog"))
         for parsed in [parse_iso_date_helper(case.get("docket_last_checked"))]
         if parsed is not None
     ]

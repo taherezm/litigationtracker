@@ -13,14 +13,14 @@ Live tracker: [undergradtechlaw.org/tools/litigation-tracker](https://www.underg
 - Source repository: `taherezm/litigationtracker`
 - Public site repository: `taherezm/undergradtechlaw`
 - Public data path: `tools/litigation-tracker/cases.json` and `tools/litigation-tracker/updates.json`
-- Schedule: docket polling at `13:17 UTC`; discovery at `18:47 UTC` every day
+- Docket checks are scheduled at 01:17 and 13:17 UTC. Discovery runs at 18:47 UTC each day.
 - Pipeline: run one quota-isolated phase, validate JSON, publish progress, then enforce discovery freshness
 - Cost controls: discovery classifies at most 5 candidates per pass and automatically runs up to 20 passes or 45 minutes per job; docket summaries are capped at 100 new entries per pass, with up to 2 passes per job
 - Publication rule: unsummarized or placeholder docket activity is not allowed into public JSON
 
 ## Current Public Version
 
-The public tracker is the static UI in `taherezm/undergradtechlaw` at `tools/litigation-tracker/`. This repository owns the canonical data and automation; each workflow run that reaches publication copies `data/cases.json` and `data/updates.json` into the site repo. Publication precedes the strict discovery-freshness check, so a run can publish valid progress and still end red when an incomplete discovery sweep has aged beyond its grace window. The browser page renders case counts, court counts, stored docket entry totals, and `Latest Activity` from the newest qualifying case activity. Per-case docket checkpoints remain in the canonical data for resumable polling but are not shown as a public statistic.
+The public tracker is the static UI in `taherezm/undergradtechlaw` at `tools/litigation-tracker/`. This repository owns the canonical data and automation; each workflow run that reaches publication copies `data/cases.json` and `data/updates.json` into the site repo. Publication precedes the strict discovery-freshness check, so a run can publish valid progress and still end red when an incomplete discovery sweep has aged beyond its grace window. The browser page renders case counts, court counts, significant-ruling totals, and `Latest Activity` from the newest qualifying case activity. Per-case docket checkpoints remain in the canonical data for resumable polling but are not shown as a public statistic.
 
 Daily docket polling and discovery run in separate rolling-hour quota windows. Per-case checkpoints, a discovery cursor that preserves query/page progress, durable pending classifier candidates, and a persisted request ledger let interrupted or budget-limited work continue without restarting a sweep. A successful run does not guarantee a visible activity change: new cards or entries appear only when qualifying cases or docket activity are found.
 
@@ -51,7 +51,7 @@ The static site repository (`taherezm/undergradtechlaw`) owns the browser UI. Th
 | `.github/workflows/scheduled_update.yml` | Quota-isolated daily orchestration, validation, health enforcement, and publication to both repositories. |
 | `scripts/cl_client.py` | Shared CourtListener HTTP client, rolling-window pacing, persisted request ledger, retries, and run-budget deferral. |
 | `scripts/run_docket_update_passes.py` | Bounded update/summarize loop; aggregates per-pass results and stops on completion or client deferral. |
-| `scripts/update_dockets.py` | Docket polling, entry deduplication, per-case checkpoints, status inference, and optional batched change detection. |
+| `scripts/update_dockets.py` | Recent activity hints, direct reads, entry deduplication and per-case checkpoints. |
 | `scripts/summarize.py` | Model-backed entry summaries, significance, posture/status updates, key rulings, and case-summary refresh. |
 | `scripts/discover_cases.py` | Paginated CourtListener/RSS search, resumable query/page state, durable classification work, rejection cache, and case creation. |
 | `scripts/run_discovery_passes.py` | Bounded automatic discovery drain; repeats resumable candidate-cap passes and stops on completion, quota/provider deferral, no progress, or job limits. |
@@ -69,7 +69,7 @@ The static site repository (`taherezm/undergradtechlaw`) owns the browser UI. Th
 The tracker uses three ETL stages across two daily workflow runs:
 
 1. `scripts/update_dockets.py`
-   Polls CourtListener docket entries for every non-resolved tracked case from each case's own `docket_last_checked` checkpoint, appends new entries, and prepends recent activity records into `data/updates.json`. Run via `scripts/run_docket_update_passes.py`, which alternates docket and summarization passes.
+   Rotates through tracked CourtListener dockets, reading selected cases from each case's own `docket_last_checked` checkpoint, appends new entries, and prepends recent activity records into `data/updates.json`. Run via `scripts/run_docket_update_passes.py`, which alternates docket and summarization passes.
 2. `scripts/summarize.py`
    Summarizes new entries using earlier evidence and rebuilds briefs. Docket evidence controls tracking status. Claude has no authority to set it.
 3. `scripts/discover_cases.py`
@@ -191,7 +191,11 @@ Before each request, the client consults `data/cl_request_log.json`, waits until
 
 Rolling-window waits, server `Retry-After` values, transport retries, and 5xx backoff must fit within `CL_TIME_BUDGET_SECONDS`. If a wait would exceed the remaining process budget, the client raises `RateLimitExceeded`; callers publish completed progress, preserve unfinished checkpoints, and defer the rest to a later daily run instead of sleeping indefinitely. The two scheduled phases are nominally separated by five and a half hours, so docket polls and paginated discovery queries normally avoid the same effective hourly window; the shared ledger still protects delayed or queued overlaps.
 
-`CL_BATCHED_CHANGE_DETECTION` remains disabled in production. RECAP search indexing can lag or omit documentless activity, and a valid empty response would currently advance quiet checkpoints. Do not enable it until an observe-only canary compares it against full docket polling over multiple days and proves that it has no false negatives.
+The two scheduled docket runs check the RECAP index for recent activity across monitored dockets in groups of 20. Each run makes direct reads for up to 28 dockets per pass. At most half the slots go first to recent activity or unfinished pages, with the remainder filled from the oldest direct checkpoints. An empty or unavailable search result never advances a case. Filing dates overlap by two days. The next scheduled job resumes unfinished work, including when a rate limit interrupts the batch.
+
+With 112 monitored dockets this typically takes six index requests and 28 single-page reads per pass. Two normal passes a day plus 38 discovery queries use about 106 requests before pagination, retries and extra discovery lookups. The shared rolling ledger still controls all requests. A daily check is not a guarantee of a same-day direct read for every case. The RECAP index can lag or omit documentless entries.
+
+The published website keeps the existing cards and Details control. The expanded card contains the interpretation, its limits, source text, activity dates and key rulings. An open, visible page revalidates the data every 15 minutes and on return after five minutes. A transient fetch failure retains the last successful view.
 
 ### Entry Deduplication
 
@@ -310,7 +314,7 @@ When `docket_entry_cap_reached` is `true`, the run hit the configured summary bu
 
 ## Publication Flow
 
-GitHub Actions runs `.github/workflows/scheduled_update.yml` twice daily: docket polling at `13:17 UTC` and discovery at `18:47 UTC`. Manual dispatch requires choosing the `dockets` or `discovery` phase. The workflow's concurrency queue serializes overlapping runs without replacing pending work. Each case polls from its own checkpoint with a two-day overlap; discovery resumes from its saved cursor and anchored window.
+GitHub Actions runs the scheduled workflow on main twice a day for docket activity and once for new-case discovery. No manual dispatch is required. Queued runs check out the latest main so they resume from up-to-date checkpoints. The manual dockets and discovery options remain available for recovery.
 
 The job runs on Ubuntu with Python 3.11:
 
@@ -482,7 +486,7 @@ Optional environment variables:
 - `CL_SAFETY_MARGIN`: requests reserved from each rolling window. Defaults to `1`, making the default effective caps `4 / 49 / 124`.
 - `CL_TIME_BUDGET_SECONDS`: per-process wall-clock budget for CourtListener waits and backoff. Defaults to `1500`.
 - `CL_REQUEST_LOG_PATH`: persisted rolling-ledger path. Defaults to `data/cl_request_log.json`.
-- `CL_BATCHED_CHANGE_DETECTION`: experimental docket change-detection pre-pass. Production sets this to `0`; keep it disabled until an observe-only comparison against full polling proves it cannot miss activity.
+- MAX_DIRECT_DOCKETS limits direct checks in a pass. The production workflow sets 28. Unset it for a full local sweep subject to the shared API limits.
 - `MAX_DISCOVERY_CANDIDATES`: maximum number of discovery candidates to classify per pass. Defaults to `5` and is explicitly fixed at `5` in GitHub Actions.
 - `MAX_DISCOVERY_PASSES_PER_JOB`: maximum resumable discovery passes per workflow job. Defaults to `20`.
 - `MAX_DISCOVERY_JOB_SECONDS`: discovery runner wall-clock budget before publishing its cursor. Defaults to `2700` (45 minutes).
@@ -520,7 +524,7 @@ python scripts/run_discovery_passes.py
 python scripts/validate_tracker_data.py
 ```
 
-For production-equivalent ordering, run `scripts/run_docket_update_passes.py` before `scripts/run_discovery_passes.py`. The scheduled workflow targets different rolling-hour quota windows with two daily runs nominally separated by five and a half hours, while the shared ledger handles delays or queued overlaps. `scripts/discover_cases.py`, `scripts/update_dockets.py`, and `scripts/summarize.py` remain available for targeted local debugging, but the two pass runners are the normal production entrypoints.
+For production-equivalent ordering, run `scripts/run_docket_update_passes.py` before `scripts/run_discovery_passes.py`. The scheduled workflow targets different rolling-hour quota windows with two docket batches and a separate discovery job each day, while the shared ledger handles delays or queued overlaps. `scripts/discover_cases.py`, `scripts/update_dockets.py`, and `scripts/summarize.py` remain available for targeted local debugging, but the two pass runners are the normal production entrypoints.
 
 Validate the site renderer contract against a local checkout of the site repository:
 
