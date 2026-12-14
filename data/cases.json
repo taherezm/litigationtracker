@@ -14733,7 +14733,7 @@
       "source_references": []
     },
     "plain_language_summary": "Vladimir Gusinsky Revocable Trust v. Nadella · August 10, 2026. Only the case record is available.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "stage": "unknown",
       "label": "Case record only",
@@ -14867,7 +14867,7 @@
       ]
     },
     "plain_language_summary": "Aug 13, 2026 · The clerk issued a summons to PayPal in FinTegrity’s patent infringement action.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -14967,7 +14967,7 @@
       ]
     },
     "plain_language_summary": "Aug 14, 2026 · Rosen filed a verified stockholder derivative complaint naming Kate Adams and other defendants.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Derivative complaint",
       "stage": "newly_filed",
@@ -15273,7 +15273,7 @@
       ]
     },
     "plain_language_summary": "Oct 23, 2026 · Microsoft asked to present oral argument on the book and news plaintiffs’ partial summary judgment motions in the coordinated litigation.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Oral argument requested",
       "stage": "motion_practice",
@@ -15514,7 +15514,7 @@
       ]
     },
     "plain_language_summary": "Oct 19, 2026 · Round Hill’s complaint alleges copyright infringement, circumvention of protection measures and changes to copyright management information. The parties proposed a timetable for amendment and dismissal briefing.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Proposed schedule",
       "stage": "motion_practice",
@@ -16275,7 +16275,7 @@
       ]
     },
     "plain_language_summary": "Oct 7, 2026 · Judge Tse issued an order concerning Neural AI’s motion to compel. OAI International filed a response to the order.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Discovery order",
       "stage": "discovery",
@@ -16461,7 +16461,7 @@
       ]
     },
     "plain_language_summary": "Aug 31, 2026 · Neural AI filed a reply supporting its corrected request to enforce a subpoena served on Tesla as a third party.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Subpoena briefing",
       "stage": "discovery",
@@ -16590,7 +16590,7 @@
       ]
     },
     "plain_language_summary": "Aug 20, 2026 · The clerk issued a summons to Arctic Wolf Networks in Taasera Licensing’s patent infringement action.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -16783,7 +16783,7 @@
       ]
     },
     "plain_language_summary": "Aug 19, 2026 · The pretrial order lists February 18, 2027 for discovery and March 25, 2027 for motions that could resolve claims in FALI Rehab’s case.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Pretrial schedule",
       "stage": "discovery",
@@ -17126,7 +17126,7 @@
       ]
     },
     "plain_language_summary": "Sep 9, 2026 · Judge Stein stayed proceedings and deadlines in the wikiHow action pending summary judgment rulings in other cases in the multidistrict litigation.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Stay ordered",
       "stage": "stayed",
@@ -17226,7 +17226,7 @@
       ]
     },
     "plain_language_summary": "Aug 23, 2026 · IOT Innovations listed six patent use charts in its complaint against Signify Netherlands, including a chart for reissue patent RE44,742.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Patent complaint",
       "stage": "newly_filed",
@@ -17966,7 +17966,8 @@
       "count": 4,
       "status_ref": null,
       "coverage": "partial"
-    }
+    },
+    "docket_backlog": true
   },
   {
     "id": "sony-music-publishing-us-llc-v-anthropic-pbc",
@@ -18902,7 +18903,7 @@
       ]
     },
     "plain_language_summary": "Dec 8, 2026 · After Lowery amended the complaint, Judge Kelley denied Suno’s first dismissal motion. Suno then filed a new motion challenging the amended complaint.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Renewed dismissal motion",
       "stage": "motion_to_dismiss",
