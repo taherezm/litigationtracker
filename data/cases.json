@@ -10483,7 +10483,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73237887/semantic-engines-llc-v-microsoft-corporation/",
     "last_updated": "2026-06-06",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Case record only",
@@ -11046,7 +11046,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73494355/shakespeare-v-anthropic-pbc/",
     "last_updated": "2026-12-03",
     "discovered_date": "2026-06-21",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "The complaint lists an exhibit of allegedly infringed works. The immediate dispute is whether discovery should wait.",
       "current_posture": "Discovery pause requested",
@@ -11555,7 +11555,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Coordinated proceedings",
       "stage": "motion_practice",
@@ -11910,7 +11910,7 @@
       ]
     },
     "plain_language_summary": "Jun 26, 2026 · Dow Jones and NYP Holdings asked the court to compel compliance with a nonparty subpoena involving Perplexity and Pieter Abbeel.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Subpoena enforcement",
       "stage": "discovery",
@@ -12100,7 +12100,7 @@
       ]
     },
     "plain_language_summary": "Jul 2, 2026 · EVOX filed a complaint with four exhibits. The docket also records the opening of a copyright action.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Copyright filing",
       "stage": "newly_filed",
@@ -12945,7 +12945,7 @@
       ]
     },
     "plain_language_summary": "Nov 23, 2026 · Judge Preska entered an order governing confidential material in Hachette’s case against Google after extending the briefing schedule.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Protective order",
       "stage": "discovery",
@@ -13311,7 +13311,7 @@
       ]
     },
     "plain_language_summary": "Nov 30, 2026 · The court reassigned Sony Music’s copyright case against Uncharted Labs, which does business as Udio.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Reassignment",
       "stage": "service_or_initial_admin",
@@ -13570,7 +13570,7 @@
       ]
     },
     "plain_language_summary": "Oct 30, 2026 · After the research foundation opposed dismissal and Anthropic replied, Anthropic asked for oral argument on motion 19.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Dismissal briefing",
       "stage": "motion_to_dismiss",
@@ -13695,7 +13695,7 @@
       ]
     },
     "plain_language_summary": "Jul 22, 2026 · NumberAI sued Flai Technologies for patent infringement and demanded a jury. The court’s report identifies patents 10,917,483 and 11,553,055.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Patent complaint",
       "stage": "newly_filed",
@@ -13832,7 +13832,7 @@
       ]
     },
     "plain_language_summary": "Jul 29, 2026 · Unwired Global Systems sued SAP America for patent infringement and demanded a jury. The court’s report identifies patent 8,488,624.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Patent complaint",
       "stage": "newly_filed",
@@ -13901,7 +13901,7 @@
       "source_references": []
     },
     "plain_language_summary": "WYOMING TECHNOLOGY LICENSING, LLC v. BMW OF NORTH AMERICA, LLC · July 27, 2026. Only the case record is available.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "stage": "unknown",
       "label": "Case record only",
@@ -13981,7 +13981,7 @@
       ]
     },
     "plain_language_summary": "Sep 15, 2026 · Judge Kronstadt allowed an out-of-state attorney to appear for Midjourney and designated local counsel.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Counsel admitted",
       "stage": "service_or_initial_admin",
@@ -14116,7 +14116,7 @@
       ]
     },
     "plain_language_summary": "Nov 13, 2026 · In Berliner’s stockholder derivative action, the court called for responses to a request by Kamille Rodney and the Treppel Family Trust to intervene and pause the case.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Intervention requested",
       "stage": "motion_practice",
@@ -14253,7 +14253,7 @@
       ]
     },
     "plain_language_summary": "Jul 30, 2026 · The clerk issued a summons to Myntra Designs in Content Aware’s patent infringement action.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -14390,7 +14390,7 @@
       ]
     },
     "plain_language_summary": "Jul 30, 2026 · The clerk issued a summons to Snitch Apparels in Content Aware’s patent infringement action.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -14527,7 +14527,7 @@
       ]
     },
     "plain_language_summary": "Jul 30, 2026 · The clerk issued a summons to Rakuten Group in Content Aware’s patent infringement action.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -14664,7 +14664,7 @@
       ]
     },
     "plain_language_summary": "Jul 30, 2026 · The clerk issued a summons to Neuroelectrics Barcelona in Genesis Growth Tech’s patent infringement action.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -21839,7 +21839,7 @@
       ]
     },
     "plain_language_summary": "Nov 3, 2026 · Several organizations and individuals asked to be added as filers of a particular document on the USA Today docket.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Additional filers requested",
       "stage": "motion_practice",
@@ -21912,7 +21912,7 @@
       "source_references": []
     },
     "plain_language_summary": "Doe 2 v. X. AI Corp. · October 13, 2026. Only the case record is available.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "stage": "unknown",
       "label": "Case record only",
@@ -22264,7 +22264,7 @@
       ]
     },
     "plain_language_summary": "Oct 19, 2026 · Levine filed a complaint against Meta. The docket includes a report to the Register of Copyrights.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Copyright filing",
       "stage": "newly_filed",
@@ -22403,7 +22403,7 @@
       ]
     },
     "plain_language_summary": "Nov 3, 2026 · The court assigned Winspear’s copyright case against Meta to Judge Vince Chhabria.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Reassignment",
       "stage": "service_or_initial_admin",
@@ -22489,7 +22489,7 @@
       ]
     },
     "plain_language_summary": "Nov 17, 2026 · The plaintiffs filed an executed waiver of service in Reno v. Meta.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Service waiver",
       "stage": "service_or_initial_admin",
@@ -23260,7 +23260,7 @@
       ]
     },
     "plain_language_summary": "Oct 23, 2026 · Hewlett Packard Enterprise accused Brian Wheeler of trade secret misappropriation and breach of contract and sought a temporary restraining order and preliminary injunction.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Interim relief requested",
       "stage": "motion_practice",
@@ -24464,7 +24464,7 @@
       ]
     },
     "plain_language_summary": "Nov 10, 2026 · NVentures and NVIDIA sought to quash subpoenas. NVIDIA also requested a protective order as an alternative.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Subpoenas challenged",
       "stage": "discovery",
@@ -24773,7 +24773,7 @@
       ]
     },
     "plain_language_summary": "Nov 13, 2026 · Flinn sued OpenAI OpCo for patent infringement. The patent report lists five patents, and a returned summons records service on November 13.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Service recorded",
       "stage": "service_or_initial_admin",
@@ -24935,7 +24935,7 @@
       ]
     },
     "plain_language_summary": "Nov 30, 2026 · Judge Williams extended the time to respond to Flinn’s patent complaint against Anthropic to January 19, 2027.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Response extended",
       "stage": "motion_practice",
@@ -25166,7 +25166,7 @@
       ]
     },
     "plain_language_summary": "Nov 17, 2026 · LeBron James and LBJ Trademarks filed a complaint against PlayVision, Anish Gupta and Marc Zoghby.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Complaint filed",
       "stage": "newly_filed",
@@ -25690,7 +25690,7 @@
       ]
     },
     "plain_language_summary": "Dec 9, 2026 · The Southern District of New York received Boone Newsmedia’s case from Mississippi following a conditional transfer order.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Transfer received",
       "stage": "motion_practice",
