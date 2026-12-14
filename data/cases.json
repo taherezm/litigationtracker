@@ -3516,7 +3516,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72344359/businessing-llc-v-runway-ai-inc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Consolidation ordered",
@@ -3561,8 +3561,7 @@
       "count": 6,
       "status_ref": null,
       "coverage": "partial"
-    },
-    "docket_backlog": true
+    }
   },
   {
     "id": "poseidon-wave-media-llc-v-suno-inc",
@@ -3719,7 +3718,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73328849/poseidon-wave-media-llc-v-suno-inc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Pleading schedule",
@@ -4172,7 +4171,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73294740/elsevier-inc-v-meta-platforms-inc/",
     "last_updated": "2026-09-27",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Transfer ordered",
@@ -4638,7 +4637,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73284844/carreyrou-v-openai-inc/",
     "last_updated": "2026-10-31",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay under consideration",
@@ -4728,7 +4727,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73384790/hobbs-v-meta-platforms-inc/",
     "last_updated": "2026-06-11",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Complaint filed",
@@ -5173,7 +5172,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73243293/seiu-pension-plan-master-trust-v-adobe-inc/",
     "last_updated": "2026-11-07",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Related-case referral",
@@ -5951,7 +5950,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72492986/encyclopaedia-britannica-inc-v-openai-inc/",
     "last_updated": "2026-11-01",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Stay ordered · stay order recorded",
@@ -6087,7 +6086,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73399431/tesseract-systems-llc-v-soundhound-inc/",
     "last_updated": "2026-06-06",
     "discovered_date": "2026-06-01",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Patent complaint",
@@ -6222,7 +6221,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72392052/poulin-holdings-llc-v-databricks-inc/",
     "last_updated": "2026-06-11",
     "discovered_date": "2026-06-01",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Patent complaint",
@@ -6376,7 +6375,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72377338/kogon-v-google-llc/",
     "last_updated": "2026-07-29",
     "discovered_date": "2026-06-01",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Google challenged the complaint. The plaintiffs opposed dismissal and asked to file another response.",
       "current_posture": "Dismissal briefing",
@@ -6691,7 +6690,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73166286/valtrus-innovations-limited-v-lumen-technologies-inc/",
     "last_updated": "2026-06-11",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Complaint filed",
@@ -7277,7 +7276,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72505829/bmg-rights-management-us-llc-v-anthropic-pbc/",
     "last_updated": "2026-11-12",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Discovery and briefing",
@@ -8977,7 +8976,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73402641/cable-news-network-inc-v-perplexity-ai-inc/",
     "last_updated": "2026-10-01",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Partial dismissal requested",
@@ -9130,7 +9129,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73231690/true-footage-inc-v-automax-ai-inc/",
     "last_updated": "2026-12-06",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Order entered",
@@ -9460,7 +9459,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72518947/xai-llc-v-bonta/",
     "last_updated": "2026-11-19",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Appellate briefing",
@@ -9998,7 +9997,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72384605/gracenote-media-services-llc-v-openai-foundation/",
     "last_updated": "2026-10-28",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Stay ordered · stay order recorded",
@@ -10406,7 +10405,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72495765/doe-1-v-xai-corp/",
     "last_updated": "2026-10-22",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Two motions denied",
@@ -17485,7 +17484,7 @@
       ]
     },
     "plain_language_summary": "Nov 16, 2026 · Judge Fitzgerald denied Luma AI’s dismissal motion as moot after the plaintiffs filed a first amended complaint.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Motion moot",
       "stage": "motion_to_dismiss",
@@ -17594,7 +17593,7 @@
       ]
     },
     "plain_language_summary": "Aug 24, 2026 · Wyoming Technology Licensing requested a jury in its case against FCA US and filed a notice of patent litigation with the patent office.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Patent action",
       "stage": "newly_filed",
@@ -17699,7 +17698,7 @@
       ]
     },
     "plain_language_summary": "Aug 24, 2026 · Wyoming Technology Licensing requested a jury in its case against Hyundai Motor America and filed a notice of patent litigation with the patent office.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Patent action",
       "stage": "newly_filed",
@@ -17836,7 +17835,7 @@
       ]
     },
     "plain_language_summary": "Aug 25, 2026 · The clerk issued a summons to Kialo in Convergence’s patent infringement action.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -19054,7 +19053,7 @@
       ]
     },
     "plain_language_summary": "Aug 31, 2026 · Many Worlds 2T Innovations demanded a jury after filing a patent infringement complaint against OpenAI OpCo.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Jury demand",
       "stage": "newly_filed",
@@ -19191,7 +19190,7 @@
       ]
     },
     "plain_language_summary": "Nov 24, 2026 · After allowing BTF IP Holdings to amend, Judge Koeltl directed the parties to submit a report on how discovery should proceed.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Discovery planning",
       "stage": "discovery",
@@ -19462,7 +19461,7 @@
       ]
     },
     "plain_language_summary": "Sep 28, 2026 · Judge Stein stayed proceedings and deadlines in the The Seattle Times action pending summary judgment rulings in other cases in the multidistrict litigation.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Stay ordered",
       "stage": "stayed",
@@ -20458,7 +20457,7 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Stay briefing",
+    "procedural_posture": "Briefing",
     "parties": {
       "plaintiff": "UMG Recordings, Inc.",
       "defendant": "Suno, Inc."
@@ -20827,19 +20826,47 @@
         "summary": "“District Judge F. Dennis Saylor, IV: ELECTRONIC ORDER entered granting 39 Motion to Seal. Counsel will receive an email within twenty-four (24) hours of this order with instructions for submitting sealed…”",
         "significance": "minor_update",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "48",
+        "date": "2026-12-11",
+        "raw_text": "SUR-REPLY to Motion re 30 MOTION to Stay In Further Partial Opposition to Suno's Motion to Stay filed by Alamo Records, LLC, Arista Music, Arista Records, LLC, Capitol Records, LLC, LaFace Records, LLC, Records Label, LLC, Sony Music Entertainment, Sony Music Entertainment US Latin, LLC, UMG Recordings, Inc., Ultra Records, LLC, Volcano Entertainment III, LLC, Zomba Recording LLC. (Kaba, Moez) (Entered: 12/11/2026)",
+        "summary": "Plaintiffs filed a sur-reply in further partial opposition to Suno, Inc.'s motion to stay.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488792518",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "48",
+            "quote": "SUR-REPLY to Motion re 30 MOTION to Stay In Further Partial Opposition to Suno's Motion to Stay filed by Alamo Records, LLC"
+          },
+          {
+            "ref": "30",
+            "quote": "MOTION to Stay by Suno, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "47",
+        "date": "2026-12-11",
+        "raw_text": "District Judge F. Dennis Saylor, IV: ELECTRONIC ORDER entered granting 46 MOTION for Leave to File Sur-Reply in Further Partial Opposition to Suno's Motion to Stay. (MMM) (Entered: 12/11/2026)",
+        "summary": "“District Judge F. Dennis Saylor, IV: ELECTRONIC ORDER entered granting 46 MOTION for Leave to File Sur-Reply in Further Partial Opposition to Suno's Motion to Stay. (MMM)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488748318",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/74812464/umg-recordings-inc-v-suno-inc/",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-14",
     "discovered_date": "2026-09-18",
     "case_intelligence": {
-      "case_theory": "UMG’s complaint lists an exhibit of asserted works. Suno later asked the court to pause proceedings.",
-      "current_posture": "Stay briefing",
-      "why_it_matters": "Sealing concerns access to materials. The request for another brief concerns the arguments over a pause.",
-      "latest_change": "The record labels sought permission to file an additional brief opposing part of Suno’s request for a stay. A separate order granted a sealing motion.",
-      "latest_meaningful_event": "The record labels sought permission to file an additional brief opposing part of Suno’s request for a stay. A separate order granted a sealing motion.",
-      "latest_meaningful_event_date": "2026-12-10",
+      "case_theory": "The docket includes a copyright filing report.",
+      "current_posture": "Briefing",
+      "why_it_matters": "The filing presents a party’s position on an issue.",
+      "latest_change": "Plaintiffs filed a sur-reply in further partial opposition to Suno, Inc.'s motion to stay.",
+      "latest_meaningful_event": "Plaintiffs filed a sur-reply in further partial opposition to Suno, Inc.'s motion to stay.",
+      "latest_meaningful_event_date": "2026-12-11",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
@@ -20850,11 +20877,11 @@
       "related_cases": [],
       "confidence_level": "medium",
       "missing_information": [
-        "The sealing order does not decide the stay. The filing does not establish permission to submit the extra brief."
+        "A reference to a motion in a brief does not say how the judge ruled."
       ],
       "source_references": [
         {
-          "entry_number": "1",
+          "entry_number": "3",
           "date": "2026-09-18"
         },
         {
@@ -20868,34 +20895,45 @@
         {
           "entry_number": "46",
           "date": "2026-12-10"
+        },
+        {
+          "entry_number": "48",
+          "date": "2026-12-11"
         }
       ]
     },
-    "plain_language_summary": "Dec 10, 2026 · The record labels sought permission to file an additional brief opposing part of Suno’s request for a stay. A separate order granted a sealing motion.",
-    "docket_last_checked": "2026-12-11",
+    "plain_language_summary": "Dec 11, 2026 · Plaintiffs filed a sur-reply in further partial opposition to Suno, Inc.'s motion to stay.",
+    "docket_last_checked": "2026-12-14",
     "brief": {
-      "label": "Stay briefing",
+      "label": "Briefing",
       "stage": "motion_practice",
-      "method": "record",
-      "issue": "UMG’s complaint lists an exhibit of asserted works. Suno later asked the court to pause proceedings.",
+      "method": "claude",
+      "issue": "The docket includes a copyright filing report.",
       "issue_refs": [
-        "1",
+        "3"
+      ],
+      "development": "Plaintiffs filed a sur-reply in further partial opposition to Suno, Inc.'s motion to stay.",
+      "effect": "The filing presents a party’s position on an issue.",
+      "limit": "A reference to a motion in a brief does not say how the judge ruled.",
+      "focus": "48",
+      "refs": [
+        "48",
         "30"
       ],
-      "development": "The record labels sought permission to file an additional brief opposing part of Suno’s request for a stay. A separate order granted a sealing motion.",
-      "effect": "Sealing concerns access to materials. The request for another brief concerns the arguments over a pause.",
-      "limit": "The sealing order does not decide the stay. The filing does not establish permission to submit the extra brief.",
-      "focus": "46",
-      "refs": [
-        "46",
-        "30",
-        "45"
-      ],
-      "date": "2026-12-10",
-      "latest": "2026-12-10",
-      "count": 45,
+      "date": "2026-12-11",
+      "latest": "2026-12-11",
+      "count": 47,
       "status_ref": null,
-      "coverage": "partial"
+      "coverage": "partial",
+      "background": {
+        "text": "The record labels sought permission to file an additional brief opposing part of Suno’s request for a stay. A separate order granted a sealing motion.",
+        "refs": [
+          "46",
+          "30",
+          "45"
+        ],
+        "date": "2026-12-10"
+      }
     }
   },
   {
@@ -21013,7 +21051,7 @@
       ]
     },
     "plain_language_summary": "Sep 17, 2026 · The clerk issued a summons to ASRock in ExactoJoin’s patent infringement action.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -21111,7 +21149,7 @@
       ]
     },
     "plain_language_summary": "Sep 28, 2026 · Emmanuel Bass named OpenAI, Anthropic, xAI, Sam Altman, Dario Amodei and Elon Musk in a single complaint.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Complaint filed",
       "stage": "newly_filed",
@@ -21253,7 +21291,7 @@
       ]
     },
     "plain_language_summary": "Sep 29, 2026 · PulseLink attached five patent exhibits and five claim charts to its complaint against NVIDIA. It requested a jury, and the clerk issued a summons.",
-    "docket_last_checked": "2026-12-11",
+    "docket_last_checked": "2026-12-14",
     "brief": {
       "label": "Patent complaint",
       "stage": "service_or_initial_admin",
