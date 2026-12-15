@@ -2,8 +2,6 @@
   "cases_discovered": 0,
   "discovery_complete": true,
   "rejected_dockets": [
-    "id:73601811",
-    "id:73643932",
     "id:73616023",
     "id:73616485",
     "id:73610258",
@@ -501,7 +499,9 @@
     "id:75495297",
     "id:75500404",
     "id:75500121",
-    "id:75499574"
+    "id:75499574",
+    "id:75508268",
+    "id:75505274"
   ],
   "entries_updated": 13,
   "docket_update_complete": false,
@@ -512,7 +512,7 @@
   "summaries_deferred": 0,
   "max_summaries_per_run": 100,
   "discovery_candidate_cap_reached": false,
-  "discovery_last_run_date": "2026-12-14",
+  "discovery_last_run_date": "2026-12-15",
   "max_docket_update_passes": 2,
   "discovery_queries_completed": 38,
   "discovery_queries_total": 38,
