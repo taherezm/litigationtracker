@@ -187,7 +187,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73020880/beaulier-v-meta-platforms-inc/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-15",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Case schedule",
@@ -509,7 +509,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73359710/tanzer-v-adobe-inc/",
     "last_updated": "2026-10-28",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-15",
     "case_intelligence": {
       "case_theory": "The complaint includes a jury demand.",
       "current_posture": "Discovery",
@@ -687,7 +687,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73352930/kwon-v-anthropic-pbc/",
     "last_updated": "2026-09-24",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-15",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Dismissal notice",
@@ -1119,7 +1119,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73034151/beaulier-v-roblox-corporation/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-15",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -1425,7 +1425,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73043521/beaulier-v-nvidia-corporation/",
     "last_updated": "2026-09-02",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-15",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Two separate motions",
@@ -1743,7 +1743,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73061569/beaulier-v-microsoft-corporation/",
     "last_updated": "2026-08-27",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-15",
     "case_intelligence": {
       "case_theory": "The plaintiff filed a proposed class action.",
       "current_posture": "Dismissal briefing",
@@ -2945,7 +2945,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73339887/cruz-v-anthropic-pbc/",
     "last_updated": "2026-09-15",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-15",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay and scheduling · stay order recorded",
@@ -3133,7 +3133,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73294478/cognella-inc-v-anthropic-pbc/",
     "last_updated": "2026-09-19",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-15",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay and scheduling · stay order recorded",
@@ -3252,7 +3252,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73391100/david-vance-gardner-v-runway-ai-inc/",
     "last_updated": "2026-06-06",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-15",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Transfer received",
@@ -3422,7 +3422,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73314131/chicken-soup-for-the-soul-llc-v-anthropic-pbc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-15",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay proposed",
@@ -5110,7 +5110,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73145732/ted-entertainment-inc-v-openai-inc/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-15",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Dismissal notice",
@@ -23432,7 +23432,7 @@
       ]
     },
     "plain_language_summary": "Oct 23, 2026 · Hewlett Packard Enterprise accused Brian Wheeler of trade secret misappropriation and breach of contract and sought a temporary restraining order and preliminary injunction.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-15",
     "brief": {
       "label": "Interim relief requested",
       "stage": "motion_practice",
@@ -25488,7 +25488,7 @@
       ]
     },
     "plain_language_summary": "Dec 3, 2026 · Great Bowery, doing business as Trunk Archive, filed a copyright action naming Goodfire AI and ten unidentified defendants.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-15",
     "brief": {
       "label": "Copyright filing",
       "stage": "newly_filed",
@@ -25617,7 +25617,7 @@
       ]
     },
     "plain_language_summary": "Dec 3, 2026 · XSELL Technologies sued Cresta Intelligence for patent infringement and demanded a jury. The court’s report identifies patent 10,586,237.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-15",
     "brief": {
       "label": "Patent complaint",
       "stage": "newly_filed",
@@ -25987,7 +25987,7 @@
       ]
     },
     "plain_language_summary": "Dec 10, 2026 · King filed a class action complaint against Snowflake.",
-    "docket_last_checked": "2026-12-12",
+    "docket_last_checked": "2026-12-15",
     "brief": {
       "label": "Proposed class action",
       "stage": "newly_filed",
