@@ -161,6 +161,10 @@ SEARCH_QUERIES = [
     '"voice cloning" "right of publicity"',
     '"NFT" copyright',
     '"blockchain" "intellectual property"',
+    # Search captions even when filing text is sparse. Hits still need relevance screening.
+    'caseName:(OpenAI OR Anthropic OR "Stability AI" OR Midjourney OR Suno OR "Uncharted Labs" OR Udio)',
+    'caseName:(Perplexity OR Cohere OR "Character Technologies" OR "X.AI" OR xAI OR "Hugging Face" OR ElevenLabs)',
+    'caseName:(Databricks OR "Mosaic ML" OR "Runway AI" OR "Inflection AI" OR "Scale AI" OR "Clearview AI")',
 ]
 
 DISCOVERY_QUERY_SET_HASH = hashlib.sha256("\n".join(SEARCH_QUERIES).encode("utf-8")).hexdigest()
