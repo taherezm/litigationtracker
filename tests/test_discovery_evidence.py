@@ -74,6 +74,30 @@ class RecordingCourtListenerClient:
 
 
 class DiscoveryEvidenceTests(unittest.TestCase):
+    def test_company_searches_use_the_same_recap_window(self) -> None:
+        client = RecordingCourtListenerClient()
+        discover_cases.collect_query_candidates(
+            client, "2026-07-20", "2026-07-30", set(), 5, 0  # type: ignore[arg-type]
+        )
+
+        searches = [
+            params for _, params in client.calls if params and params["q"].startswith("caseName:")
+        ]
+        self.assertEqual(len(searches), 3)
+        for params in searches:
+            self.assertEqual(params["type"], "r")
+            self.assertEqual(params["filed_after"], "2026-07-20")
+            self.assertEqual(params["filed_before"], "2026-07-30")
+        for name in ('"Uncharted Labs"', '"Hugging Face"', '"Clearview AI"'):
+            self.assertTrue(any(name in params["q"] for params in searches), name)
+
+    def test_company_name_alone_does_not_establish_ai_involvement(self) -> None:
+        candidate = candidate_from(
+            recap_result(10001, "Author v. Anthropic PBC", [], suit_nature="820 Copyright"),
+            source="caseName:Anthropic",
+        )
+        self.assertFalse(discover_cases.fallback_classification(candidate)["relevant"])
+
     def test_search_requests_recap_results_with_highlighting(self) -> None:
         client = RecordingCourtListenerClient()
 

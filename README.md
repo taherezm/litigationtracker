@@ -86,10 +86,12 @@ Discovery combines deterministic search heuristics with model-assisted legal rel
 
 `discover_cases.py` collects candidates from two sources:
 
-- CourtListener search API (`/api/rest/v4/search/`) with `type=d`, sorted by search score.
+- CourtListener RECAP search (`/api/rest/v4/search/` with `type=r`), sorted by search score.
 - Courthouse News RSS (`https://www.courthousenews.com/feed/`) as a secondary signal when the feed text contains litigation terms and a docket number pattern.
 
 The CourtListener query set is intentionally broad. It covers generative AI, training data, LLMs, right of publicity, image generation, software patent disputes, scraping, open-source licensing, biometric/privacy terms, blockchain/NFT issues, trade secret language, and other technology/IP indicators.
+
+Three additional `caseName:` searches look for AI companies in case captions when little filing text is available. These searches use the same filing dates, docket deduplication and relevance checks as the keyword searches. A company name alone is insufficient for inclusion.
 
 Each `discover_cases.py` pass stops after `DEFAULT_MAX_DISCOVERY_CANDIDATES = 5` candidates by default. The cap bounds one resumable batch and can be overridden with:
 
