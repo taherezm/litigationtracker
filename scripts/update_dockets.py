@@ -106,7 +106,11 @@ def entry_date(entry: dict[str, Any]) -> str:
 
 
 def entry_text(entry: dict[str, Any]) -> str:
-    return clean_text(first_value(entry, ("description", "entry_text", "entryText", "text", "short_description")))
+    raw = clean_text(first_value(entry, ("description", "entry_text", "entryText", "text", "short_description")))
+    # Mailing receipts repeat earlier events and can include home addresses.
+    if re.match(r"^\**document mailed\b.*\bplaced in U\.S\. mail\b", raw, re.I):
+        return ""
+    return raw
 
 
 def fetch_new_entries(
@@ -125,10 +129,11 @@ def fetch_new_entries(
     """
     params: dict[str, Any] | None = {
         "docket": docket_id,
-        "date_filed__gte": since_date,
         "order_by": "-entry_number",
         "page_size": 50,
     }
+    if since_date:
+        params["date_filed__gte"] = since_date
     new_entries: list[dict[str, Any]] = []
     seen_numbers: set[str] = set()
     next_url = DOCKET_ENTRIES_URL
@@ -227,6 +232,10 @@ def case_since_date(case: dict[str, Any], global_since: str) -> str:
     checked = parse_iso_date(case.get("docket_last_checked"))
     if checked:
         return (checked - timedelta(days=DOCKET_REFETCH_OVERLAP_DAYS)).isoformat()
+    if case.get("docket_backlog"):
+        # A partial first read has no safe lower bound. Transferred entries
+        # can predate the receiving court's filing date.
+        return ""
     entries = [entry for entry in case.get("docket_entries", []) if isinstance(entry, dict)]
     if entries:
         return global_since
@@ -235,7 +244,8 @@ def case_since_date(case: dict[str, Any], global_since: str) -> str:
 
 def seed_missing_case_checkpoints(cases: list[dict[str, Any]], since: str) -> None:
     for case in cases:
-        if not parse_iso_date(case.get("docket_last_checked")) and case.get("docket_entries"):
+        if (not case.get("docket_backlog") and not parse_iso_date(case.get("docket_last_checked"))
+                and case.get("docket_entries")):
             case["docket_last_checked"] = since
 
 

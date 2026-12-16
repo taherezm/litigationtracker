@@ -75,7 +75,9 @@ def court_entry(raw):
 def status_change(raw):
     """Only explicit language about this docket can halt polling."""
     s = text(raw).lower().lstrip("* ")
-    if re.fullmatch(r"civil case terminated\.?(?: \(.*)?", s):
+    if (re.fullmatch(r"civil case terminated\.?(?: \(.*)?", s)
+            or re.fullmatch(r"civil case terminated pursuant to \d+ ?\."
+                            r"(?: \([a-z]+, court staff\))?(?: \(filed on [\d/]+\))?", s)):
         return "resolved"
     if (s.startswith("joint stipulation and order staying ") and "so ordered" in s
             and "all proceedings and deadlines in the above-captioned action are hereby stayed" in s):

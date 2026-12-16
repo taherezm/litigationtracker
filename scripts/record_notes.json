@@ -1578,5 +1578,230 @@
     "development": "Great Bowery, doing business as Trunk Archive, filed a copyright action naming Goodfire AI and ten unidentified defendants.",
     "effect": "The complaint lists exhibits A through E. Those materials may help identify the works in dispute.",
     "limit": "The docket does not describe the exhibits or identify the alleged uses of the works."
+  },
+  "75385786": {
+    "focus": "1",
+    "refs": [
+      "1",
+      "3",
+      "5"
+    ],
+    "label": "Complaint filed",
+    "stage": "newly_filed",
+    "development": "Encyclopaedia Britannica filed a complaint against Anthropic and asked for a jury trial. The clerk issued a summons.",
+    "effect": "Britannica listed copyright registrations in a report filed with the complaint.",
+    "limit": "The report does not explain how Britannica says Anthropic used the works. Issuing a summons does not confirm delivery.",
+    "through": "2026-12-07",
+    "digest": "7337e69fddb62ff07fdd1030f5b65a06271a64fce2b0730d08f3b09ac576481e"
+  },
+  "75148502": {
+    "focus": "1",
+    "refs": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "label": "Complaint filed",
+    "stage": "newly_filed",
+    "development": "Carlson sued both Anthropic and Meta Platforms. The opening filings include a copyright report and two proposed summonses.",
+    "effect": "The complaint names both companies as defendants, even though the short case title lists only Anthropic.",
+    "limit": "The filing descriptions do not identify the works or explain what Carlson alleges each company did.",
+    "through": "2026-11-19",
+    "digest": "0c83ace91ac10610cbc0097ac633552cb3c2a309d0f2760c270658c94e1f16a6"
+  },
+  "75016087": {
+    "focus": "13",
+    "refs": [
+      "13",
+      "12",
+      "9"
+    ],
+    "label": "Briefing schedule",
+    "stage": "motion_to_dismiss",
+    "development": "Judge Lee approved a schedule for briefing motions to dismiss in three cases, including the suit against Anthropic brought by ABG EPE IP and other plaintiffs.",
+    "effect": "The order sets the timetable for the parties to present their arguments about dismissal.",
+    "limit": "The scheduling order leaves open which claims Anthropic will challenge and how the court will rule.",
+    "issue": "The plaintiffs attached a list of works to their complaint against Anthropic.",
+    "issue_refs": [
+      "1"
+    ],
+    "through": "2026-12-11",
+    "digest": "6af4134ce50dd074aa49e53eb522fa222ffd709f8c1654495f5761b963d5e837"
+  },
+  "73391700": {
+    "focus": "56",
+    "refs": [
+      "56",
+      "50",
+      "47"
+    ],
+    "label": "Joint statement of facts",
+    "stage": "motion_practice",
+    "development": "Gilbert filed a joint statement of facts after he and Anthropic briefed his challenge to part of Anthropic’s amended counterclaim.",
+    "effect": "Gilbert asked the court to dismiss part of the counterclaim for lack of jurisdiction or decide that part on the pleadings. Anthropic opposed the request.",
+    "limit": "The entry does not list the facts the parties agreed on or say how the court ruled on Gilbert’s request.",
+    "through": "2026-11-19",
+    "since": "2026-09-10",
+    "digest": "553d86c461b64935327264eb22a7fb90d01e1c5a63722724cba20d7515c9b7a9"
+  },
+  "75087621": {
+    "focus": "25",
+    "refs": [
+      "25",
+      "16",
+      "14"
+    ],
+    "label": "Proposed schedule",
+    "stage": "motion_practice",
+    "development": "After Judge Lin found four cases related, Suno filed a proposed schedule for an amended complaint and briefing on dismissal.",
+    "effect": "The parties also asked to move the case management conference. The court had already reassigned the case to Judge Lin.",
+    "limit": "The proposal does not show which dates the judge approved or whether any claims were dismissed.",
+    "through": "2026-12-04",
+    "since": "2026-11-25",
+    "digest": "21733be8a65b56d47194b5ef9106164f9ac9fac991a271cbcccb341d3b7a2977"
+  },
+  "74783623": {
+    "focus": "39",
+    "refs": [
+      "39",
+      "36",
+      "486471432"
+    ],
+    "label": "Case transferred",
+    "stage": "motion_practice",
+    "development": "The Illinois court sent Woulard’s case against Uncharted Labs to the Southern District of New York. Judge Ellis denied dismissal without prejudice.",
+    "effect": "The order lets Uncharted Labs renew its motion to dismiss in New York, where the court assigned the case to Judge Preska.",
+    "limit": "The transfer entries do not say whether the company renewed the motion or how a New York judge would decide it.",
+    "through": "2026-10-07",
+    "since": "2026-08-03",
+    "digest": "c3285ab6d79898e5d5ec0dbff7bab92214c70f99cf2c6340729f3e2c437d5fa4"
+  },
+  "75335316": {
+    "focus": "2",
+    "refs": [
+      "2",
+      "1"
+    ],
+    "label": "Summons issued",
+    "stage": "service_or_initial_admin",
+    "development": "The clerk issued a summons for service in Zachary Bishop’s suit against Uncharted Labs, which does business as Udio.com.",
+    "effect": "Bishop’s complaint lists copyright registrations for four works, including “Tidal Wave” and “Under City Lights.”",
+    "limit": "The summons does not establish that Uncharted Labs received the papers. The filing description does not explain how the company allegedly used the works.",
+    "through": "2026-12-07",
+    "digest": "4f56599269bb41e0433a5a4d1be8945c67f9de8bbcf527a65c502e846d829c0e"
+  },
+  "74915508": {
+    "focus": "18",
+    "refs": [
+      "18",
+      "13",
+      "12",
+      "2"
+    ],
+    "label": "Transfer to New York",
+    "stage": "motion_practice",
+    "development": "A certified transfer order sent Emmerich Newspapers’ Mississippi case against Microsoft and OpenAI entities to the Southern District of New York.",
+    "effect": "This is the original docket. The New York docket continues the same lawsuit before Judge Stein.",
+    "limit": "The transfer order addresses where the case will proceed. It leaves the publishers’ claims undecided.",
+    "through": "2026-12-08",
+    "since": "2026-10-05",
+    "digest": "c6bf020ae4184330decc12cd249190df57f63c31ae8a68dd9c443ec9859e6e4c"
+  },
+  "75500386": {
+    "focus": "488951399",
+    "refs": [
+      "488951399",
+      "488951398",
+      "18"
+    ],
+    "label": "Multidistrict litigation",
+    "stage": "motion_practice",
+    "development": "The New York court linked the Emmerich Newspapers case transferred from Mississippi to multidistrict litigation before Judge Stein.",
+    "effect": "This docket continues the Mississippi lawsuit. The clerk associated it with the group of cases under number 25-md-03143.",
+    "limit": "The docket entries do not identify which issues the court will handle jointly or decide any publisher’s claims.",
+    "through": "2026-12-11",
+    "since": "2026-12-08",
+    "digest": "2ca4bb6372a7800a1cd72ad8af201ae325307a5472b2f43e4e5b2cb694890009"
+  },
+  "73517096": {
+    "focus": "481949001",
+    "refs": [
+      "481949001",
+      "28"
+    ],
+    "label": "Docket closed",
+    "stage": "resolved",
+    "development": "The clerk closed Jamendo’s June case against Nvidia after Jamendo filed a notice of voluntary dismissal.",
+    "effect": "The clerk expressly tied the closure of this docket to the October 9 notice.",
+    "limit": "These entries do not say whether the parties settled or whether the dismissal bars Jamendo from bringing the claims again.",
+    "through": "2026-10-15",
+    "since": "2026-10-09",
+    "digest": "8101c517aaa4329626416105d889fad98f1d136e805b18fd1eed545680f38548"
+  },
+  "74950728": {
+    "focus": "485165759",
+    "refs": [
+      "485165759",
+      "1",
+      "3"
+    ],
+    "label": "Discovery referral",
+    "stage": "discovery",
+    "development": "The court referred discovery in Jamendo’s October suit against Nvidia to Magistrate Judge Susan van Keulen.",
+    "effect": "The referral identifies the judge who will handle questions about exchanging evidence in this case.",
+    "limit": "The entry does not identify a discovery dispute or say that either party must turn over particular material.",
+    "issue": "Jamendo filed this complaint on October 12 under docket number 5:26-cv-11754.",
+    "issue_refs": [
+      "1"
+    ],
+    "through": "2026-11-10",
+    "digest": "8cbb6e9208cea6c3f7ae4c3264314b4756db7e50fb29b0e7367bd885496176a8"
+  },
+  "73294395": {
+    "focus": "170",
+    "refs": [
+      "170",
+      "169",
+      "166"
+    ],
+    "label": "Third-party discovery",
+    "stage": "discovery",
+    "development": "Cognella and Meta each asked for permission to seek evidence from a different person outside the lawsuit.",
+    "effect": "The requests followed Meta’s answer to the amended complaint. Each side asked the judge to allow additional discovery.",
+    "limit": "The motions do not establish whether the judge granted permission or whether either person supplied evidence.",
+    "through": "2026-12-11",
+    "since": "2026-12-01",
+    "digest": "687ac1189b7957e40066f37129338d43fd1211651f9dbbc1f702032eb9447248"
+  },
+  "73143369": {
+    "focus": "483315433",
+    "refs": [
+      "483315433",
+      "31",
+      "28"
+    ],
+    "label": "Dismissal notice corrected",
+    "stage": "motion_practice",
+    "development": "The clerk removed Matt Fisher’s name as a filer of Ted Entertainment’s voluntary dismissal notice in the Amazon case.",
+    "effect": "The correction concerns who filed the notice. Golfholics had filed a separate dismissal notice in September.",
+    "limit": "The correction does not show that Fisher dismissed his own claims or that the entire lawsuit ended.",
+    "through": "2026-10-28",
+    "since": "2026-09-23",
+    "digest": "cc349f93a77e05b094aa5468218e5dde21ae387e4d34fe74f3a2b81b440c9ba6"
+  },
+  "73511432": {
+    "focus": "33",
+    "refs": [
+      "33"
+    ],
+    "label": "Amendment denied without prejudice",
+    "stage": "motion_practice",
+    "development": "The court denied Das’s request to amend his complaint again but allowed him to submit a new request.",
+    "effect": "The judge told Das to submit a complete second amended complaint that can stand on its own without relying on earlier filings.",
+    "limit": "The order leaves the underlying claims undecided. It does not show whether Das later submitted a revised complaint.",
+    "through": "2026-11-30",
+    "since": "2026-11-30",
+    "digest": "d264bac68766726d65034598be0471a0a516521af1a15bf1f6370ac19df07bba"
   }
 }

@@ -91,7 +91,11 @@ def record_note(case, entries):
     note = NOTES.get(str(case.get("courtlistener_docket_id")))
     if not note:
         return None
-    cutoff = [e for e in entries if ev.day(e) <= note["through"]]
+    # A review that began mid-docket can survive the import of older pages.
+    # Changes within the reviewed interval still invalidate the entire note.
+    cutoff = [e for e in entries if note.get("since", "") <= ev.day(e) <= note["through"]]
+    if not set(note["refs"] + note.get("issue_refs", [])) <= {ev.number(e) for e in cutoff}:
+        return None
     if ev.fingerprint(cutoff) != note["digest"]:
         return None
     return note

@@ -94,6 +94,28 @@ class BriefTests(unittest.TestCase):
         self.assertEqual("5", c["brief"]["status_ref"])
         self.assertEqual("Proceedings resumed", c["brief"]["label"])
 
+    def test_clerk_closure_referencing_a_notice_requires_unqualified_termination(self):
+        notice = fixture("NOTICE of Voluntary Dismissal", 28, "2026-10-09")
+        closed = fixture("***Civil Case Terminated pursuant to 28 . (akw, COURT STAFF) (Filed on 10/13/2026)",
+                         481949001, "2026-10-13", unnumbered=True)
+        self.assertEqual(briefs.replay([notice]), ("active", None))
+        self.assertEqual(briefs.replay([notice, closed]), ("resolved", closed))
+        self.assertIsNone(evidence.status_change("Civil Case Terminated pursuant to 28 as to one defendant."))
+        self.assertIsNone(evidence.status_change("Civil Case Terminated pursuant to 28. (only as to A)"))
+
+    def test_backfill_keeps_a_dated_review_only_while_the_reviewed_window_matches(self):
+        order = fixture("ORDER denying 5 Motion to Dismiss.", 6)
+        c = dict(record(order), courtlistener_docket_id="partial")
+        note = {"since": order["date"], "through": order["date"], "digest": evidence.fingerprint([order]),
+                "refs": ["6"], "focus": "6"}
+        with patch.dict(briefs.NOTES, {"partial": note}):
+            c["docket_entries"].append(fixture("COMPLAINT", 1, "2026-09-05"))
+            self.assertEqual(briefs.record_note(c, evidence.ordered(c)), note)
+            order["raw_text"] = "ORDER granting 5 Motion to Dismiss."
+            self.assertIsNone(briefs.record_note(c, evidence.ordered(c)))
+            c["docket_entries"].pop(0)
+            self.assertIsNone(briefs.record_note(c, evidence.ordered(c)))
+
     def test_no_case_closure_from_proposal_or_partial_order(self):
         for raw in ("ORDER this action is dismissed with leave to amend.",
                     "ORDER the case is dismissed against defendant A only.",

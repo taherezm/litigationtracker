@@ -76,6 +76,27 @@ class DailyChecks(unittest.TestCase):
         self.assertIsNone(c["docket_last_checked"])
         self.assertEqual(poll.case_since_date(c, "2026-12-01"), c["date_filed"])
 
+    def test_partial_first_poll_can_resume_before_a_transfer_without_duplicates(self):
+        c = dict(docket(1, None), docket_backlog=True, docket_entries=[{"entry_number": "12"}])
+        poll.seed_missing_case_checkpoints([c], "2026-12-01")
+        self.assertIsNone(c["docket_last_checked"])
+        client = Mock()
+        older = {"entry_number": 1, "date_filed": "2025-12-03", "description": "COMPLAINT"}
+        client.get_json.side_effect = [
+            {"results": [{"entry_number": 12, "description": "ORDER"}], "next": "/page2"},
+            {"results": [older], "next": None},
+        ]
+        since = poll.case_since_date(c, "2026-12-01")
+        self.assertEqual(poll.fetch_new_entries(client, "1", since, {"12"}, 10), ([older], True, False))
+        self.assertNotIn("date_filed__gte", client.get_json.call_args_list[0].kwargs["params"])
+        c["docket_last_checked"] = "2026-12-05"
+        self.assertEqual(poll.case_since_date(c, "2026-12-01"), "2026-12-03")
+
+    def test_mailing_receipts_with_addresses_are_skipped_but_orders_are_retained(self):
+        receipt = "***DOCUMENT MAILED 18 Notice of Standing Order placed in U.S. Mail to an address."
+        self.assertFalse(poll.entry_text({"description": receipt}))
+        self.assertEqual(poll.entry_text({"description": "NOTICE OF STANDING ORDER"}), "NOTICE OF STANDING ORDER")
+
     def test_terminal_cases_do_not_pin_active_checkpoint(self):
         closed = dict(docket(1, "2026-01-10"), status="resolved")
         self.assertEqual(docket_floor_from_case_checkpoints([closed, docket(2)]), "2026-12-11")
