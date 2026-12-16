@@ -1,6 +1,6 @@
 {
   "cases_discovered": 0,
-  "discovery_complete": true,
+  "discovery_complete": false,
   "rejected_dockets": [
     "id:73616023",
     "id:73616485",
@@ -513,15 +513,30 @@
   "discovery_candidate_cap_reached": false,
   "discovery_last_run_date": "2026-12-15",
   "max_docket_update_passes": 2,
-  "discovery_queries_completed": 38,
-  "discovery_queries_total": 38,
+  "discovery_queries_completed": 0,
+  "discovery_queries_total": 41,
   "discovery_rss_dockets_completed": 0,
   "discovery_rss_dockets_total": 0,
-  "discovery_phase": "complete",
+  "discovery_phase": "queries",
   "last_run_date": "2026-07-31",
   "discovery_passes_run": 1,
   "max_discovery_passes_per_job": 20,
-  "discovery_job_stop_reason": "complete",
+  "discovery_job_stop_reason": "rate_limit",
   "docket_rotation_remaining": 126,
-  "dockets_checked": 0
+  "dockets_checked": 0,
+  "discovery_incomplete_reason": "rate_limit",
+  "discovery_incomplete_since": "2026-12-16",
+  "discovery_cursor": {
+    "version": 2,
+    "window_start": "2026-12-15",
+    "window_through": "2026-12-16",
+    "query_set_sha256": "1caf9712dd06c3c4bf914085c2b16103a38527dad6118950912002501aed5994",
+    "phase": "queries",
+    "next_query_index": 0,
+    "query_page_url": "",
+    "rss_docket_numbers": [],
+    "next_rss_index": 0,
+    "rss_page_url": "",
+    "pending_candidates": []
+  }
 }
