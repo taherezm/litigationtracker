@@ -28801,6 +28801,51 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "488951374",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "5",
+        "date": "2026-10-12",
+        "raw_text": "SUMMONS Returned Executed by Ojai Media, LLC, Coopwood Publishing Group, Inc., Coopwood Newspapers, Inc., Coopwood Magazine, Inc., Coopwood Media Group, Inc., Emmerich Newspapers, Inc.. OpenAI Global, LLC served on 10/9/2026, answer due 10/30/2026. (Barrett, John) [Transferred from Mississippi Southern on 12/11/2026.] (Entered: 10/12/2026)",
+        "summary": "“SUMMONS Returned Executed by Ojai Media, LLC, Coopwood Publishing Group, Inc., Coopwood Newspapers, Inc., Coopwood Magazine, Inc., Coopwood Media Group, Inc., Emmerich Newspapers, Inc.. OpenAI Global, LLC…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488951373",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "4",
+        "date": "2026-10-12",
+        "raw_text": "SUMMONS Returned Executed by Emmerich Newspapers, Inc., Coopwood Media Group, Inc., Coopwood Magazine, Inc., Coopwood Newspapers, Inc., Coopwood Publishing Group, Inc., Ojai Media, LLC. OpenAI Foundation served on 10/9/2026, answer due 10/30/2026. (Barrett, John) [Transferred from Mississippi Southern on 12/11/2026.] (Entered: 10/12/2026)",
+        "summary": "“SUMMONS Returned Executed by Emmerich Newspapers, Inc., Coopwood Media Group, Inc., Coopwood Magazine, Inc., Coopwood Newspapers, Inc., Coopwood Publishing Group, Inc., Ojai Media, LLC. OpenAI Foundation…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488951372",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "3",
+        "date": "2026-10-05",
+        "raw_text": "NOTICE OF MAILING OF Report on the Filing of an Action Regarding Copyright re 1 Complaint. (CO) [Transferred from Mississippi Southern on 12/11/2026.] (Entered: 10/05/2026)",
+        "summary": "“NOTICE OF MAILING OF Report on the Filing of an Action Regarding Copyright re 1 Complaint. (CO) [Transferred from Mississippi Southern on 12/11/2026.]”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488951371",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "2",
+        "date": "2026-10-05",
+        "raw_text": "Summons Issued as to Microsoft Corporation, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI Holdings, LLC, OpenAI LP, OpenAI OpCo, LLC, OpenAI, Inc., OpenAI, LLC. (CO) [Transferred from Mississippi Southern on 12/11/2026.] (Entered: 10/05/2026)",
+        "summary": "“Summons Issued as to Microsoft Corporation, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI Holdings, LLC, OpenAI LP, OpenAI OpCo, LLC, OpenAI, Inc.,…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488951370",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-10-02",
+        "raw_text": "COMPLAINT against Microsoft Corporation, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI Holdings, LLC, OpenAI LP, OpenAI OpCo, LLC, OpenAI, Inc., OpenAI, LLC ( Filing fee $ 405 receipt number AMSSDC-6189933), filed by Emmerich Newspapers, Inc., Coopwood Media Group, Inc., Coopwood Magazine, Inc., Coopwood Publishing Group, Inc., Ojai Media, LLC, Coopwood Newspapers, Inc. (Attachments: # 1 Civil Cover Sheet)(CO) [Transferred from Mississippi Southern on 12/11/2026.] (Entered: 10/05/2026)",
+        "summary": "“COMPLAINT against Microsoft Corporation, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI Holdings, LLC, OpenAI LP, OpenAI OpCo, LLC, OpenAI, Inc., OpenAI,…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488951369",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
@@ -28822,7 +28867,7 @@
       ],
       "date": "2026-12-08",
       "latest": "2026-12-11",
-      "count": 22,
+      "count": 27,
       "status_ref": null,
       "coverage": "limited"
     },
@@ -28853,7 +28898,7 @@
         }
       ]
     },
-    "docket_backlog": true
+    "docket_last_checked": "2026-12-16"
   },
   {
     "id": "s-a-jamendo-v-nvidia-corporation",
@@ -29030,6 +29075,158 @@
         "courtlistener_entry_id": "472788507",
         "unnumbered": true,
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "469123841",
+        "date": "2026-06-25",
+        "raw_text": "Electronic filing error. Re: 1 Complaint, filed by S.A. Jamendo. This filing will not be processed by the clerks office. Please re-file Attachment (See Doc No. 1 -1) Certificate of Interested Parties ONLY as a Stand Alone Entry. Using Civil Events - Other Filings - Notices - Certificate of Interested Entities. (gba, COURT STAFF) (Filed on 6/25/2026)",
+        "summary": "“Electronic filing error. Re: 1 Complaint, filed by S.A. Jamendo. This filing will not be processed by the clerks office. Please re-file Attachment (See Doc No. 1 -1) Certificate of Interested Parties ONLY as a…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "469123841",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "14",
+        "date": "2026-07-30",
+        "raw_text": "CERTIFICATE OF SERVICE by S.A. Jamendo re 13 Amended Complaint, 5 Summons Issued (Isaacson, Kevin) (Filed on 7/30/2026) (Entered: 07/30/2026)",
+        "summary": "“CERTIFICATE OF SERVICE by S.A. Jamendo re 13 Amended Complaint, 5 Summons Issued (Isaacson, Kevin)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472734971",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "13",
+        "date": "2026-07-21",
+        "raw_text": "AMENDED COMPLAINT against Nvidia Corporation. Filed by S.A. Jamendo. (Isaacson, Kevin) (Filed on 7/21/2026) (Entered: 07/21/2026)",
+        "summary": "S.A. Jamendo filed an amended complaint against Nvidia Corporation.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "471657857",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "13",
+            "quote": "AMENDED COMPLAINT against Nvidia Corporation. Filed by S.A. Jamendo."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT for Copyright Infringement, Violation of License Agreement, Unjust Encrichment against Nvidia Corporation"
+          }
+        ]
+      },
+      {
+        "entry_number": "12",
+        "date": "2026-07-09",
+        "raw_text": "CLERK'S NOTICE RESETTING CASE MANAGEMENT CONFERENCE DEADLINES. The parties are DIRECTED to the attached Initial Case Management Order for All Cases before Judge Wise. Additionally, the parties are expected to be familiar with the Courts standing orders, available on the Court's website or in the Clerk's Office.Case Management Statement due by 9/22/2026. Initial Case Management Conference set for 10/6/2026 at 09:00 AM in San Jose, - Videoconference Only. This proceeding will be held via a Zoom Meeting.Meeting Access: All counsel may access the meeting information at https://www.cand.uscourts.gov/judges/wise-noel-nw/Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. A list of names and emails must be sent to the CRD at nwcrd@cand.uscourts.gov no later than 10/2/2026 at 5:00 PM.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom. Case Management Statement due by 9/22/2026. Initial Case Management Conference set for 10/6/2026 09:00 AM in San Jose, - Videoconference Only. (lrt, COURT STAFF) (Filed on 7/9/2026) Modified on 7/10/2026 (lrt, COURT STAFF). (Entered: 07/09/2026)",
+        "summary": "“CLERK'S NOTICE RESETTING CASE MANAGEMENT CONFERENCE DEADLINES. The parties are DIRECTED to the attached Initial Case Management Order for All Cases before Judge Wise. Additionally, the parties are expected to…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "470333282",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "11",
+        "date": "2026-07-09",
+        "raw_text": "ORDER REASSIGNING CASE IT IS ORDERED that this case is reassigned using a proportionate, random and blind system pursuant to General Order No. 44 to District Judge Noel Wise. Magistrate Judge Lisa J. Cisneros no longer assigned to the case. Counsel are instructed that all future filings shall bear the updated judicial initials immediately after the case number. Counsel are reminded to verify the location of the judge on the court website. All hearing and trial dates presently scheduled are vacated. However, existing briefing schedules for motions remain unchanged. Motions must be renoticed for hearing before the judge to whom the case has been reassigned, but the renoticing of the hearing does not affect the prior briefing schedule. Other deadlines such as those for ADR compliance and discovery cutoff also remain unchanged. Mark B. Busby Clerk, United States District Court (This is a text-only entry generated by the court. There is no document associated with this entry.) (as, COURT STAFF) (Filed on 7/9/2026) (Entered: 07/09/2026)",
+        "summary": "“ORDER REASSIGNING CASE IT IS ORDERED that this case is reassigned using a proportionate, random and blind system pursuant to General Order No. 44 to District Judge Noel Wise. Magistrate Judge Lisa J. Cisneros…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "471693245",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "10",
+        "date": "2026-07-08",
+        "raw_text": "CLERK'S NOTICE OF IMPENDING REASSIGNMENT TO A U.S. DISTRICT COURT JUDGE: The Clerk of this Court will now randomly reassign this case to a District Judge because either (1) a party has not consented to the jurisdiction of a Magistrate Judge, or (2) time is of the essence in deciding a pending judicial action for which the necessary consents to Magistrate Judge jurisdiction have not been secured. You will be informed by separate notice of the district judge to whom this case is reassigned. ALL HEARING DATES PRESENTLY SCHEDULED BEFORE THE CURRENT MAGISTRATE JUDGE ARE VACATED AND SHOULD BE RE-NOTICED FOR HEARING BEFORE THE JUDGE TO WHOM THIS CASE IS REASSIGNED. This is a text only docket entry; there is no document associated with this notice. (bns, COURT STAFF) (Filed on 7/8/2026) (Entered: 07/08/2026)",
+        "summary": "“CLERK'S NOTICE OF IMPENDING REASSIGNMENT TO A U.S. DISTRICT COURT JUDGE: The Clerk of this Court will now randomly reassign this case to a District Judge because either (1) a party has not consented to the…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "470214789",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "9",
+        "date": "2026-07-08",
+        "raw_text": "CONSENT/DECLINATION to Proceed Before a US Magistrate Judge by S.A. Jamendo.. (Isaacson, Kevin) (Filed on 7/8/2026) (Entered: 07/08/2026)",
+        "summary": "“CONSENT/DECLINATION to Proceed Before a US Magistrate Judge by S.A. Jamendo.. (Isaacson, Kevin)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "470120533",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "8",
+        "date": "2026-06-29",
+        "raw_text": "REPORT on the filing or determination of an action regarding Copyright (cc: form mailed to register). (Isaacson, Kevin) (Filed on 6/29/2026) (Entered: 06/29/2026)",
+        "summary": "“REPORT on the filing or determination of an action regarding Copyright (cc: form mailed to register). (Isaacson, Kevin)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "469186621",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "7",
+        "date": "2026-06-25",
+        "raw_text": "Certificate of Interested Entities by S.A. Jamendo identifying Corporate Parent Winamp S.A. for S.A. Jamendo. (Isaacson, Kevin) (Filed on 6/25/2026) (Entered: 06/25/2026)",
+        "summary": "“Certificate of Interested Entities by S.A. Jamendo identifying Corporate Parent Winamp S.A. for S.A. Jamendo. (Isaacson, Kevin)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468772962",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "6",
+        "date": "2026-06-25",
+        "raw_text": "CLERK'S NOTICE Regarding the Filing of an Action Regarding a Copyright. The provisions of 17 U.S.C. 508 require the submission of a report to the Register of Copyrights. Please e-file a Proposed Report on the Filing or Determination of an Action or Appeal Regarding a Copyright Form AO 121 using Civil Events, Other Filings, other documents, - copyright within five days of this notice.. (This is a text-only entry generated by the court. There is no document associated with this entry.) (gba, COURT STAFF) (Filed on 6/25/2026) (Entered: 06/25/2026)",
+        "summary": "“CLERK'S NOTICE Regarding the Filing of an Action Regarding a Copyright. The provisions of 17 U.S.C. 508 require the submission of a report to the Register of Copyrights. Please e-file a Proposed Report on the…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "469123840",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "5",
+        "date": "2026-06-25",
+        "raw_text": "Summons Issued as to Nvidia Corporation. (gba, COURT STAFF) (Filed on 6/25/2026) (Entered: 06/25/2026)",
+        "summary": "“Summons Issued as to Nvidia Corporation. (gba, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468756777",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "4",
+        "date": "2026-06-25",
+        "raw_text": "Initial Case Management Scheduling Order with ADR Deadlines: Case Management Statement due by 9/17/2026. Initial Case Management Conference set for 9/24/2026 01:30 PM in San Francisco, - Videoconference Only. (gba, COURT STAFF) (Filed on 6/25/2026) (Entered: 06/25/2026)",
+        "summary": "“Initial Case Management Scheduling Order with ADR Deadlines: Case Management Statement due by 9/17/2026. Initial Case Management Conference set for 9/24/2026 01:30 PM in San Francisco, - Videoconference Only.…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468756781",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "3",
+        "date": "2026-06-24",
+        "raw_text": "Case assigned to Magistrate Judge Lisa J. Cisneros. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and all other new case documents upon the opposing parties. For information, visit E-Filing A New Civil Case at http://cand.uscourts.gov/ecf/caseopening.Standing orders can be downloaded from the court's web page at www.cand.uscourts.gov/judges. Upon receipt, the summons will be issued and returned electronically. A scheduling order will be sent by Notice of Electronic Filing (NEF) within two business days. Consent/Declination due by 7/8/2026. (as, COURT STAFF) (Filed on 6/24/2026) (Entered: 06/24/2026)",
+        "summary": "“Case assigned to Magistrate Judge Lisa J. Cisneros. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468680265",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "2",
+        "date": "2026-06-22",
+        "raw_text": "Proposed Summons. (Isaacson, Kevin) (Filed on 6/22/2026) (Entered: 06/22/2026)",
+        "summary": "“Proposed Summons. (Isaacson, Kevin)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468364626",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-06-22",
+        "raw_text": "COMPLAINT for Copyright Infringement, Violation of License Agreement, Unjust Encrichment against Nvidia Corporation (Filing fee $ 405, receipt number ACANDC-22128118.). Filed by S.A. Jamendo. (Attachments: # 1 Certificate of Interested Parties) (Isaacson, Kevin) (Filed on 6/22/2026) Modified on 6/23/2026 (fff, COURT STAFF). (Entered: 06/22/2026)",
+        "summary": "S.A. Jamendo filed a complaint against Nvidia Corporation asserting claims for copyright infringement, violation of license agreement, and unjust enrichment.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468362855",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "1",
+            "quote": "COMPLAINT for Copyright Infringement, Violation of License Agreement, Unjust Encrichment against Nvidia Corporation"
+          }
+        ]
       }
     ],
     "source": "courtlistener",
@@ -29040,8 +29237,10 @@
       "label": "Docket closed",
       "stage": "resolved",
       "method": "record",
-      "issue": "",
-      "issue_refs": [],
+      "issue": "The complaint alleges copyright infringement.",
+      "issue_refs": [
+        "1"
+      ],
       "development": "The clerk closed Jamendo’s June case against Nvidia after Jamendo filed a notice of voluntary dismissal.",
       "effect": "The clerk expressly tied the closure of this docket to the October 9 notice.",
       "limit": "These entries do not say whether the parties settled or whether the dismissal bars Jamendo from bringing the claims again.",
@@ -29052,20 +29251,22 @@
       ],
       "date": "2026-10-13",
       "latest": "2026-10-15",
-      "count": 17,
+      "count": 32,
       "status_ref": "481949001",
       "coverage": "partial"
     },
     "plain_language_summary": "Oct 13, 2026 · The clerk closed Jamendo’s June case against Nvidia after Jamendo filed a notice of voluntary dismissal.",
     "case_intelligence": {
-      "case_theory": "Specific allegations require the underlying filings.",
+      "case_theory": "The complaint alleges copyright infringement.",
       "current_posture": "Docket closed",
       "why_it_matters": "The clerk expressly tied the closure of this docket to the October 9 notice.",
       "latest_change": "The clerk closed Jamendo’s June case against Nvidia after Jamendo filed a notice of voluntary dismissal.",
       "latest_meaningful_event": "The clerk closed Jamendo’s June case against Nvidia after Jamendo filed a notice of voluntary dismissal.",
       "latest_meaningful_event_date": "2026-10-13",
       "claim_category": "unknown",
-      "claims_asserted": [],
+      "claims_asserted": [
+        "The complaint alleges copyright infringement."
+      ],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
@@ -29078,6 +29279,10 @@
       ],
       "source_references": [
         {
+          "entry_number": "1",
+          "date": "2026-06-22"
+        },
+        {
           "entry_number": "28",
           "date": "2026-10-09"
         },
@@ -29087,7 +29292,7 @@
         }
       ]
     },
-    "docket_backlog": true
+    "docket_last_checked": "2026-12-16"
   },
   {
     "id": "s-a-jamendo-v-nvidia-corporation-2",
@@ -29235,13 +29440,21 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Third-party discovery",
+    "procedural_posture": "Briefing",
     "parties": {
       "plaintiff": "Cognella, Inc.",
       "defendant": "Meta Platforms, Inc."
     },
     "judges": [],
-    "key_rulings": [],
+    "key_rulings": [
+      {
+        "entry_number": "125",
+        "date": "2026-09-16",
+        "description": "Motion moot",
+        "summary": "“ORDER. 116 Motion for Relief is granted in part and denied as moot in part. Meta's first request, to extend the expert disclosure deadline, is now moot. See Dkt. No. 124 . Meta's second request, to reopen the…”",
+        "significance": "significant_ruling"
+      }
+    ],
     "docket_entries": [
       {
         "entry_number": "172",
@@ -29368,6 +29581,1629 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "485606029",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "465286553",
+        "date": "2026-05-26",
+        "raw_text": "Set/Reset Hearing: Final Pretrial Conference set for 5/11/2027 10:00 a.m. in San Francisco, Courtroom 03, 17th Floor before Judge Vince Chhabria.. Jury Selection set for 5/24/2027 at 10:00 a.m. in San Francisco, Courtroom 03, 17th Floor before Judge Vince Chhabria. Jury Trial set for 5/24/2027 at 10:00 a.m. in San Francisco, Courtroom 03, 17th Floor before Judge Vince Chhabria. (ahm, COURT STAFF) (Filed on 5/26/2026)",
+        "summary": "“Set/Reset Hearing: Final Pretrial Conference set for 5/11/2027 10:00 a.m. in San Francisco, Courtroom 03, 17th Floor before Judge Vince Chhabria.. Jury Selection set for 5/24/2027 at 10:00 a.m. in San…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465286553",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "468081561",
+        "date": "2026-05-27",
+        "raw_text": "CASE REFERRED to Magistrate Judge Thomas S. Hixson for Discovery. (shy, COURT STAFF) (Filed on 5/27/2026)",
+        "summary": "“CASE REFERRED to Magistrate Judge Thomas S. Hixson for Discovery. (shy, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468081561",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "177",
+        "date": "2026-12-15",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 12/11/2026 before Judge Vince Chhabria by Cognella, Inc., for Court Reporter Stephen Franklin. (Brannen, Elizabeth) (Filed on 12/15/2026) (Entered: 12/15/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 12/11/2026 before Judge Vince Chhabria by Cognella, Inc., for Court Reporter Stephen Franklin. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489133166",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "176",
+        "date": "2026-12-14",
+        "raw_text": "OPPOSITION/RESPONSE (re 169 ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Professor Tuhin Chakrabarty) ) [Corrected] filed byCognella, Inc.. (Attachments: # 1 Declaration of K. Roche, # 2 Exhibit A, # 3 Exhibit B, # 4 Exhibit C, # 5 Exhibit D, # 6 Exhibit E)(Roche, Kyle) (Filed on 12/14/2026) (Entered: 12/14/2026)",
+        "summary": "Cognella, Inc. filed a corrected opposition to Meta Platforms, Inc.'s administrative motion for leave to serve discovery on third party Professor Tuhin Chakrabarty.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489071269",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "176",
+            "quote": "OPPOSITION/RESPONSE (re 169 ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Professor Tuhin Chakrabarty) ) [Corrected] filed byCognella, Inc.."
+          },
+          {
+            "ref": "169",
+            "quote": "ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Professor Tuhin Chakrabarty) filed by Meta Platforms, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "175",
+        "date": "2026-12-14",
+        "raw_text": "OPPOSITION/RESPONSE (re 170 ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Giuseppina DAuria) ) filed byMeta Platforms, Inc.. (Attachments: # 1 Proposed Order)(Governski, Meryl) (Filed on 12/14/2026) (Entered: 12/14/2026)",
+        "summary": "Meta Platforms, Inc. filed an opposition to Cognella, Inc.'s administrative motion for leave to serve discovery on third party Giuseppina D'Auria.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489068035",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "175",
+            "quote": "OPPOSITION/RESPONSE (re 170 ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Giuseppina DAuria) ) filed byMeta Platforms, Inc.."
+          },
+          {
+            "ref": "170",
+            "quote": "ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Giuseppina DAuria) filed by Cognella, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "174",
+        "date": "2026-12-14",
+        "raw_text": "OPPOSITION/RESPONSE (re 169 ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Professor Tuhin Chakrabarty) ) filed byCognella, Inc.. (Attachments: # 1 Declaration of K. Roche, # 2 Exhibit A, # 3 Exhibit B, # 4 Exhibit C, # 5 Exhibit D)(Roche, Kyle) (Filed on 12/14/2026) (Entered: 12/14/2026)",
+        "summary": "Cognella, Inc. filed an opposition to Meta Platforms, Inc.'s administrative motion for leave to serve discovery on third party Professor Tuhin Chakrabarty.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489068079",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "174",
+            "quote": "OPPOSITION/RESPONSE (re 169 ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Professor Tuhin Chakrabarty) ) filed byCognella, Inc.."
+          },
+          {
+            "ref": "169",
+            "quote": "ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Professor Tuhin Chakrabarty) filed by Meta Platforms, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "173",
+        "date": "2026-12-11",
+        "raw_text": "STIPULATION WITH PROPOSED ORDER Concerning Summary Judgement Briefing filed by Meta Platforms, Inc.. (Phillips, Jessica) (Filed on 12/11/2026) (Entered: 12/11/2026)",
+        "summary": "Meta Platforms, Inc. filed a stipulation with proposed order concerning summary judgment briefing.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488794426",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "173",
+            "quote": "STIPULATION WITH PROPOSED ORDER Concerning Summary Judgement Briefing filed by Meta Platforms, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "159",
+        "date": "2026-11-13",
+        "raw_text": "Order by Judge Vince Chhabria granting (191) Stipulation EXTENDING TIME TO PRESENT PRIVILEGE LOG DISPUTES in case 3:25-cv-09579-VC. Associated Cases: 3:25-cv-09579-VC, 3:26-cv-02333-VC, 3:26-cv-03725-VC, 3:26-cv-04053-VC. (bxs, COURT STAFF) (Filed on 11/13/2026) (Entered: 11/13/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting (191) Stipulation EXTENDING TIME TO PRESENT PRIVILEGE LOG DISPUTES in case 3:25-cv-09579-VC. Associated Cases: 3:25-cv-09579-VC, 3:26-cv-02333-VC, 3:26-cv-03725-VC,…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "485605968",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "158",
+        "date": "2026-11-13",
+        "raw_text": "Order by Judge Vince Chhabria granting 151 Motion for Pro Hac Vice as to Velvel (Devin) Freedman. (bxs, COURT STAFF) (Filed on 11/13/2026) (Entered: 11/13/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 151 Motion for Pro Hac Vice as to Velvel (Devin) Freedman. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "485605987",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "157",
+        "date": "2026-11-13",
+        "raw_text": "Order by Judge Vince Chhabria granting 150 Motion for Pro Hac Vice as to Jeannie Rhee. (bxs, COURT STAFF) (Filed on 11/13/2026) (Entered: 11/13/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 150 Motion for Pro Hac Vice as to Jeannie Rhee. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "485605996",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "155",
+        "date": "2026-11-10",
+        "raw_text": "STIPULATION WITH PROPOSED ORDER EXTENDING TIME TO PRESENT PRIVILEGE LOG DISPUTES filed by Meta Platforms, Inc.. (Stameshkin, Elizabeth) (Filed on 11/10/2026) (Entered: 11/10/2026)",
+        "summary": "Meta Platforms, Inc. filed a stipulation with proposed order seeking to extend the time to present privilege log disputes.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "485206853",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "155",
+            "quote": "STIPULATION WITH PROPOSED ORDER EXTENDING TIME TO PRESENT PRIVILEGE LOG DISPUTES filed by Meta Platforms, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "154",
+        "date": "2026-11-06",
+        "raw_text": "AMENDED COMPLAINT (First Amended Complaint) against Meta Platforms, Inc.. Filed by Cognella, Inc.. (Attachments: # 1 Exhibit A)(Brannen, Elizabeth) (Filed on 11/6/2026) (Entered: 11/06/2026)",
+        "summary": "Cognella, Inc. filed a First Amended Complaint against Meta Platforms, Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "484800082",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "154",
+            "quote": "AMENDED COMPLAINT (First Amended Complaint) against Meta Platforms, Inc.. Filed by Cognella, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "153",
+        "date": "2026-11-06",
+        "raw_text": "NOTICE of Change of Address by Christine Mullen Ray (Ray, Christine) (Filed on 11/6/2026) (Entered: 11/06/2026)",
+        "summary": "“NOTICE of Change of Address by Christine Mullen Ray (Ray, Christine)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "484715541",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "152",
+        "date": "2026-11-06",
+        "raw_text": "NOTICE of Change of Address by France Svistovski (Svistovski, France) (Filed on 11/6/2026) (Entered: 11/06/2026)",
+        "summary": "“NOTICE of Change of Address by France Svistovski (Svistovski, France)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "484715561",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "151",
+        "date": "2026-11-05",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22686748.) filed by Cognella, Inc.. (Attachments: # 1 Certificate of Good Standing)(Freedman, Velvel (Devin)) (Filed on 11/5/2026) (Entered: 11/05/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22686748.) filed by Cognella, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "484559382",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "150",
+        "date": "2026-11-04",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22681986.) filed by Meta Platforms, Inc.. (Attachments: # 1 Certificate/Proof of Service Certificate of Good Standing - Jeannie S. Rhee)(Rhee, Jeannie) (Filed on 11/4/2026) (Entered: 11/04/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22681986.) filed by Meta Platforms, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "484402228",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "149",
+        "date": "2026-11-04",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22681899.) filed by Meta Platforms, Inc.. (Attachments: # 1 Certificate/Proof of Service Certificate of Good Standing - William A. Isaacson)(Isaacson, William) (Filed on 11/4/2026) (Entered: 11/04/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22681899.) filed by Meta Platforms, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "484402419",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "148",
+        "date": "2026-11-02",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 10/29/2026 before Judge Vince Chhabria by Cognella, Inc., for Court Reporter Marla Knox. (Brannen, Elizabeth) (Filed on 11/2/2026) (Entered: 11/02/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 10/29/2026 before Judge Vince Chhabria by Cognella, Inc., for Court Reporter Marla Knox. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "484077996",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "147",
+        "date": "2026-10-29",
+        "raw_text": "Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 10/29/2026 in case 3:23-cv-03417-VC; 3:25-cv-09579-VC; 3:26-cv-02333-VC; 3:26-cv-03725-VC; :26-cv-04053-VC; 3:26-cv-06793-VC. Initial Case Management Conference held via Zoom on 10/29/2026 in case 3:26-cv-11415-VC; 3:26-cv-11420-VC; 3:26-cv-12126-VC; 3:26-cv-12115-VC. Court denies without prejudice Sullivan plaintiffs' motion to appoint interim lead counsel. Court revokes Boies Schiller's status as interim class counsel in the Kadrey case. Court will revisit appointment of interim class counsel. Court deems the parties to have requested that the cases be related: 3:26-cv-12100-LJC Winspear et al. v. Meta Platforms, Inc., 3:26-cv-12131-CRB Reno et al v. Meta Platforms, Inc., and 5:26-cv-12137-BLF Levine et al v. Meta Platforms, Inc. Court orders the cases related. Court issues an Order to Show Cause as to why the five recently filed individual cases should not be dismissed for improper joinder. Responses due 12/11/2026.Parties in the Kadrey case to begin class discovery. Parties in the Sullivan, Elsevier and the Hobbs cases to file a stipulation with their proposed briefing schedule for the Motion for Summary Judgment/Motion for Class Certification. Court permits Entrepreneur Media and the Three Cs to file amended complaints. Amended Complaints to be filed by 11/6/2026. Initial copies should be sent to Meta by 11/3/2026. Further Case Management Conference set for 12/11/2026 at 1:30 PM by Videoconference Only. Case Management Statement due by 12/4/2026. Total Time in Court: 1 hour, 39 minutes.Court Reporter: Marla Knox.Plaintiffs Attorneys: Margaux Poueymirou, David Simons, Daniel Hutchinson (Kadrey), Lee Linderman, Moez Kaba (Entrepreneur), Elizabeth Brannen (Chicken Soup, Cambronne, Cognella), David Slarskey, Phillip Gasperetti (Sullivan), Derek Loeser, Ben Gould, Matt Oppenheim, Jeff Gould, Jim Pastore, Megan Banigan (Elsevier), David Stone (Hobbs).Defendants Attorneys: Karen Dunn, Phil Morton, Kyle Smith, Meryl Governski, Jessica Phillips. (This is a text-only entry generated by the court. There is no document associated with this entry.) (ejk, COURT STAFF) (Date Filed: 10/29/2026) (Entered: 11/02/2026)",
+        "summary": "“Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 10/29/2026 in case 3:23-cv-03417-VC; 3:25-cv-09579-VC; 3:26-cv-02333-VC; 3:26-cv-03725-VC;…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "484877810",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "146",
+        "date": "2026-10-27",
+        "raw_text": "JOINT CASE MANAGEMENT STATEMENT filed by Cognella, Inc.. (Linderman, Lee) (Filed on 10/27/2026) (Entered: 10/27/2026)",
+        "summary": "“JOINT CASE MANAGEMENT STATEMENT filed by Cognella, Inc.. (Linderman, Lee)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "483131447",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "145",
+        "date": "2026-10-27",
+        "raw_text": "STIPULATION WITH PROPOSED ORDER Regarding Expert Discovery filed by Meta Platforms, Inc.. (Smith, Kyle) (Filed on 10/27/2026) (Entered: 10/27/2026)",
+        "summary": "Meta Platforms, Inc. filed a stipulation with proposed order regarding expert discovery.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "483119503",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "145",
+            "quote": "STIPULATION WITH PROPOSED ORDER Regarding Expert Discovery filed by Meta Platforms, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "144",
+        "date": "2026-10-21",
+        "raw_text": "NOTICE by Jeff Hobbs, Alfred Douglas Stone, THOMAS DOOLEY Copy of Administrative Motion to Consider Whether Cases Should Be Related, filed in Kadrey v. Meta Platforms, Inc., No. 3:23-cv-03417-VC (Dkt. No. 875), filed pursuant to Civil L.R. 3-12(b) by Plaintiffs in Hobbs v. Meta Platforms, Inc., No. 3:26-cv-11420-PHK (Attachments: # 1 Declaration, # 2 Exhibit, # 3 Proposed Order)(Inscore, Daniel) (Filed on 10/21/2026) (Entered: 10/21/2026)",
+        "summary": "“NOTICE by Jeff Hobbs, Alfred Douglas Stone, THOMAS DOOLEY Copy of Administrative Motion to Consider Whether Cases Should Be Related, filed in Kadrey v. Meta Platforms, Inc., No. 3:23-cv-03417-VC (Dkt. No.…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "482404754",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "143",
+        "date": "2026-10-19",
+        "raw_text": "Discovery Order by Magistrate Judge Thomas S. Hixson re: ECF Nos. 847, 852, 856, 858 in 3:23-cv-03417-VCECF Nos. 154, 155, 170, 172 in 3:25-cv-09579-VCECF Nos. 138, 159 in 3:26-cv-02333-VCECF Nos. 279 in 3:26-cv-03725-VC ECF Nos. 139 in 3:26-cv-04053-VC (tshlc1, COURT STAFF) (Filed on 10/19/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 10/19/2026)",
+        "summary": "“Discovery Order by Magistrate Judge Thomas S. Hixson re: ECF Nos. 847, 852, 856, 858 in 3:23-cv-03417-VCECF Nos. 154, 155, 170, 172 in 3:25-cv-09579-VCECF Nos. 138, 159 in 3:26-cv-02333-VCECF Nos. 279 in…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "482021349",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "142",
+        "date": "2026-10-14",
+        "raw_text": "ORDER. The Court has considered the concerns expressed by Meta's lead trial counsel about a potential trial conflict in the Western District of Washington, where she will be representing Amazon in a class action trial scheduled for June 2027. In an effort to alleviate the conflict, the trial date for the Entrepreneur Media case (and for any of the other individual cases, if Entrepreneur Media settles) will now be May 3, 2027 (rather than May 24, 2027). The pretrial conference will take place on April 20, 2027 at 1pm. The hearing on dispositive motions remains February 25. If Meta's lead trial counsel is concerned that this is still not enough time between the two trials, she should ask the Western District of Washington for a continuance of the June class action trial. If that request is denied, the Court apologizes, but this case is going to trial on May 3. Signed by Judge Vince Chhabria on 10/14/2026. (This is a text-only entry generated by the court. There is no document associated with this entry.) (vclc1, COURT STAFF) (Filed on 10/14/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 10/14/2026)",
+        "summary": "“ORDER. The Court has considered the concerns expressed by Meta's lead trial counsel about a potential trial conflict in the Western District of Washington, where she will be representing Amazon in a class…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "481911051",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "141",
+        "date": "2026-10-07",
+        "raw_text": "NOTICE of Appearance filed by Connor Hoge on behalf of Fox Corporation (Hoge, Connor) (Filed on 10/7/2026) (Entered: 10/07/2026)",
+        "summary": "“NOTICE of Appearance filed by Connor Hoge on behalf of Fox Corporation (Hoge, Connor)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "481911050",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "140",
+        "date": "2026-10-07",
+        "raw_text": "NOTICE of Appearance filed by Malcolm A. Heinicke on behalf of Fox Corporation (Heinicke, Malcolm) (Filed on 10/7/2026) (Entered: 10/07/2026)",
+        "summary": "“NOTICE of Appearance filed by Malcolm A. Heinicke on behalf of Fox Corporation (Heinicke, Malcolm)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "481911049",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "139",
+        "date": "2026-10-07",
+        "raw_text": "Joint Discovery Letter Brief Re: Non-Party Fox Corp.'s Motion for Protective Order filed by Fox Corporation. (Attachments: # 1 Declaration of Susan Shelton Vigon, # 2 Exhibit A)(Yee, Juliana) (Filed on 10/7/2026) (Entered: 10/07/2026)",
+        "summary": "“Joint Discovery Letter Brief Re: Non-Party Fox Corp.'s Motion for Protective Order filed by Fox Corporation.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "480880491",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "138",
+        "date": "2026-10-07",
+        "raw_text": "NOTICE of Appearance filed by Juliana Mariko Yee on behalf of Fox Corporation (Yee, Juliana) (Filed on 10/7/2026) (Entered: 10/07/2026)",
+        "summary": "“NOTICE of Appearance filed by Juliana Mariko Yee on behalf of Fox Corporation (Yee, Juliana)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "481911048",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "137",
+        "date": "2026-10-06",
+        "raw_text": "NOTICE by Meta Platforms, Inc. of Transfer Motion (Attachments: # 1 Exhibit A - Transfer Stipulation)(Phillips, Jessica) (Filed on 10/6/2026) (Entered: 10/06/2026)",
+        "summary": "“NOTICE by Meta Platforms, Inc. of Transfer Motion”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "480702158",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "136",
+        "date": "2026-10-06",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 9/25/2026 before Judge Vince Chhabria by Cognella, Inc., for Court Reporter Hilda Lopez. (Brannen, Elizabeth) (Filed on 10/6/2026) (Entered: 10/06/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 9/25/2026 before Judge Vince Chhabria by Cognella, Inc., for Court Reporter Hilda Lopez. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "480680493",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "135",
+        "date": "2026-10-06",
+        "raw_text": "Letter from Meryl C. Governski (Jointly Filed) Re: Status Update Pursuant to ECF No. 132. (Governski, Meryl) (Filed on 10/6/2026) (Entered: 10/06/2026)",
+        "summary": "“Letter from Meryl C. Governski (Jointly Filed) Re: Status Update Pursuant to ECF No. 132. (Governski, Meryl)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "480663979",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "134",
+        "date": "2026-10-02",
+        "raw_text": "Discovery Order re: (136 in 3:26-cv-02333-VC) Joint Discovery Letter Brief (263 in 3:26-cv-03725-VC) Joint Discovery Letter Brief, (112 in 3:26-cv-04053-VC) Joint Discovery Letter Brief. Signed by Judge Thomas S. Hixson on 10/2/2026. (tshlc1, COURT STAFF) (Filed on 10/2/2026) (Entered: 10/02/2026)",
+        "summary": "“Discovery Order re: (136 in 3:26-cv-02333-VC) Joint Discovery Letter Brief (263 in 3:26-cv-03725-VC) Joint Discovery Letter Brief, (112 in 3:26-cv-04053-VC) Joint Discovery Letter Brief. Signed by Judge Thomas…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "480373118",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "133",
+        "date": "2026-09-30",
+        "raw_text": "Discovery Order re: (117 in 3:26-cv-04053-VC) Joint Discovery Letter Brief, (139 in 3:26-cv-02333-VC) Joint Discovery Letter Brief, (264 in 3:26-cv-03725-VC). Signed by Judge Thomas S. Hixson on 9/30/2026. (tshlc1, COURT STAFF) (Filed on 9/30/2026) (Entered: 09/30/2026)",
+        "summary": "“Discovery Order re: (117 in 3:26-cv-04053-VC) Joint Discovery Letter Brief, (139 in 3:26-cv-02333-VC) Joint Discovery Letter Brief, (264 in 3:26-cv-03725-VC). Signed by Judge Thomas S. Hixson on 9/30/2026.…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "480036017",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "132",
+        "date": "2026-09-29",
+        "raw_text": "Discovery Order re 113 Letter, 114 Letter. Signed by Judge Thomas S. Hixson on 9/29/2026. (tshlc1, COURT STAFF) (Filed on 9/29/2026) (Entered: 09/29/2026)",
+        "summary": "“Discovery Order re 113 Letter, 114 Letter. Signed by Judge Thomas S. Hixson on 9/29/2026. (tshlc1, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "479839404",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "131",
+        "date": "2026-09-25",
+        "raw_text": "NOTICE by Meta Platforms, Inc. of Transfer Order (Attachments: # 1 Exhibit A - SDNY Order Granting Motion to Transfer)(Smith, Kyle) (Filed on 9/25/2026) (Entered: 09/25/2026)",
+        "summary": "“NOTICE by Meta Platforms, Inc. of Transfer Order”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "479489503",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "130",
+        "date": "2026-09-25",
+        "raw_text": "Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 9/25/2026 in case 3:23-cv-03417-VC; 3:25-cv-09579-VC; 3:26-cv-02333-VC; 3:26-cv-03725-VC; :26-cv-04053-VC; 3:26-cv-06793-VC. Court granted request to continue the deadline for Meta to file a motion to compel in Cognella . Motion due by 10/2/2026. Court denied Motion for Relief from Nondispositive Pretrial Order of Magistrate Judge for the reasons as stated on the record. Court put parties on notice about potentially advancing the May 2027 trial date by a few weeks. Motion to Appoint Counsel for Putative Class in Sullivan to be continued to the 2:00PM Zoom calendar on 10/29/2026. In Sullivan, parties to meet and confer and file a stipulated proposed schedule re a hearing on both summary judgment and class certification in spring of 2028. Case Management Statement due by 10/27/2026. Further Case Management Conference set for 10/29/2026 at 02:00 PM by Videoconference Only. Total Time in Court: 46 minutes. Court Reporter: Hilda Lopez. Plaintiff Attorney: Margaux Poueymirou, David Simons, Daniel Hutchinson (Kadrey), Lee Linderman (Entrepreneur), Kyle Roche, Lauren Martin (Chicken Soup, Cambronne, Cognella), David Slarskey, Phillip Gasperetti (Sullivan). Defendant Attorney: Karen Dunn, Mark Weinstein, Phil Morton, Kyle Smith, Meryl Governski, Jessica Phillips. (This is a text-only entry generated by the court. There is no document associated with this entry.) (bxs, COURT STAFF) (Date Filed: 9/25/2026) (Entered: 09/25/2026)",
+        "summary": "“Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 9/25/2026 in case 3:23-cv-03417-VC; 3:25-cv-09579-VC; 3:26-cv-02333-VC; 3:26-cv-03725-VC;…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "481911047",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "129",
+        "date": "2026-09-23",
+        "raw_text": "JOINT CASE MANAGEMENT STATEMENT filed by Meta Platforms, Inc.. (Morton, Phillip) (Filed on 9/23/2026) (Entered: 09/23/2026)",
+        "summary": "“JOINT CASE MANAGEMENT STATEMENT filed by Meta Platforms, Inc.. (Morton, Phillip)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "479218979",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "128",
+        "date": "2026-09-23",
+        "raw_text": "NOTICE by Cognella, Inc. re 126 MOTION for Relief from Nondispositive Pretrial Order of Magistrate Judge (Notice of Supplemental Authority and Evidence) (Attachments: # 1 Exhibit A)(Brannen, Elizabeth) (Filed on 9/23/2026) (Entered: 09/23/2026)",
+        "summary": "“NOTICE by Cognella, Inc. re 126 MOTION for Relief from Nondispositive Pretrial Order of Magistrate Judge (Notice of Supplemental Authority and Evidence)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "479115960",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "127",
+        "date": "2026-09-18",
+        "raw_text": "ORDER by Judge Thomas S. Hixson granting (134) Administrative Motion for Alternative Service in case 3:26-cv-02333-VC; granting (261) Administrative Motion in case 3:26-cv-03725-VC; granting (111) Administrative Motion in case 3:26-cv-04053-VC. (tshlc1, COURT STAFF) (Filed on 9/18/2026) (Entered: 09/18/2026)",
+        "summary": "“ORDER by Judge Thomas S. Hixson granting (134) Administrative Motion for Alternative Service in case 3:26-cv-02333-VC; granting (261) Administrative Motion in case 3:26-cv-03725-VC; granting (111)…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "478602198",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "126",
+        "date": "2026-09-17",
+        "raw_text": "MOTION for Relief from Nondispositive Pretrial Order of Magistrate Judge filed by Cognella, Inc.. Responses due by 10/1/2026. Replies due by 10/8/2026. (Attachments: # 1 Proposed Order) (Roche, Kyle) (Filed on 9/17/2026) (Entered: 09/17/2026)",
+        "summary": "Cognella, Inc. filed a motion for relief from a nondispositive pretrial order of the magistrate judge, with responses and replies to follow.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "478448914",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "126",
+            "quote": "MOTION for Relief from Nondispositive Pretrial Order of Magistrate Judge filed by Cognella, Inc.. Responses due by 10/1/2026. Replies due by 10/8/2026."
+          }
+        ]
+      },
+      {
+        "entry_number": "125",
+        "date": "2026-09-16",
+        "raw_text": "ORDER. 116 Motion for Relief is granted in part and denied as moot in part. Meta's first request, to extend the expert disclosure deadline, is now moot. See Dkt. No. 124 . Meta's second request, to reopen the deposition of Ryan Bailey, is granted. Meta's third request, to extend the deadline to file discovery-related motions relating to Cognella's document production, is granted. Signed by Judge Vince Chhabria on 9/16/2026. (This is a text-only entry generated by the court. There is no document associated with this entry.) (vclc1, COURT STAFF) (Filed on 9/16/2026) (Entered: 09/16/2026)",
+        "summary": "“ORDER. 116 Motion for Relief is granted in part and denied as moot in part. Meta's first request, to extend the expert disclosure deadline, is now moot. See Dkt. No. 124 . Meta's second request, to reopen the…”",
+        "significance": "significant_ruling",
+        "courtlistener_entry_id": "478994459",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "124",
+        "date": "2026-09-16",
+        "raw_text": "Order by Judge Vince Chhabria granting 121 Stipulation TO EXTEND EXPERT REPORT DEADLINES. Opening Reports due by 10/2/2026. Rebuttal Reports due by 10/30/2026. Reply Expert Reports due by 11/13/2026. Close of Expert Discovery due by 12/2/2026. Summary Judgment Brief 1 (Plaintiff's Opening Brief) due by 12/16/2026.Summary Judgment Brief 2 (Defendant's Opening Brief & Opposition) due by 1/12/2027. (bxs, COURT STAFF) (Filed on 9/16/2026) (Entered: 09/16/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 121 Stipulation TO EXTEND EXPERT REPORT DEADLINES. Opening Reports due by 10/2/2026. Rebuttal Reports due by 10/30/2026. Reply Expert Reports due by 11/13/2026. Close of…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "478224133",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "123",
+        "date": "2026-09-16",
+        "raw_text": "Order by Judge Vince Chhabria granting 92 Motion for Pro Hac Vice as to Meryl Governski. (bxs, COURT STAFF) (Filed on 9/16/2026) (Entered: 09/16/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 92 Motion for Pro Hac Vice as to Meryl Governski. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "478203636",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "122",
+        "date": "2026-09-16",
+        "raw_text": "Order by Judge Vince Chhabria granting Stipulation Extending Time to Present Privilege Log Disputes. Associated Cases: 3:25-cv-09579-VC, 3:26-cv-02333-VC, 3:26-cv-03725-VC, 3:26-cv-04053-VC. (bxs, COURT STAFF) (Filed on 9/16/2026) (Entered: 09/16/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting Stipulation Extending Time to Present Privilege Log Disputes. Associated Cases: 3:25-cv-09579-VC, 3:26-cv-02333-VC, 3:26-cv-03725-VC, 3:26-cv-04053-VC. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "478199512",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "121",
+        "date": "2026-09-14",
+        "raw_text": "STIPULATION WITH PROPOSED ORDER TO EXTEND EXPERT REPORT DEADLINES filed by Meta Platforms, Inc.. (Morton, Phillip) (Filed on 9/14/2026) (Entered: 09/14/2026)",
+        "summary": "“STIPULATION WITH PROPOSED ORDER TO EXTEND EXPERT REPORT DEADLINES filed by Meta Platforms, Inc.. (Morton, Phillip)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477975297",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "120",
+        "date": "2026-09-14",
+        "raw_text": "OPPOSITION/RESPONSE (re 116 MOTION for Relief to cure prejudice caused by Plaintiff Cognella, Inc.s (Cognella) violation of discovery orders ) filed byCognella, Inc.. (Attachments: # 1 Declaration of Christopher Regan in support of Plaintiff's Opposition, # 2 Exhibit A, # 3 Exhibit B, # 4 Exhibit C, # 5 Exhibit D)(Brannen, Elizabeth) (Filed on 9/14/2026) (Entered: 09/14/2026)",
+        "summary": "“OPPOSITION/RESPONSE (re 116 MOTION for Relief to cure prejudice caused by Plaintiff Cognella, Inc.s (Cognella) violation of discovery orders ) filed byCognella, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477963651",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "119",
+        "date": "2026-09-14",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 9/9/2026 before Judge Vince Chhabria by Cognella, Inc., for Court Reporter Stephen Franklin. (Brannen, Elizabeth) (Filed on 9/14/2026) (Entered: 09/14/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 9/9/2026 before Judge Vince Chhabria by Cognella, Inc., for Court Reporter Stephen Franklin. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477882254",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "118",
+        "date": "2026-09-14",
+        "raw_text": "Transcript of Proceedings held on 09/09/2026, before Judge Vince Chhabria. Court Reporter/Transcriber Stephen W. Franklin, telephone number (561)313-8439. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter/Transcriber until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re (149 in 3:25-cv-09579-VC) Transcript Order, (148 in 3:25-cv-09579-VC) Transcript Order ) Release of Transcript Restriction set for 12/14/2026. (Franklin, Stephen) (Filed on 9/14/2026) (Entered: 09/14/2026)",
+        "summary": "“Transcript of Proceedings held on 09/09/2026, before Judge Vince Chhabria. Court Reporter/Transcriber Stephen W. Franklin, telephone number (561)313-8439. Per General Order No. 59 and Judicial Conference…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477830752",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "117",
+        "date": "2026-09-11",
+        "raw_text": "Joint Discovery Letter Brief RE: Metas Motion to Compel Plaintiffs Responses to Requests for Admission filed by Meta Platforms, Inc.. (Attachments: # 1 Exhibit Ex. A Cognella's Responses and Objections to Meta's First Set of Requests for Admission (served 8.31.2026), # 2 Exhibit Cognella Exhibit A, # 3 Exhibit Cognella Exhibit B)(Smith, Kyle) (Filed on 9/11/2026) (Entered: 09/11/2026)",
+        "summary": "“Joint Discovery Letter Brief RE: Metas Motion to Compel Plaintiffs Responses to Requests for Admission filed by Meta Platforms, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477774840",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "116",
+        "date": "2026-09-11",
+        "raw_text": "MOTION for Relief to cure prejudice caused by Plaintiff Cognella, Inc.s (Cognella) violation of discovery orders filed by Meta Platforms, Inc.. Responses due by 9/25/2026. Replies due by 10/2/2026. (Attachments: # 1 Declaration of Meryl Governski, # 2 Exhibit 1 - Plaintiffs Initial Disclosures, # 3 Exhibit 2 - 9.9.26 Email exchange between Governski and Cognella's Counsel re Custodial Productions, # 4 Exhibit 3 - 9.9.26 Email Between Governski and Cognella's Counsel re Cognella, # 5 Exhibit 4 - 7.22.26 Email between Governski and Cognella's Counsel re ESI Order, # 6 Proposed Order Proposed Order)(Governski, Meryl) (Filed on 9/11/2026) (Entered: 09/11/2026)",
+        "summary": "“MOTION for Relief to cure prejudice caused by Plaintiff Cognella, Inc.s (Cognella) violation of discovery orders filed by Meta Platforms, Inc.. Responses due by 9/25/2026. Replies due by 10/2/2026.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477774347",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "115",
+        "date": "2026-09-11",
+        "raw_text": "STIPULATION WITH PROPOSED ORDER EXTENDING TIME TO PRESENT PRIVILEGE LOG DISPUTES filed by Meta Platforms, Inc.. (Stameshkin, Elizabeth) (Filed on 9/11/2026) (Entered: 09/11/2026)",
+        "summary": "Meta Platforms, Inc. filed a stipulation with proposed order seeking to extend the time to present privilege log disputes.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477774357",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "115",
+            "quote": "STIPULATION WITH PROPOSED ORDER EXTENDING TIME TO PRESENT PRIVILEGE LOG DISPUTES filed by Meta Platforms, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "114",
+        "date": "2026-09-11",
+        "raw_text": "Letter from Kyle N. Smith (Jointly Filed) re: Metas Motion to Compel Plaintiffs Responses to Metas Second Set of Interrogatories. (Attachments: # 1 Exhibit A Cognella's Responses and Objections to Meta's Second Set of Interrogatories, # 2 Exhibit B - Cognellas first supplemental responses and objections,, # 3 Exhibit Y - Sales data)(Smith, Kyle) (Filed on 9/11/2026) (Entered: 09/11/2026)",
+        "summary": "“Letter from Kyle N. Smith (Jointly Filed) re: Metas Motion to Compel Plaintiffs Responses to Metas Second Set of Interrogatories.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477772756",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "113",
+        "date": "2026-09-11",
+        "raw_text": "Letter from Kyle N. Smith (Jointly Filed) re: Metas Motion to Compel Plaintiffs Production of Certain Custodial and Sales Data. (Attachments: # 1 Exhibit 1 Meta's First Set of Requests for Production to Cognella, # 2 Exhibit 2 Cognella's Supplemental Responses and Objections to Meta's First Set of RFPs, # 3 Exhibit 3 Deposition Transcript of Bassim Hamadeh,, # 4 Exhibit 4 Deposition Transcript of Ryan Bailey,, # 5 Exhibit X - Email from F. Svistovski of 8/31/26, # 6 Exhibit Y - sales figures dating back to 2015)(Smith, Kyle) (Filed on 9/11/2026) (Entered: 09/11/2026)",
+        "summary": "“Letter from Kyle N. Smith (Jointly Filed) re: Metas Motion to Compel Plaintiffs Production of Certain Custodial and Sales Data.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477772779",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "112",
+        "date": "2026-09-11",
+        "raw_text": "Letter from Kyle N. Smith (Jointly Filed) re: Metas Motion to Compel Plaintiffs Interrogatory Responses. (Attachments: # 1 Exhibit A Cognella's Responses and Objections to Meta's First Set of Interrogatories, # 2 Exhibit B Cognella's Supplemental Responses and Objections (served 8.18.2026))(Smith, Kyle) (Filed on 9/11/2026) (Entered: 09/11/2026)",
+        "summary": "“Letter from Kyle N. Smith (Jointly Filed) re: Metas Motion to Compel Plaintiffs Interrogatory Responses.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477749101",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "111",
+        "date": "2026-09-11",
+        "raw_text": "ADMINISTRATIVE MOTION TO AUTHORIZE ALTERNATIVE SERVICE OF SUBPOENAS AND COMPEL COMPLIANCE filed by Cognella, Inc.. Responses due by 9/15/2026. (Attachments: # 1 Exhibit A, # 2 Exhibit B, # 3 Exhibit C, # 4 Exhibit D, # 5 Exhibit E, # 6 Proposed Order)(Roche, Kyle) (Filed on 9/11/2026) (Entered: 09/11/2026)",
+        "summary": "“ADMINISTRATIVE MOTION TO AUTHORIZE ALTERNATIVE SERVICE OF SUBPOENAS AND COMPEL COMPLIANCE filed by Cognella, Inc.. Responses due by 9/15/2026.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477746204",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "110",
+        "date": "2026-09-09",
+        "raw_text": "Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 9/9/2026. Discussion held regarding issues teed up in the joint case management statements. Discussion held regarding whether to proceed with summary judgment or class certification first in Sullivan . Court provided In the next case management statement, parties to provide concrete examples of how effort would be duplicated by proceeding in two phases as opposed to one. Court will make a final decision at the next case management conference. Case Management Statement due by 9/23/2026. Further Case Management Conference set for 9/25/2026 at 09:00 AM by Videoconference Only. Total Time in Court: 1 hour. Court Reporter: Stephen Franklin. Plaintiff Attorney: Karen Dunn, Mark Weinstein, Phil Morton, Kyle Smith, Meryl Governsk. Defendant Attorney: Margaux Poueymirou, David Simons (Kadrey) Lee Linderman, Harlye Carlton, Moez Kaba (Entrepreneur) Kyle Roche, Elizabeth Brannen (Chicken Soup, Cambronne, Cognella) David Slarskey,Phillip Gasperetti (Sullivan). (This is a text-only entry generated by the court. There is no document associated with this entry.) (bxs, COURT STAFF) (Date Filed: 9/9/2026) (Entered: 09/11/2026)",
+        "summary": "The court held a further case management conference in which discussion was held regarding whether to proceed with summary judgment or class certification first in Sullivan, and directed parties to provide concrete examples of duplication of effort in the next case management statement.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477995470",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "110",
+            "quote": "Discussion held regarding whether to proceed with summary judgment or class certification first in Sullivan . Court provided In the next case management statement, parties to provide concrete examples of how effort would be duplicated by proceeding in two phases as opposed to one."
+          }
+        ]
+      },
+      {
+        "entry_number": "109",
+        "date": "2026-09-10",
+        "raw_text": "Discovery Order re (100 in 3:26-cv-04053-VC) Status Report, (127 in 3:26-cv-02333-VC) Status Report, (255 in 3:26-cv-03725-VC) Status Report, (142 in 3:25-cv-09579-VC) Status Report, (103 in 3:26-cv-04053-VC) Status Report, (250 in 3:26-cv-03725-VC) Status Report, (124 in 3:26-cv-02333-VC) Status Report, (143 in 3:25-cv-09579-VC) Status Report (tshlc1, COURT STAFF) (Filed on 9/10/2026) (Entered: 09/10/2026)",
+        "summary": "“Discovery Order re (100 in 3:26-cv-04053-VC) Status Report, (127 in 3:26-cv-02333-VC) Status Report, (255 in 3:26-cv-03725-VC) Status Report, (142 in 3:25-cv-09579-VC) Status Report, (103 in 3:26-cv-04053-VC)…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477597531",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "108",
+        "date": "2026-09-10",
+        "raw_text": "Discovery Order re: (126 in 3:26-cv-02333-VC), (252 in 3:26-cv-03725-VC), (251 in 3:26-cv-03725-VC), (102 in 3:26-cv-04053-VC), (101 in 3:26-cv-04053-VC), (125 in 3:26-cv-02333-VC). Signed by Judge Thomas S. Hixson on 9/10/2026. (tshlc1, COURT STAFF) (Filed on 9/10/2026) (Entered: 09/10/2026)",
+        "summary": "“Discovery Order re: (126 in 3:26-cv-02333-VC), (252 in 3:26-cv-03725-VC), (251 in 3:26-cv-03725-VC), (102 in 3:26-cv-04053-VC), (101 in 3:26-cv-04053-VC), (125 in 3:26-cv-02333-VC). Signed by Judge Thomas S.…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477559969",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "107",
+        "date": "2026-09-09",
+        "raw_text": "Transcript of Proceedings held on August 14, 2026, before Judge Vince Chhabria. Court Reporter, Marla F. Knox, RPR, CRR, RMR, telephone number (602) 391-6990/email marla_knox@cand.uscourts.gov. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter/Transcriber until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re 79 Transcript Order ) Release of Transcript Restriction set for 12/8/2026. (Related documents(s) 79 ) (Knox, Marla) (Filed on 9/9/2026) (Entered: 09/09/2026)",
+        "summary": "“Transcript of Proceedings held on August 14, 2026, before Judge Vince Chhabria. Court Reporter, Marla F. Knox, RPR, CRR, RMR, telephone number (602) 391-6990/email marla_knox@cand.uscourts.gov. Per General…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477381104",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "106",
+        "date": "2026-09-09",
+        "raw_text": "CASE MANAGEMENT STATEMENT filed by Cognella, Inc.. (Brannen, Elizabeth) (Filed on 9/9/2026) (Entered: 09/09/2026)",
+        "summary": "“CASE MANAGEMENT STATEMENT filed by Cognella, Inc.. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477332943",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "105",
+        "date": "2026-09-08",
+        "raw_text": "CASE MANAGEMENT STATEMENT filed by Meta Platforms, Inc.. (Stameshkin, Elizabeth) (Filed on 9/8/2026) (Entered: 09/08/2026)",
+        "summary": "“CASE MANAGEMENT STATEMENT filed by Meta Platforms, Inc.. (Stameshkin, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477311482",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "104",
+        "date": "2026-09-08",
+        "raw_text": "NOTICE of Appearance filed by Elizabeth Lee Stameshkin on behalf of Meta Platforms, Inc. (Stameshkin, Elizabeth) (Filed on 9/8/2026) (Entered: 09/08/2026)",
+        "summary": "“NOTICE of Appearance filed by Elizabeth Lee Stameshkin on behalf of Meta Platforms, Inc. (Stameshkin, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477666026",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "103",
+        "date": "2026-09-02",
+        "raw_text": "STATUS REPORT by Cognella, Inc.. (Attachments: # 1 Exhibit A, # 2 Exhibit B, # 3 Exhibit C)(Roche, Kyle) (Filed on 9/2/2026) (Entered: 09/02/2026)",
+        "summary": "“STATUS REPORT by Cognella, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476746519",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "102",
+        "date": "2026-09-02",
+        "raw_text": "Joint Discovery Letter Brief regarding Plaintiffs motion to compel Anthropic filed by Cognella, Inc.. (Roche, Kyle) (Filed on 9/2/2026) (Entered: 09/02/2026)",
+        "summary": "“Joint Discovery Letter Brief regarding Plaintiffs motion to compel Anthropic filed by Cognella, Inc.. (Roche, Kyle)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476695291",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "101",
+        "date": "2026-09-02",
+        "raw_text": "Joint Discovery Letter Brief regarding Plaintiffs motion to compel OpenAI filed by Cognella, Inc.. (Roche, Kyle) (Filed on 9/2/2026) (Entered: 09/02/2026)",
+        "summary": "“Joint Discovery Letter Brief regarding Plaintiffs motion to compel OpenAI filed by Cognella, Inc.. (Roche, Kyle)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476695310",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "100",
+        "date": "2026-09-02",
+        "raw_text": "STATUS REPORT by Meta Platforms, Inc.. (Dunn, Karen) (Filed on 9/2/2026) (Entered: 09/02/2026)",
+        "summary": "“STATUS REPORT by Meta Platforms, Inc.. (Dunn, Karen)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476637478",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "99",
+        "date": "2026-09-01",
+        "raw_text": "NOTICE of Appearance filed by Amir Jabbari on behalf of Anthropic PBC (Jabbari, Amir) (Filed on 9/1/2026) (Entered: 09/01/2026)",
+        "summary": "“NOTICE of Appearance filed by Amir Jabbari on behalf of Anthropic PBC (Jabbari, Amir)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476948380",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "98",
+        "date": "2026-09-01",
+        "raw_text": "NOTICE of Appearance filed by Paven Malhotra on behalf of OpenAI OpCo, LLC (Malhotra, Paven) (Filed on 9/1/2026) (Entered: 09/01/2026)",
+        "summary": "“NOTICE of Appearance filed by Paven Malhotra on behalf of OpenAI OpCo, LLC (Malhotra, Paven)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476948379",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "97",
+        "date": "2026-09-01",
+        "raw_text": "NOTICE of Appearance filed by Andy M. LeGolvan on behalf of Anthropic PBC (LeGolvan, Andy) (Filed on 9/1/2026) (Entered: 09/01/2026)",
+        "summary": "“NOTICE of Appearance filed by Andy M. LeGolvan on behalf of Anthropic PBC (LeGolvan, Andy)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476948378",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "96",
+        "date": "2026-09-01",
+        "raw_text": "NOTICE of Appearance filed by Emily Lu Wang on behalf of OpenAI OpCo, LLC (Wang, Emily) (Filed on 9/1/2026) (Entered: 09/01/2026)",
+        "summary": "“NOTICE of Appearance filed by Emily Lu Wang on behalf of OpenAI OpCo, LLC (Wang, Emily)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476948377",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "95",
+        "date": "2026-08-28",
+        "raw_text": "Transcript of Proceedings held on August 19, 2026, before Judge Thomas S. Hixson. Court Reporter/Transcriber Velvet Quill Communications, telephone number info@velvetquill.com. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter/Transcriber until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re 91 Transcript Order ) Release of Transcript Restriction set for 11/27/2026. (Related documents(s) 91 ) (Bazier, Jaquetta) (Filed on 8/28/2026) (Entered: 08/28/2026)",
+        "summary": "“Transcript of Proceedings held on August 19, 2026, before Judge Thomas S. Hixson. Court Reporter/Transcriber Velvet Quill Communications, telephone number info@velvetquill.com. Per General Order No. 59 and…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476235939",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "94",
+        "date": "2026-08-25",
+        "raw_text": "CLERK'S NOTICE SCHEDULING FURTHER CASE MANAGEMENT CONFERENCE AND REQUIRING ADVANCE REGISTRATION OF COUNSEL. Case Management Statement due by 9/8/2026. Further Case Management Conference set for 9/9/2026 at 09:00 AM by Videoconference Only. This proceeding will be held via a Zoom webinar.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/vc Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. One list of names and emails must be sent to the CRD at vccrd@cand.uscourts.gov no later than Tuesday, September 8, 2026 by no later than 12:00PM. Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom. (This is a text-only entry generated by the court. There is no document associated with this entry.) (bxs, COURT STAFF) (Filed on 8/25/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 08/25/2026)",
+        "summary": "“CLERK'S NOTICE SCHEDULING FURTHER CASE MANAGEMENT CONFERENCE AND REQUIRING ADVANCE REGISTRATION OF COUNSEL. Case Management Statement due by 9/8/2026. Further Case Management Conference set for 9/9/2026 at…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476450700",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "93",
+        "date": "2026-08-24",
+        "raw_text": "Order granting 68 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed as to the redactions specified in the 82 declaration. Signed by Judge Vince Chhabria on 8/24/2026. (This is a text-only entry generated by the court. There is no document associated with this entry.) (vclc1, COURT STAFF) (Filed on 8/24/2026) (Entered: 08/24/2026)",
+        "summary": "“Order granting 68 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed as to the redactions specified in the 82 declaration. Signed by Judge Vince Chhabria on 8/24/2026. (This is…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476450699",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "92",
+        "date": "2026-08-24",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22373773.) filed by Meta Platforms, Inc.. (Attachments: # 1 Certificate/Proof of Service Certificate of Good Standing - Meryl Governski)(Governski, Meryl) (Filed on 8/24/2026) (Entered: 08/24/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22373773.) filed by Meta Platforms, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475603668",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "91",
+        "date": "2026-08-24",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 8/19/2026 before Magistrate Judge Thomas S. Hixson by Cognella, Inc., for Recorded Proceeding - San Francisco. (Brannen, Elizabeth) (Filed on 8/24/2026) (Entered: 08/24/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 8/19/2026 before Magistrate Judge Thomas S. Hixson by Cognella, Inc., for Recorded Proceeding - San Francisco. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475559413",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "90",
+        "date": "2026-08-20",
+        "raw_text": "Order by Judge Vince Chhabria granting 89 Motion for Pro Hac Vice as to Isha Agarwal. (bxs, COURT STAFF) (Filed on 8/20/2026) (Entered: 08/20/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 89 Motion for Pro Hac Vice as to Isha Agarwal. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475281526",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "89",
+        "date": "2026-08-20",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22363766.) filed by Meta Platforms, Inc.. (Agarwal, Isha) (Filed on 8/20/2026) (Entered: 08/20/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22363766.) filed by Meta Platforms, Inc.. (Agarwal, Isha)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475275610",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "88",
+        "date": "2026-08-19",
+        "raw_text": "Minute Entry for proceedings held before Magistrate Judge Thomas S. Hixson: Discovery Hearing held on 8/19/2026. Zoom Recording Time: 2:03 - 3:43. :23-cv-03417-VC Kadrey et al v. Meta Platforms, Inc.Attorneys for Plaintiffs: Maxwell PrittAttorneys for Defendant: Maryl Governski, Phillip Morton3:25-cv-09579-VCEntrepreneur Media, LLC v. Meta Platforms, Inc. Attorney for Plaintiff: Lee Linderman, Harlye CarltonAttorneys for Defendant: Maryl Governski, Phillip Morton3:26-cv-02333-VCChicken Soup for the Soul, LLC v. Meta Platforms Inc. Attorneys for Plaintiff: Kyle Roche, Elizabeth Brannen Attorneys for Defendant: Maryl Governski, Phillip Morton3:26-cv-03725-VCCambronne Inc. et al v. Meta Platforms, Inc. Attorneys for Plaintiff: Kyle Roche, Elizabeth Brannen Attorneys for Defendant: Maryl Governski, Phillip Morton3:26-cv-04053-VCCognella, Inc. v. Meta Platforms, Inc. Attorneys for Plaintiff: Kyle Roche, Elizabeth Brannen Attorneys for Defendant: Maryl Governski, Phillip Morton3:26-cv-06793-VCSullivan et al v. Meta Platforms, Inc et al3Attorneys for Plaintiffs: David Slarskey, Phillip Gasperetti, Zick RubinAttorneys for Defendant: Maryl Governski, Phillip MortonThe Court Orders EM, 3C plaintiffs and Sullivan plaintiffs to send copies of any non-objected response documents to the Kadrey plaintiffs. Meta Ordered to disclose their subpoenas to EM, 3Cs and Sullivan plaintiffs. EM, 3C and Sullivan plaintiffs can then state which subpoena response can go to the Kadrey plaintiffs and which they object going to the Kadrey plaintiffs. EM, 3CS and Sullivan Plaintiffs Ordered to disclose their subpoenas to the Kadrey plaintiffs. The Court Orders that the Kadrey plaintiffs can have 2 attorneys take the 30b6 deposition with attorney number 1 going first and after completion of examination by attorney 1, attorney 2 will go next to finish the deposition. Kadrey plaintiffs Ordered to tell defendants which attorney is covering specific topics.The Court Orders Meta to supplement its response to EMs books and other non-magazines by 8/29/2026 and as to EMs magazines by 9/4/2026. Parties Ordered to meet and confer regarding level of disclosure about the Meta searches. Status report regarding slack due by 8/24/2026 EM Ordered to substantially complete the production of documents and communications for Frazier and Strain by 8/27/2026. Em Ordered to substantially complete the production of documents and communications for the remaining custodians by by 8/31/2026.EM Ordered to complete Google Drive productions for the shared drives that Frazier and Strain use by 8/27/2026 and the remainder by 8/31/2026. EM Ordered to amend discovery responses by 8/24/2026 Meta Ordered to supplement its response to Chicken Soup and Cambronne by 8/24/2026.Meta Ordered to supplement its response to Cognella by 8/24/2026. 3Cs plaintiffs Ordered to use their best efforts to complete their non-custodial productions by 8/24/2026. 3Cs plaintiffs Ordered to substantially complete their custodial documents productions by 8/29/2026. Further discovery status reports due by 9/1/2026 (This is a text-only entry generated by the court. There is no document associated with this entry.) (amg, COURT STAFF) (Date Filed: 8/19/2026) Transcriber Velvet Quill Communications, Email: info@velvetquill.com on 8/20/2026 (bns, COURT STAFF). (Entered: 08/19/2026)",
+        "summary": "“Minute Entry for proceedings held before Magistrate Judge Thomas S. Hixson: Discovery Hearing held on 8/19/2026. Zoom Recording Time: 2:03 - 3:43. :23-cv-03417-VC Kadrey et al v. Meta Platforms, Inc.Attorneys…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476450697",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "87",
+        "date": "2026-08-19",
+        "raw_text": "CLERKS NOTICE CHANGING ZOOM DISCOVERY HEARING TIME. Notice is hereby given that the Discovery Hearing previously set for 8/19/2026 will now be heard at 02:00 PM in San Francisco, - Videoconference Only before Magistrate Judge Thomas S. Hixson. This proceeding will be held via a Zoom webinar.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/tsh Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom. (This is a text-only entry generated by the court. There is no document associated with this entry.) (amg, COURT STAFF) (Filed on 8/19/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 08/19/2026)",
+        "summary": "“CLERKS NOTICE CHANGING ZOOM DISCOVERY HEARING TIME. Notice is hereby given that the Discovery Hearing previously set for 8/19/2026 will now be heard at 02:00 PM in San Francisco, - Videoconference Only before…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475081433",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "86",
+        "date": "2026-08-18",
+        "raw_text": "Discovery Letter Brief filed by Cognella, Inc.. (Brannen, Elizabeth) (Filed on 8/18/2026) (Entered: 08/18/2026)",
+        "summary": "“Discovery Letter Brief filed by Cognella, Inc.. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474963699",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "85",
+        "date": "2026-08-18",
+        "raw_text": "STATUS REPORT re Discovery by Meta Platforms, Inc.. (Dunn, Karen) (Filed on 8/18/2026) (Entered: 08/18/2026)",
+        "summary": "“STATUS REPORT re Discovery by Meta Platforms, Inc.. (Dunn, Karen)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474898562",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "84",
+        "date": "2026-08-17",
+        "raw_text": "EXHIBITS re 82 Declaration in Support,, Exhibits T thru X filed byMeta Platforms, Inc.. (Attachments: # 1 Exhibit U, # 2 Exhibit V, # 3 Exhibit W, # 4 Exhibit X)(Related document(s) 82 ) (Morton, Phillip) (Filed on 8/17/2026) (Entered: 08/17/2026)",
+        "summary": "“EXHIBITS re 82 Declaration in Support,, Exhibits T thru X filed byMeta Platforms, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474817733",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "83",
+        "date": "2026-08-17",
+        "raw_text": "EXHIBITS re 82 Declaration in Support,, Exhibits R and S filed byMeta Platforms, Inc.. (Attachments: # 1 Exhibit S)(Related document(s) 82 ) (Morton, Phillip) (Filed on 8/17/2026) (Entered: 08/17/2026)",
+        "summary": "“EXHIBITS re 82 Declaration in Support,, Exhibits R and S filed byMeta Platforms, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474817742",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "82",
+        "date": "2026-08-17",
+        "raw_text": "Declaration of Kyanna Sabanoglu in Support of 68 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed (Re Plaintiffs' Opposition to Defendant Meta Platforms, Inc.'s Administrative Motion to Quash Apex Deposition) filed byMeta Platforms, Inc.. (Attachments: # 1 Exhibit A, # 2 Exhibit B, # 3 Exhibit C, # 4 Exhibit D, # 5 Exhibit E, # 6 Exhibit F, # 7 Exhibit G, # 8 Exhibit H, # 9 Exhibit I, # 10 Exhibit J, # 11 Exhibit K, # 12 Exhibit L, # 13 Exhibit M, # 14 Exhibit N, # 15 Exhibit O, # 16 Exhibit P, # 17 Exhibit Q)(Related document(s) 68 ) (Morton, Phillip) (Filed on 8/17/2026) (Entered: 08/17/2026)",
+        "summary": "Meta Platforms, Inc. filed a declaration by Kyanna Sabanoglu in support of the administrative motion to consider whether another party's material should be sealed, relating to plaintiffs' opposition to Meta's motion to quash the apex deposition.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474816329",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "82",
+            "quote": "Declaration of Kyanna Sabanoglu in Support of 68 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed (Re Plaintiffs' Opposition to Defendant Meta Platforms, Inc.'s Administrative Motion to Quash Apex Deposition) filed byMeta Platforms, Inc."
+          },
+          {
+            "ref": "67",
+            "quote": "OPPOSITION/RESPONSE (re 63 ADMINISTRATIVE MOTION to Quash Apex Deposition ) (Redacted Version) filed byCognella, Inc."
+          },
+          {
+            "ref": "70",
+            "quote": "Meta's motion to quash is denied. Signed Vince Chhabria on 8/11/2026."
+          }
+        ]
+      },
+      {
+        "entry_number": "81",
+        "date": "2026-08-14",
+        "raw_text": "Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 8/14/2026. Court clarified the amount of time Mr. Zuckerberg will sit for a deposition will be 4 hours. Court granted Plaintiff's request to extend the duration of the Rule 30(b)(6) deposition from 14 hours to 21 hours. The sequencing of the motions for class certification and summary judgment in Sullivan to be addressed at the next case management conference. Parties to meet and confer and inform the Court what time works for all parties for the next case management conference that will be held on 8/26/2026. Parties do not need to follow the same format for the case management statements. Parties may file an issue list, with no arguments, the day prior to the hearing. Total Time in Court: 1 hour, 6 minutes. Court Reporter: Marla Knox. Plaintiff Attorney: Margaux Poueymirou, David Simons (Kadrey), Lee Linderman, Harlye Carlton (Entrepreneur), Lauren Martin, Kyle Roche, Elizabeth Brannen (Chicken Soup, Cambronne, Cognella), David Slarskey (Sullivan). Defendant Attorney: Karen Dunn, Jessica Phillips, Mark Weinstein, Phil Morton, Kyle Smith. (This is a text-only entry generated by the court. There is no document associated with this entry.) (bxs, COURT STAFF) (Date Filed: 8/14/2026) (Entered: 08/17/2026)",
+        "summary": "“Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 8/14/2026. Court clarified the amount of time Mr. Zuckerberg will sit for a deposition will be…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475081432",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "80",
+        "date": "2026-08-17",
+        "raw_text": "Order by Judge Vince Chhabria granting 78 Motion for Pro Hac Vice as to Annelise Corriveau. (bxs, COURT STAFF) (Filed on 8/17/2026) (Entered: 08/17/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 78 Motion for Pro Hac Vice as to Annelise Corriveau. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474734490",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "79",
+        "date": "2026-08-15",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 08/14/2026 before Judge Vince Chhabria by Cognella, Inc., for Recorded Proceeding - San Francisco. (Brannen, Elizabeth) (Filed on 8/15/2026) (Entered: 08/15/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 08/14/2026 before Judge Vince Chhabria by Cognella, Inc., for Recorded Proceeding - San Francisco. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474589566",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "78",
+        "date": "2026-08-14",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22340225.) filed by Meta Platforms, Inc.. (Attachments: # 1 Certificate/Proof of Service Certificate of Good Standing - Annelise Corriveau)(Corriveau, Annelise) (Filed on 8/14/2026) (Entered: 08/14/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22340225.) filed by Meta Platforms, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474551737",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "77",
+        "date": "2026-08-14",
+        "raw_text": "Order by Judge Vince Chhabria granting 75 Motion for Pro Hac Vice as to France Svistovski. (bxs, COURT STAFF) (Filed on 8/14/2026) (Entered: 08/14/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 75 Motion for Pro Hac Vice as to France Svistovski. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474491564",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "76",
+        "date": "2026-08-14",
+        "raw_text": "Order by Judge Vince Chhabria granting 74 Motion for Pro Hac Vice as to Christine Ray. (bxs, COURT STAFF) (Filed on 8/14/2026) (Entered: 08/14/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 74 Motion for Pro Hac Vice as to Christine Ray. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474486514",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "75",
+        "date": "2026-08-14",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22337620.) filed by Meta Platforms, Inc.. (Attachments: # 1 Certificate/Proof of Service Certificate of Good Standing - France Svistovski)(Svistovski, France) (Filed on 8/14/2026) (Entered: 08/14/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22337620.) filed by Meta Platforms, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474486581",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "74",
+        "date": "2026-08-14",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22337469.) Filing fee previously paid on 08/14/2026 filed by Meta Platforms, Inc.. (Attachments: # 1 Certificate/Proof of Service Certificate of Good Standing - Christine M. Ray)(Ray, Christine) (Filed on 8/14/2026) (Entered: 08/14/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22337469.) Filing fee previously paid on 08/14/2026 filed by Meta Platforms, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474486632",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "73",
+        "date": "2026-08-13",
+        "raw_text": "Transcript of Proceedings held on August 5, 2026, before Judge Thomas S. Hixson. Court Reporter/Transcriber Velvet Quill Communications, telephone number 855-615-1385. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter/Transcriber until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re 62 Transcript Order ) Release of Transcript Restriction set for 11/12/2026. (Related documents(s) 62 ) (Bazier, Jaquetta) (Filed on 8/13/2026) (Entered: 08/13/2026)",
+        "summary": "“Transcript of Proceedings held on August 5, 2026, before Judge Thomas S. Hixson. Court Reporter/Transcriber Velvet Quill Communications, telephone number 855-615-1385. Per General Order No. 59 and Judicial…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474388790",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "72",
+        "date": "2026-08-13",
+        "raw_text": "CLERK'S NOTICE ADVANCING TIME RE 8/14/2026 CASE MANAGEMENT CONFERENCE. Further Case Management Conference set for 8/14/2026 at 11:00 AM by Videoconference Only. This proceeding will be held via a Zoom webinar.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/vc Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom. (This is a text-only entry generated by the court. There is no document associated with this entry.)(bxs, COURT STAFF) (Filed on 8/13/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 08/13/2026)",
+        "summary": "“CLERK'S NOTICE ADVANCING TIME RE 8/14/2026 CASE MANAGEMENT CONFERENCE. Further Case Management Conference set for 8/14/2026 at 11:00 AM by Videoconference Only. This proceeding will be held via a Zoom…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475081431",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "71",
+        "date": "2026-08-11",
+        "raw_text": "NOTICE of Change of Address by Christopher M Rigali (Re Updated Address for Christopher M. Rigali and Jacqueline Sahlberg) (Rigali, Christopher) (Filed on 8/11/2026) (Entered: 08/11/2026)",
+        "summary": "“NOTICE of Change of Address by Christopher M Rigali (Re Updated Address for Christopher M. Rigali and Jacqueline Sahlberg) (Rigali, Christopher)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474068483",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "70",
+        "date": "2026-08-11",
+        "raw_text": "Order denying (113) motion in case 3:25-cv-09579-VC; (92) motion in case 3:26-cv-02333-VC; (215) motion in case 3:26-cv-03725-VC; (63) motion in case 3:26-cv-04053-VC. For the reasons stated in the plaintiffs' opposition briefs, Meta's motion to quash is denied. Signed Vince Chhabria on 8/11/2026. (This is a text-only entry generated by the court. There is no document associated with this entry.) Associated Cases: 3:25-cv-09579-VC, 3:23-cv-03417-VC, 3:26-cv-02333-VC, 3:26-cv-03725-VC, 3:26-cv-04053-VC, 3:26-cv-06793-VC(vclc1, COURT STAFF) (Filed on 8/11/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 08/11/2026)",
+        "summary": "“Order denying (113) motion in case 3:25-cv-09579-VC; (92) motion in case 3:26-cv-02333-VC; (215) motion in case 3:26-cv-03725-VC; (63) motion in case 3:26-cv-04053-VC. For the reasons stated in the plaintiffs'…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475081430",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "69",
+        "date": "2026-08-11",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 8/5/2026 before Magistrate Judge Thomas S. Hixson by Cognella, Inc., for Recorded Proceeding - San Francisco. (Brannen, Elizabeth) (Filed on 8/11/2026) (Entered: 08/11/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 8/5/2026 before Magistrate Judge Thomas S. Hixson by Cognella, Inc., for Recorded Proceeding - San Francisco. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474034834",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "68",
+        "date": "2026-08-10",
+        "raw_text": "Administrative Motion to Consider Whether Another Party's Material Should Be Sealed (Re Plaintiffs' Opposition to Defendant Meta Platforms, Inc.'s Administrative Motion to Quash Apex Deposition) filed by Cognella, Inc.. (Attachments: # 1 Declaration of E. Brannen in Support of Plaintiffs' Motion to Consider Whether Another Party's Material Should be Sealed, # 2 (Unredacted) Opposition to Administrative Motion to Quash Apex Deposition [FILED UNDER SEAL], # 3 Exhibit 1 [FILED UNDER SEAL], # 4 Exhibit 2 [FILED UNDER SEAL], # 5 Exhibit 3 [FILED UNDER SEAL], # 6 Exhibit 4 [FILED UNDER SEAL], # 7 Exhibit 5 [FILED UNDER SEAL], # 8 Exhibit 6 [FILED UNDER SEAL], # 9 Exhibit 7 [FILED UNDER SEAL], # 10 Exhibit 8 [FILED UNDER SEAL], # 11 Exhibit 9 [FILED UNDER SEAL], # 12 Exhibit 10 [FILED UNDER SEAL], # 13 Exhibit 11 [FILED UNDER SEAL], # 14 Exhibit 12 [FILED UNDER SEAL], # 15 Exhibit 13 [FILED UNDER SEAL], # 16 Exhibit 14 [FILED UNDER SEAL], # 17 Exhibit 15 [FILED UNDER SEAL], # 18 Exhibit 16 [FILED UNDER SEAL], # 19 Exhibit 17 [FILED UNDER SEAL], # 20 Exhibit 18 [FILED UNDER SEAL], # 21 Exhibit 19 [FILED UNDER SEAL], # 22 Exhibit 20 [FILED UNDER SEAL], # 23 Exhibit 21 [FILED UNDER SEAL], # 24 Exhibit 22 [FILED UNDER SEAL], # 25 Exhibit 23 [FILED UNDER SEAL], # 26 Exhibit 24 [FILED UNDER SEAL], # 27 Proposed Order)(Brannen, Elizabeth) (Filed on 8/10/2026) (Entered: 08/10/2026)",
+        "summary": "“Administrative Motion to Consider Whether Another Party's Material Should Be Sealed (Re Plaintiffs' Opposition to Defendant Meta Platforms, Inc.'s Administrative Motion to Quash Apex Deposition) filed by…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "473956843",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "67",
+        "date": "2026-08-10",
+        "raw_text": "OPPOSITION/RESPONSE (re 63 ADMINISTRATIVE MOTION to Quash Apex Deposition ) (Redacted Version) filed byCognella, Inc.. (Attachments: # 1 Declaration of E. Brannen in Support of Plaintiffs' Opposition to Administrative Motion to Quash Apex Deposition, # 2 Exhibit 1 - [REDACTED], # 3 Exhibit 2 - [REDACTED], # 4 Exhibit 3 - [REDACTED], # 5 Exhibit 4 - [REDACTED], # 6 Exhibit 5 - [REDACTED], # 7 Exhibit 6 - [REDACTED], # 8 Exhibit 7 - [REDACTED], # 9 Exhibit 8 - [REDACTED], # 10 Exhibit 9 - [REDACTED], # 11 Exhibit 10 - [REDACTED], # 12 Exhibit 11 - [REDACTED], # 13 Exhibit 12 - [REDACTED], # 14 Exhibit 13 - [REDACTED], # 15 Exhibit 14 - [REDACTED], # 16 Exhibit 15 - [REDACTED], # 17 Exhibit 16 - [REDACTED], # 18 Exhibit 17 - [REDACTED], # 19 Exhibit 18 - [REDACTED], # 20 Exhibit 19 - [REDACTED], # 21 Exhibit 20 - [REDACTED], # 22 Exhibit 21 - [REDACTED], # 23 Exhibit 22 - [REDACTED], # 24 Exhibit 23 - [REDACTED], # 25 Exhibit 24 - [REDACTED])(Brannen, Elizabeth) (Filed on 8/10/2026) (Entered: 08/10/2026)",
+        "summary": "Cognella, Inc. filed an opposition to Meta Platforms, Inc.'s administrative motion to quash the apex deposition.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "473956847",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "67",
+            "quote": "OPPOSITION/RESPONSE (re 63 ADMINISTRATIVE MOTION to Quash Apex Deposition ) (Redacted Version) filed byCognella, Inc.."
+          },
+          {
+            "ref": "63",
+            "quote": "ADMINISTRATIVE MOTION to Quash Apex Deposition filed by Meta Platforms, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "66",
+        "date": "2026-08-10",
+        "raw_text": "Order granting (784) Administrative Motion in case 3:23-cv-03417-VC. Meta's motion for leave to serve discovery is granted. From the materials submitted by the parties (including the sample RFPs and interrogatories), Meta's proposed discovery requests appear reasonable. If any particular requests are especially burdensome or greatly exceed the scope of the samples, the plaintiffs are free to make a more specific objection. Signed by Judge Vince Chhabria on 8/10/2026. (This is a text-only entry generated by the court. There is no document associated with this entry.) Associated Cases: 3:23-cv-03417-VC, 3:23-cv-04663-VC, 3:23-cv-06663-VC, 3:24-cv-06893-VC, 3:25-cv-09579-VC, 3:26-cv-02333-VC, 3:26-cv-03725-VC, 3:26-cv-04053-VC, 3:26-cv-06793-VC(vclc1, COURT STAFF) (Filed on 8/10/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 08/10/2026)",
+        "summary": "“Order granting (784) Administrative Motion in case 3:23-cv-03417-VC. Meta's motion for leave to serve discovery is granted. From the materials submitted by the parties (including the sample RFPs and…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475081429",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "65",
+        "date": "2026-08-07",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on July 31, 2026 before Judge Vince Chhabria for Court Reporter Layli Phillips (Phillips, Layli) (Filed on 8/7/2026) (Entered: 08/07/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on July 31, 2026 before Judge Vince Chhabria for Court Reporter Layli Phillips (Phillips, Layli)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "473677933",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "64",
+        "date": "2026-08-07",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on July 31, 2026 before Judge Vince Chhabria for Court Reporter Layli Phillips (Phillips, Layli) (Filed on 8/7/2026) (Entered: 08/07/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on July 31, 2026 before Judge Vince Chhabria for Court Reporter Layli Phillips (Phillips, Layli)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "473678095",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "63",
+        "date": "2026-08-06",
+        "raw_text": "ADMINISTRATIVE MOTION to Quash Apex Deposition filed by Meta Platforms, Inc.. Responses due by 8/10/2026. (Attachments: # 1 Declaration of Jessica Phillips, # 2 Exhibit 1 - 2026.07.31 - Hearing Tr., # 3 Exhibit 2 - Civin Tr., # 4 Exhibit 3 - Subramanian Tr., # 5 Exhibit 4 - Kambadur Tr., # 6 Exhibit 5 - EM 30(b)(6), # 7 Exhibit 6 - Foss Tr., # 8 Exhibit 7 - Thee Cs 30(b)(6), # 9 Proposed Order proposed order)(Dunn, Karen) (Filed on 8/6/2026) (Entered: 08/06/2026)",
+        "summary": "“ADMINISTRATIVE MOTION to Quash Apex Deposition filed by Meta Platforms, Inc.. Responses due by 8/10/2026.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "473598742",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "62",
+        "date": "2026-08-06",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 8/5/2026 before Magistrate Judge Thomas S. Hixson for Recorded Proceeding - San Francisco. (mkl, COURT STAFF) (Filed on 8/6/2026) (Entered: 08/06/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 8/5/2026 before Magistrate Judge Thomas S. Hixson for Recorded Proceeding - San Francisco. (mkl, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "473566789",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "61",
+        "date": "2026-08-05",
+        "raw_text": "Minute Entry for proceedings held before Magistrate Judge Thomas S. Hixson: Discovery Hearing held via Zoom on 8/5/2026. Zoom Recording Time: 1:05 - 1:55. 3:23-cv-03417-VC Kadrey et al v. Meta Platforms, Inc. Attorneys for Plaintiffs: Maxwell Pritt, Annabel WeinbachAttorneys for Defendant: Kyle Smith, Jessica Phillips, Phillip Morton, Mark Weinstein 3:25-cv-09579-VCEntrepreneur Media, LLC v. Meta Platforms, Inc. Attorney for Plaintiff: Lee Linderman, Harlye CarltonAttorneys for Defendant: Kyle Smith, Jessica Phillips, Phillip Morton, Mark Weinstein3:26-cv-02333-VCChicken Soup for the Soul, LLC v. Meta Platforms Inc. Attorneys for Plaintiff: Kyle Roche, Lauren Martin Attorneys for Defendant: Kyle Smith, Jessica Phillips, Phillip Morton, Mark Weinstein3:26-cv-03725-VCCambronne Inc. et al v. Meta Platforms, Inc. Attorneys for Plaintiff: Kyle Roche, Lauren MartinAttorneys for Defendant: Kyle Smith, Jessica Phillips, Phillip Morton, Mark Weinstein3:26-cv-04053-VCCognella, Inc. v. Meta Platforms, Inc. Attorneys for Plaintiff: Kyle Roche, Lauren MartinAttorneys for Defendant: Kyle Smith, Jessica Phillips, Phillip Morton 3:26-cv-06793-VCSullivan et al v. Meta Platforms, Inc et al Attorneys for Plaintiffs: David Slarskey, Phillip Gasperetti, Zick RubinAttorneys for Defendant: Kyle Smith, Jessica Phillips, Phillip Morton, Mark Weinstein Page limits enlarged to 10 pages. Plaintiffs Ordered to tell Meta Platforms, Inc. the date the custodial document production will be completed and make the ESI disclosures by 8/7/2026. Plaintiff Entrepreneur Media Ordered to tell Meta which items they are standing on and which one they are not by 8/7/2026. Plaintiff Entrepreneur Media Ordered to complete the substantial production on the 15 categories by 8/14/2026. Joint Discovery Status Report due by 8/18/2026. Further Discovery Hearing set for 8/19/2026 01:00 PM in San Francisco, - Videoconference Only before Magistrate Judge Thomas S. Hixson. This proceeding will be held via a Zoom webinar.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/tsh Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. A list of names and emails must be sent to the CRD at tshcrd@cand.uscourts.gov no later than August 17, 2026 at 5:00 PM PST.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom. (This is a text-only entry generated by the court. There is no document associated with this entry.) (amg, COURT STAFF) (Date Filed: 8/5/2026) (Entered: 08/05/2026)",
+        "summary": "“Minute Entry for proceedings held before Magistrate Judge Thomas S. Hixson: Discovery Hearing held via Zoom on 8/5/2026. Zoom Recording Time: 1:05 - 1:55. 3:23-cv-03417-VC Kadrey et al v. Meta Platforms, Inc.…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "473695972",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "60",
+        "date": "2026-08-05",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 7/31/2026 before Judge Vince Chhabria by Cognella, Inc., for Court Reporter Layli Phillips. (Brannen, Elizabeth) (Filed on 8/5/2026) (Entered: 08/05/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 7/31/2026 before Judge Vince Chhabria by Cognella, Inc., for Court Reporter Layli Phillips. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "473333579",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "59",
+        "date": "2026-08-04",
+        "raw_text": "STATUS REPORT by Meta Platforms, Inc.. (Attachments: # 1 Exhibit A - Party Communication Re Status Reports, # 2 Exhibit B - Redline of Proposed Status Reports)(Dunn, Karen) (Filed on 8/4/2026) (Entered: 08/04/2026)",
+        "summary": "“STATUS REPORT by Meta Platforms, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "473272563",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "58",
+        "date": "2026-08-03",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on July 31, 2026 before Judge Vince Chhabria for Court Reporter Layli Phillips (Phillips, Layli) (Filed on 8/3/2026) (Entered: 08/03/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on July 31, 2026 before Judge Vince Chhabria for Court Reporter Layli Phillips (Phillips, Layli)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "473117700",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "57",
+        "date": "2026-08-03",
+        "raw_text": "Transcript of Proceedings held on July 31, 2026, before Judge Vince Chhabria. Court Reporter Layli Phillips, RPR, CRR, CSR No. 14402, email/telephone number Layli_Phillips@cand.uscourts.gov/847-271-5476. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re (789 in 3:23-cv-03417-VC) Transcript Order ) Release of Transcript Restriction set for 11/2/2026. (Phillips, Layli) (Filed on 8/3/2026) (Entered: 08/03/2026)",
+        "summary": "“Transcript of Proceedings held on July 31, 2026, before Judge Vince Chhabria. Court Reporter Layli Phillips, RPR, CRR, CSR No. 14402, email/telephone number Layli_Phillips@cand.uscourts.gov/847-271-5476. Per…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "473055500",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "56",
+        "date": "2026-07-31",
+        "raw_text": "Minute Entry for proceedings held before Judge Vince Chhabria: Case Management Conference held via Zoom on 7/31/2026. Court directed parties in Sullivan to implement a protective order and protocol in advance of the next case management conference. The case management statement in Sullivan to include a proposed case schedule. Meta ordered to identify all 30(b)(6) witnesses by Thursday, August 6. Ms. Lu's custodial documents to be produced no later than Wednesday, August 12. Mr. Zuckerberg's deposition shall be calendared to occur no later than August 26. If the deposition date has not been set by the next case management conference, the Court will set the date at that time. Meta may also file an administrative motion addressing the issue for the Court's consideration. Case Management Statement due by 8/12/2026. Further Case Management Conference set for 8/14/2026 at 01:00 PM by Videoconference Only. Conference may be advanced to 10:00AM, subject to the Court's 10:00AM CMC calendar. Total Time in Court: 49 minutes. Court Reporter: Layli Phillips. Plaintiff Attorney: Margaux Poueymirou, Annabel Weinbach, David Simons (Kadrey), Lee Linderman, Moez Kaba, Harlye Carlton (Entrepreneur), Lauren Martin, Kyle Roche (Chicken Soup, Cambronne, Cognella), David Slarskey, Brenda Ulrich, Randolph Gaw (Sullivan). Defendant Attorney: Mark Weinstein, Phil Morton, Kyle Smith, Meryl Governski. (This is a text-only entry generated by the court. There is no document associated with this entry.) (bxs, COURT STAFF) (Date Filed: 7/31/2026) (Entered: 08/03/2026)",
+        "summary": "“Minute Entry for proceedings held before Judge Vince Chhabria: Case Management Conference held via Zoom on 7/31/2026. Court directed parties in Sullivan to implement a protective order and protocol in advance…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "473344843",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "55",
+        "date": "2026-07-31",
+        "raw_text": "NOTICE of Withdrawal filed by Alex Potter, no longer appearing on behalf of Cognella, Inc. in this case (Potter, Alex) (Filed on 7/31/2026) (Entered: 07/31/2026)",
+        "summary": "“NOTICE of Withdrawal filed by Alex Potter, no longer appearing on behalf of Cognella, Inc. in this case (Potter, Alex)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "473344841",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "54",
+        "date": "2026-07-29",
+        "raw_text": "ORDER by Judge Thomas S. Hixson Granting (80) Motion in case 3:26-cv-02333-VC; (207) Motion in case 3:26-cv-03725-VC; (53) Motion in case 3:26-cv-04053-VC STIPULATED ORDER RE: DISCOVERY OF ELECTRONICALLY STORED INFORMATION. (amg, COURT STAFF) (Filed on 7/29/2026) (Entered: 07/29/2026)",
+        "summary": "“ORDER by Judge Thomas S. Hixson Granting (80) Motion in case 3:26-cv-02333-VC; (207) Motion in case 3:26-cv-03725-VC; (53) Motion in case 3:26-cv-04053-VC STIPULATED ORDER RE: DISCOVERY OF ELECTRONICALLY…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472596473",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "53",
+        "date": "2026-07-29",
+        "raw_text": "Joint MOTION for Entry of Stipulated Order Re: Discovery of Electronically Stored Information filed by Cognella, Inc.. Responses due by 8/12/2026. Replies due by 8/19/2026. (Attachments: # 1 Exhibit A - [Proposed] Stipulated Order Re: Discovery of Electronically Stored Information)(Brannen, Elizabeth) (Filed on 7/29/2026) (Entered: 07/29/2026)",
+        "summary": "Cognella, Inc. and Meta Platforms, Inc. jointly moved for entry of a stipulated order governing discovery of electronically stored information.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472586462",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "53",
+            "quote": "Joint MOTION for Entry of Stipulated Order Re: Discovery of Electronically Stored Information filed by Cognella, Inc.."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against Meta Platforms, Inc. ( Filing fee $ 405, receipt number ACANDC-21944007.). Filed by Cognella, Inc.."
+          },
+          {
+            "ref": "41",
+            "quote": "ANSWER to Complaint with Jury Demand by Meta Platforms, Inc.. (Dunn, Karen) (Filed on 6/19/2026)"
+          }
+        ]
+      },
+      {
+        "entry_number": "52",
+        "date": "2026-07-28",
+        "raw_text": "DISCOVERY ORDER. Signed by Judge Thomas S. Hixson on 7/28/2026. Discovery Status Report due by 8/4/2026. Discovery Hearing set for 8/5/2026 01:00 PM in San Francisco, - Videoconference Only before Magistrate Judge Thomas S. Hixson. This proceeding will be held via a Zoom webinar.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/tsh Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. A list of names and emails must be sent to the CRD at tshcrd@cand.uscourts.gov no later than August 4, 2026 at 5:00 pm.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom.(amg, COURT STAFF) (Filed on 7/28/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 07/28/2026)",
+        "summary": "“DISCOVERY ORDER. Signed by Judge Thomas S. Hixson on 7/28/2026. Discovery Status Report due by 8/4/2026. Discovery Hearing set for 8/5/2026 01:00 PM in San Francisco, - Videoconference Only before Magistrate…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472444156",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "51",
+        "date": "2026-07-27",
+        "raw_text": "CLERK'S NOTICE ADVANCING TIME RE 7/31/2026 FURTHER CASE MANAGEMENT CONFERENCE. Further Case Management Conference set for 7/31/2026 at 10:00 AM by Videoconference Only. (This is a text-only entry generated by the court. There is no document associated with this entry.) (bxs, COURT STAFF) (Filed on 7/27/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 07/27/2026)",
+        "summary": "“CLERK'S NOTICE ADVANCING TIME RE 7/31/2026 FURTHER CASE MANAGEMENT CONFERENCE. Further Case Management Conference set for 7/31/2026 at 10:00 AM by Videoconference Only. (This is a text-only entry generated by…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472788502",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "50",
+        "date": "2026-07-25",
+        "raw_text": "Transcript of Proceedings held on July 20, 2026, before Judge Vince Chhabria. Court Reporter Kendra Steppler, email at kendra_steppler@cand.uscourts.gov. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter until the deadline for the Release of Transcript Restriction. After that date, it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re (83 in 3:25-cv-09579-VC) Transcript Order ) Release of Transcript Restriction set for 10/23/2026. (Steppler, Kendra) (Filed on 7/25/2026) (Entered: 07/25/2026)",
+        "summary": "“Transcript of Proceedings held on July 20, 2026, before Judge Vince Chhabria. Court Reporter Kendra Steppler, email at kendra_steppler@cand.uscourts.gov. Per General Order No. 59 and Judicial Conference…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472141575",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "49",
+        "date": "2026-07-20",
+        "raw_text": "Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 7/20/2026. Documents to be produced for the following witnesses, Mr. Frazier, Mr. Shea, and Mr. Strain, by Thursday. Depositions to take place as scheduled. For the remaining 7 witnesses, documents must be produced within at least 4 calendar days prior to the scheduled depositions. Depositions will still take place if the documents are not produced timely. Depositions may be reopened based on additional documents that were produced later. Anyone who was not a document custodian in Kadrey who is being deposed, will have the same deadline of producing their documents no later than 4 calendar days prior to the scheduled depositions. Case schedule/discussion re how to proceed in Sullivan to occur at the next case management conference. Case Management Statement due by 7/29/2026. Statement does not need to abide by the formatting requirements. Parties may file a joint statement. Further Case Management Conference set for 7/31/2026 at 01:30 PM by Videoconference Only. Total Time in Court: 1 hour. Court Reporter: Kendra Steppler. Plaintiff Attorney: Margaux Poueymirou, Annabel Weinbach (Kadrey), Moez Kaba, Harlye Carlton (Entrepreneur), Elizabeth Brannen, Kyle Roche, Lauren Martin (Chicken Soup, Cambronne, Cognella). Defendant Attorney: Karen Dunn, Jessica Phillips, Bobby Ghajar, Mark Weinstein, Phil Morton, Kyle Smith. (This is a text-only entry generated by the court. There is no document associated with this entry.) (bxs, COURT STAFF) (Date Filed: 7/20/2026) (Entered: 07/21/2026)",
+        "summary": "“Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 7/20/2026. Documents to be produced for the following witnesses, Mr. Frazier, Mr. Shea, and…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472788501",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "48",
+        "date": "2026-07-21",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 07/20/2026 before Judge Vince Chhabria by Cognella, Inc., for Recorded Proceeding - San Francisco. (Brannen, Elizabeth) (Filed on 7/21/2026) (Entered: 07/21/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 07/20/2026 before Judge Vince Chhabria by Cognella, Inc., for Recorded Proceeding - San Francisco. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "471642011",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "47",
+        "date": "2026-07-15",
+        "raw_text": "CLERK'S NOTICE PROVIDING ZOOM ACCESS AND REQUIRING ADVANCED REGISTRATION OF COUNSEL RE 7/20/2026 CASE MANAGEMENT CONFERENCE. Further Case Management Conference set for 7/20/2026 at 02:30 PM in San Francisco, - Videoconference Only. This proceeding will be held via a Zoom webinar.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/vc Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. One list of names and emails must be sent to the CRD at vccrd@cand.uscourts.gov no later than July 17, 2026 at 2:00 PM PST.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom. Further Case Management Conference set for 7/20/2026 at 02:30 PM in San Francisco, - Videoconference Only. (This is a text-only entry generated by the court. There is no document associated with this entry.),. (tl, COURT STAFF) (Filed on 7/15/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 07/15/2026)",
+        "summary": "“CLERK'S NOTICE PROVIDING ZOOM ACCESS AND REQUIRING ADVANCED REGISTRATION OF COUNSEL RE 7/20/2026 CASE MANAGEMENT CONFERENCE. Further Case Management Conference set for 7/20/2026 at 02:30 PM in San Francisco, -…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "471435377",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "46",
+        "date": "2026-07-08",
+        "raw_text": "Order denying (741) Motion for Leave to Appeal in case 3:23-cv-03417-VC: The motion for leave to file an interlocutory appeal is denied. To be sure, the issue presented in the motion is a difficult one, and Judge Alsup's opinion makes a good point. But it won't be long before a final judgment is entered in at least one of the Meta cases before this Court. That judgment will allow the issue presented in the current motion, along with many other important issues relating to the use of copyrighted materials in the training of AI models, to be presented to the Court of Appeals as part of a tidy package. Signed by Judge Vince Chhabria on 7/8/2026. (This is a text-only entry generated by the court. There is no document associated with this entry.) Associated Cases: 3:23-cv-03417-VC, 3:23-cv-04663-VC, 3:23-cv-06663-VC, 3:24-cv-06893-VC, 3:25-cv-09579-VC, 3:26-cv-02333-VC, 3:26-cv-03725-VC, 3:26-cv-04053-VC(vclc1, COURT STAFF) (Filed on 7/8/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 07/08/2026)",
+        "summary": "“Order denying (741) Motion for Leave to Appeal in case 3:23-cv-03417-VC: The motion for leave to file an interlocutory appeal is denied. To be sure, the issue presented in the motion is a difficult one, and…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "470126715",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "45",
+        "date": "2026-07-03",
+        "raw_text": "Transcript of Proceedings held on 07/01/26, before Judge Vince Chhabria. Court Reporter/Transcriber Echo Reporting, Inc., telephone number echoreporting@yahoo.com. Tape Number: 11:02 - 11:51. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter/Transcriber until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re (760 in 3:23-cv-03417-VC) Transcript Order, (759 in 3:23-cv-03417-VC) Transcript Order, (762 in 3:23-cv-03417-VC) Transcript Order, (75 in 3:25-cv-09579-VC) Transcript Order, (43 in 3:26-cv-04053-VC) Transcript Order ) Redaction Request due 7/24/2026. Redacted Transcript Deadline set for 8/3/2026. Release of Transcript Restriction set for 10/1/2026. (Jauregui, Tara) (Filed on 7/3/2026) (Entered: 07/03/2026)",
+        "summary": "“Transcript of Proceedings held on 07/01/26, before Judge Vince Chhabria. Court Reporter/Transcriber Echo Reporting, Inc., telephone number echoreporting@yahoo.com. Tape Number: 11:02 - 11:51. Per General Order…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "469694731",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "44",
+        "date": "2026-07-01",
+        "raw_text": "Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held on 7/1/2026 in cases 3:23-cv-03417-VC, 3:25-cv-09579-VC, 3:26-cv-02333-VC, 3:26-cv-03725-VC, 3:26-cv-04053-VC. Discussion held regarding changing the caption of 3:26-cv-03725-VC Carreyrou et al v. Meta Platforms, Inc. Clerk's office is directed to change the caption to Cambronne Inc. et al v. Meta Platforms, Inc. Discussion held regarding related case order, Dkt. 70, that was filed in 3:26-cv-02333-VC Chicken Soup for the Soul, LLC v. Meta Platforms Inc. Counsel informed the Court that the case number listed in the order was in error and does not pertain to this case. Counsel to rectify the inadvertent filing. Court denied (751) Administrative Motion in case 3:23-cv-03417-VC for the reasons as stated in Meta's brief. Court granted the request for 20 depositions for 30(b)(1) witnesses and the 9 hours for those witnesses. Court granted the request for 14 hours for the 30(b)(6) witnesses. Joint Case Management Statement due by 7/10/2026. Further Case Management Conference set for 7/17/2026 at 01:00 PM by Videoconference Only. One list of names of all counsel appearing for all parties must be sent in one email to the CRD at vccrd@cand.uscourts.gov no later than Friday, July 10, 2026, by no later than 12:00PM. Zoom Recording Time: 11:02 - 11:51. Plaintiff Attorney: Maxwell Pritt, Jesse Panuccio (Kadrey), Moez Kaba, Lee Linderman (Entrepreneur), Elizabeth Brannen, Lauren Martin, Alex Potter (Chicken Soup, Carreyrou, Cognella). Defendant Attorney: Karen Dunn, Jessica Phillips, Angela Dunning, Bobby Ghajar, Mark Weinstein, Phil Morton. (This is a text-only entry generated by the court. There is no document associated with this entry.) (bxs, COURT STAFF) (Date Filed: 7/1/2026) Proceedings transcribed by Tara Jauregui of Echo Reporting (Echoreporting@yahoo.com) Modified on 7/2/2026 (bxl, COURT STAFF). (Entered: 07/01/2026)",
+        "summary": "“Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held on 7/1/2026 in cases 3:23-cv-03417-VC, 3:25-cv-09579-VC, 3:26-cv-02333-VC, 3:26-cv-03725-VC,…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "470126712",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "43",
+        "date": "2026-07-01",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 7/1/2026 before Judge Vince Chhabria by Cognella, Inc., for Recorded Proceeding - San Francisco. (Brannen, Elizabeth) (Filed on 7/1/2026) (Entered: 07/01/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 7/1/2026 before Judge Vince Chhabria by Cognella, Inc., for Recorded Proceeding - San Francisco. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "469482915",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "42",
+        "date": "2026-06-24",
+        "raw_text": "JOINT CASE MANAGEMENT STATEMENT filed by Cognella, Inc.. (Attachments: # 1 Exhibit A, # 2 Exhibit B)(Brannen, Elizabeth) (Filed on 6/24/2026) (Entered: 06/24/2026)",
+        "summary": "“JOINT CASE MANAGEMENT STATEMENT filed by Cognella, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468658854",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "41",
+        "date": "2026-06-19",
+        "raw_text": "ANSWER to Complaint with Jury Demand by Meta Platforms, Inc.. (Dunn, Karen) (Filed on 6/19/2026) (Entered: 06/19/2026)",
+        "summary": "Meta Platforms, Inc. filed an answer to Cognella, Inc.'s complaint, including a jury demand.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468157659",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "41",
+            "quote": "ANSWER to Complaint with Jury Demand by Meta Platforms, Inc.."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against Meta Platforms, Inc. ( Filing fee $ 405, receipt number ACANDC-21944007.). Filed by Cognella, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "40",
+        "date": "2026-06-18",
+        "raw_text": "CLERK'S NOTICE PROVIDING ZOOM ACCESS AND REQUIRING ADVANCED REGISTRATION OF COUNSEL RE 7/1/2026 CASE MANAGEMENT CONFERENCE. Joint Case Management Statement due by 6/24/2026. Further Case Management Conference set for 7/1/2026 at 11:00 AM by Videoconference Only. This proceeding will be held via a Zoom webinar.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/vc Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. One list of names of all counsel appearing for all parties must be sent in one email to the CRD at vccrd@cand.uscourts.gov no later than Monday, June 29, 2026, by no later than 12:00PM.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom. (This is a text-only entry generated by the court. There is no document associated with this entry.) (bxs, COURT STAFF) (Filed on 6/18/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 06/18/2026)",
+        "summary": "“CLERK'S NOTICE PROVIDING ZOOM ACCESS AND REQUIRING ADVANCED REGISTRATION OF COUNSEL RE 7/1/2026 CASE MANAGEMENT CONFERENCE. Joint Case Management Statement due by 6/24/2026. Further Case Management Conference…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "470126708",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "39",
+        "date": "2026-05-22",
+        "raw_text": "AMENDED MINUTE ORDER: Minute Entry for proceedings held before Judge Vince Chhabria: Further case management conference held and recorded by Zoom videoconference on May 22, 2026. A further case management conference is set for August 7, 2026 at 10:00 a.m. by a Zoom videoconference.Further Case Management is also set for July 1, 2026 at 11:00AM by a Zoom videoconference. Joint Case Management Statement due by 6/24/2026. Amended complaint in 3:26-cv-03725-VC Carreyrou et al v. Meta Platforms, Inc. and 3:26-cv-02333-VC Chicken Soup for the Soul, LLC v. Meta Platforms Inc. due within 14 days. Deadline for supplemental initial disclosures, in 3:23-cv-03417-VC Kadrey et al v. Meta Platforms, Inc., due within 14 days. Zoom recording time 11:10-12:07 Attorneys for Entrepreneur Media: Moez Kaba/Lee Linderman. Attorneys for Meta: Karen Dunn/Jessica Phillips/Kyle Smith/Mark Weinstein/Phillip Morton/Anna StapletonWebinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/vc. Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. One list of names of all counsel appearing for all parties must be sent in one email to the CRD at vccrd@cand.uscourts.gov no later than noon on Friday, July 31, 2026.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom. (bxs, COURT STAFF) (Filed on 5/22/2026) (Entered: 06/18/2026)",
+        "summary": "“AMENDED MINUTE ORDER: Minute Entry for proceedings held before Judge Vince Chhabria: Further case management conference held and recorded by Zoom videoconference on May 22, 2026. A further case management…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "470126699",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "38",
+        "date": "2026-06-16",
+        "raw_text": "Order by Judge Vince Chhabria granting 32 Motion for Pro Hac Vice as to Phillip Morton. (bxs, COURT STAFF) (Filed on 6/16/2026) (Entered: 06/16/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 32 Motion for Pro Hac Vice as to Phillip Morton. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "467801552",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "37",
+        "date": "2026-06-08",
+        "raw_text": "NOTICE of Appearance filed by Angela Dunning on behalf of Meta Platforms, Inc. (Dunning, Angela) (Filed on 6/8/2026) (Entered: 06/08/2026)",
+        "summary": "“NOTICE of Appearance filed by Angela Dunning on behalf of Meta Platforms, Inc. (Dunning, Angela)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468081562",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "36",
+        "date": "2026-05-29",
+        "raw_text": "Transcript of Proceedings held on 05/22/26, before Judge Vince Chhabria. Court Reporter/Transcriber Echo Reporting, Inc., telephone number echoreporting@yahoo.com. Tape Number: 11:10 - 12:07. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter/Transcriber until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re (67 in 3:25-cv-09579-VC) Transcript Order ) Redaction Request due 6/22/2026. Redacted Transcript Deadline set for 6/29/2026. Release of Transcript Restriction set for 8/27/2026. (Jauregui, Tara) (Filed on 5/29/2026) (Entered: 05/29/2026)",
+        "summary": "“Transcript of Proceedings held on 05/22/26, before Judge Vince Chhabria. Court Reporter/Transcriber Echo Reporting, Inc., telephone number echoreporting@yahoo.com. Tape Number: 11:10 - 12:07. Per General Order…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465657238",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "35",
+        "date": "2026-05-27",
+        "raw_text": "ORDER by Judge Thomas S. Hixson Granting (56) in case 3:26-cv-02333-VC; Granting (186) in case 3:26-cv-03725-VC; Granting (30) in case 3:26-cv-04053-VC STIPULATED PROTECTIVE ORDER FOR LITIGATION INVOLVING PATENTS, HIGHLY SENSITIVE CONFIDENTIAL INFORMATION AND/OR TRADE SECRETS (FRCP 26(C)(1)(G), L.R. 7-1). (amg, COURT STAFF) (Filed on 5/27/2026) (Entered: 05/27/2026)",
+        "summary": "“ORDER by Judge Thomas S. Hixson Granting (56) in case 3:26-cv-02333-VC; Granting (186) in case 3:26-cv-03725-VC; Granting (30) in case 3:26-cv-04053-VC STIPULATED PROTECTIVE ORDER FOR LITIGATION INVOLVING…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465405103",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "34",
+        "date": "2026-05-27",
+        "raw_text": "NOTICE OF REFERRAL FOR DISCOVERY. Signed by Judge Thomas S. Hixson on 5/27/2026. (tshlc1, COURT STAFF) (Filed on 5/27/2026) (Entered: 05/27/2026)",
+        "summary": "“NOTICE OF REFERRAL FOR DISCOVERY. Signed by Judge Thomas S. Hixson on 5/27/2026. (tshlc1, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465339368",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "33",
+        "date": "2026-05-22",
+        "raw_text": "Minute Entry for proceedings held before Judge Vince Chhabria: Initial case management conference held and recorded by Zoom videoconference on May 22, 2026. This action is referred to Magistrate Judge Hixson for discovery. The parties agreed and the Court approved that this action should have the same schedule as Entrepreneur Media, LLC (25-cv-9579). A further case management conference is set for August 7, 2026 at 10:00 a.m. by a Zoom videoconference.Zoom recording time 11:10-12:07Attorneys for Plaintiffs (Chicken Soup, Carreyrou, & Cognella): Elizabeth Brannen/Lauren Martin/Kyle RocheAttorneys for Meta: Karen Dunn/Jessica Phillips/Kyle Smith/Mark Weinstein/Phillip Morton/Anna StapletonWebinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/vc Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. One list of names of all counsel appearing for all parties must be sent in one email to the CRD at vccrd@cand.uscourts.gov no later than noon on Friday, July 31, 2026.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom.(This is a text-only entry generated by the court. There is no document associated with this entry.) (ahm, COURT STAFF) (Date Filed: 5/22/2026) (Entered: 05/26/2026)",
+        "summary": "“Minute Entry for proceedings held before Judge Vince Chhabria: Initial case management conference held and recorded by Zoom videoconference on May 22, 2026. This action is referred to Magistrate Judge Hixson…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465286552",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "32",
+        "date": "2026-05-21",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22013385.) filed by Meta Platforms, Inc.. (Morton, Phillip) (Filed on 5/21/2026) (Entered: 05/21/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22013385.) filed by Meta Platforms, Inc.. (Morton, Phillip)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464897748",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "31",
+        "date": "2026-05-21",
+        "raw_text": "NOTICE of Appearance filed by Mark R. Weinstein on behalf of Meta Platforms, Inc. (Weinstein, Mark) (Filed on 5/21/2026) (Entered: 05/21/2026)",
+        "summary": "“NOTICE of Appearance filed by Mark R. Weinstein on behalf of Meta Platforms, Inc. (Weinstein, Mark)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465286551",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "30",
+        "date": "2026-05-21",
+        "raw_text": "STIPULATION WITH PROPOSED ORDER for a Protective Order filed by Cognella, Inc.. (Rigali, Christopher) (Filed on 5/21/2026) (Entered: 05/21/2026)",
+        "summary": "Cognella, Inc. filed a stipulation with proposed order for a protective order against Meta Platforms, Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464889352",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "30",
+            "quote": "STIPULATION WITH PROPOSED ORDER for a Protective Order filed by Cognella, Inc."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against Meta Platforms, Inc. ( Filing fee $ 405, receipt number ACANDC-21944007.). Filed by Cognella, Inc."
+          }
+        ]
+      },
+      {
+        "entry_number": "29",
+        "date": "2026-05-20",
+        "raw_text": "Order by Judge Vince Chhabria granting 28 Motion for Pro Hac Vice as to Christopher Rigali. (bxs, COURT STAFF) (Filed on 5/20/2026) (Entered: 05/20/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 28 Motion for Pro Hac Vice as to Christopher Rigali. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464741257",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "28",
+        "date": "2026-05-20",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22007559.) filed by Cognella, Inc.. (Attachments: # 1 Certificate of Good Standing)(Rigali, Christopher) (Filed on 5/20/2026) (Entered: 05/20/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22007559.) filed by Cognella, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464737256",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "27",
+        "date": "2026-05-15",
+        "raw_text": "JOINT CASE MANAGEMENT STATEMENT filed by Cognella, Inc.. (Rigali, Christopher) (Filed on 5/15/2026) (Entered: 05/15/2026)",
+        "summary": "“JOINT CASE MANAGEMENT STATEMENT filed by Cognella, Inc.. (Rigali, Christopher)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464284584",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "26",
+        "date": "2026-05-14",
+        "raw_text": "Order by Judge Vince Chhabria granting 18 Motion for Pro Hac Vice as to Kyle Smith. (bxs, COURT STAFF) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 18 Motion for Pro Hac Vice as to Kyle Smith. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464144147",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "25",
+        "date": "2026-05-14",
+        "raw_text": "Order by Judge Vince Chhabria granting 17 Motion for Pro Hac Vice as to Jessica Phillips. (bxs, COURT STAFF) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 17 Motion for Pro Hac Vice as to Jessica Phillips. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464144149",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "24",
+        "date": "2026-05-14",
+        "raw_text": "Order by Judge Vince Chhabria granting 16 Motion for Pro Hac Vice as to Karen Dunn. (bxs, COURT STAFF) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 16 Motion for Pro Hac Vice as to Karen Dunn. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464144167",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "23",
+        "date": "2026-05-14",
+        "raw_text": "Order by Judge Vince Chhabria granting 15 Motion for Pro Hac Vice as to Kyle Roche. (bxs, COURT STAFF) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 15 Motion for Pro Hac Vice as to Kyle Roche. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464144170",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "22",
+        "date": "2026-05-14",
+        "raw_text": "Order by Judge Vince Chhabria granting 12 Motion for Pro Hac Vice as to Alex Potter. (bxs, COURT STAFF) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 12 Motion for Pro Hac Vice as to Alex Potter. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464144184",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "21",
+        "date": "2026-05-14",
+        "raw_text": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options (Rigali, Christopher) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options (Rigali, Christopher)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464137799",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "20",
+        "date": "2026-05-14",
+        "raw_text": "Certificate of Interested Entities by Meta Platforms, Inc. (Dunn, Karen) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“Certificate of Interested Entities by Meta Platforms, Inc. (Dunn, Karen)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464129620",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "19",
+        "date": "2026-05-14",
+        "raw_text": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options (Dunn, Karen) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options (Dunn, Karen)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464126075",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "18",
+        "date": "2026-05-14",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21987233.) filed by Meta Platforms, Inc.. (Smith, Kyle) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21987233.) filed by Meta Platforms, Inc.. (Smith, Kyle)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464126124",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "17",
+        "date": "2026-05-14",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21986903.) Filing fee previously paid on 05/14/2026 filed by Meta Platforms, Inc.. (Phillips, Jessica) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21986903.) Filing fee previously paid on 05/14/2026 filed by Meta Platforms, Inc.. (Phillips, Jessica)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464126184",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "16",
+        "date": "2026-05-14",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21986813.) Filing fee previously paid on 05/14/2026 filed by Meta Platforms, Inc.. (Dunn, Karen) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21986813.) Filing fee previously paid on 05/14/2026 filed by Meta Platforms, Inc.. (Dunn, Karen)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464126215",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "15",
+        "date": "2026-05-14",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21986902.) filed by Cognella, Inc.. (Attachments: # 1 Certificate of Good Standing)(Roche, Kyle) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21986902.) filed by Cognella, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464121222",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "14",
+        "date": "2026-05-14",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21986903.) filed by Meta Platforms, Inc.. (Phillips, Jessica) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21986903.) filed by Meta Platforms, Inc.. (Phillips, Jessica)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464121245",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "13",
+        "date": "2026-05-14",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21986813.) filed by Meta Platforms, Inc.. (Dunn, Karen) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21986813.) filed by Meta Platforms, Inc.. (Dunn, Karen)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464121265",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "12",
+        "date": "2026-05-14",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21986156.) filed by Cognella, Inc.. (Attachments: # 1 Certificate of Good Standing)(Potter, Alex) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21986156.) filed by Cognella, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464109491",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "11",
+        "date": "2026-05-12",
+        "raw_text": "REASSIGNED CASE - NOTICE OF NEW HEARING DATE: You are notified that the Court has scheduled an Initial Case Management Conference before Judge Vince Chhabria upon reassignment. For a copy of Judge Chhabria's Standing Order and other information, please refer to the Court's website at www.cand.uscourts.gov. Joint Case Management Statement due by 5/15/2026. Initial Case Management Conference set for 5/22/2026 at 10:00 AM by Videoconference Only. This proceeding will be held via a Zoom webinar.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/vc Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. One list of names of all counsel appearing for all parties must be sent in one email to the CRD at vccrd@cand.uscourts.gov no later than Friday, May 15, 2026, by no later than 12:00PM.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom. (This is a text-only entry generated by the court. There is no document associated with this entry.)(bxs, COURT STAFF) (Filed on 5/12/2026) (Entered: 05/12/2026)",
+        "summary": "“REASSIGNED CASE - NOTICE OF NEW HEARING DATE: You are notified that the Court has scheduled an Initial Case Management Conference before Judge Vince Chhabria upon reassignment. For a copy of Judge Chhabria's…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465286550",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "10",
+        "date": "2026-05-11",
+        "raw_text": "ORDER REASSIGNING CASE IT IS ORDERED that this case is directly assigned to Judge Vince Chhabria. Judge Jon S. Tigar no longer assigned to the case. Counsel are instructed that all future filings shall bear the updated judicial initials immediately after the case number. Counsel are reminded to verify the location of the judge on the court website. All hearing and trial dates presently scheduled are vacated. However, existing briefing schedules for motions remain unchanged. Motions must be renoticed for hearing before the judge to whom the case has been reassigned, but the renoticing of the hearing does not affect the prior briefing schedule. Other deadlines such as those for ADR compliance and discovery cutoff also remain unchanged. Notice: The assigned judge participates in the Cameras in the Courtroom Pilot Project. See General Order 65 and cand.uscourts.gov/cameras. Mark B. Busby Clerk, United States District Court (This is a text-only entry generated by the court. There is no document associated with this entry.) (mbc, COURT STAFF) (Filed on 5/11/2026) (Entered: 05/11/2026)",
+        "summary": "“ORDER REASSIGNING CASE IT IS ORDERED that this case is directly assigned to Judge Vince Chhabria. Judge Jon S. Tigar no longer assigned to the case. Counsel are instructed that all future filings shall bear…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465286549",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "9",
+        "date": "2026-05-11",
+        "raw_text": "ORDER RELATING CASES: 23-cv-03417-VC, 26-cv-02333-VC, 26-cv-03725-PCP, 26-cv-04053-JST. Signed by Judge Vince Chhabria on 5/11/2026. (bxs, COURT STAFF) (Filed on 5/11/2026) (Entered: 05/11/2026)",
+        "summary": "“ORDER RELATING CASES: 23-cv-03417-VC, 26-cv-02333-VC, 26-cv-03725-PCP, 26-cv-04053-JST. Signed by Judge Vince Chhabria on 5/11/2026. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "463631656",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "8",
+        "date": "2026-05-07",
+        "raw_text": "Initial Case Management Scheduling Order with ADR Deadlines: Case Management Statement due by 7/28/2026. Initial Case Management Conference set for 8/4/2026 02:00 PM in Oakland, - Videoconference Only. (kmg, COURT STAFF) (Filed on 5/7/2026) (Entered: 05/07/2026)",
+        "summary": "“Initial Case Management Scheduling Order with ADR Deadlines: Case Management Statement due by 7/28/2026. Initial Case Management Conference set for 8/4/2026 02:00 PM in Oakland, - Videoconference Only. (kmg,…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "463362277",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "7",
+        "date": "2026-05-07",
+        "raw_text": "Summons Issued as to Meta Platforms, Inc.. (kmg, COURT STAFF) (Filed on 5/7/2026) (Entered: 05/07/2026)",
+        "summary": "“Summons Issued as to Meta Platforms, Inc.. (kmg, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "463362297",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "6",
+        "date": "2026-05-07",
+        "raw_text": "NOTICE OF ADMINISTRATIVE MOTION TO CONSIDER WHETHER CASES SHOULD BE RELATED (L.R. 3-12(b)) by Cognella, Inc. regarding filing of Administrative Motion in Kadrey v. Meta Platforms, Inc. (Attachments: # 1 Exhibit Administrative Motion to Consider Whether Cases Should Be Related) (Rigali, Christopher) (Filed on 5/7/2026) Modified on 5/7/2026 (kmg, COURT STAFF). (Entered: 05/07/2026)",
+        "summary": "“NOTICE OF ADMINISTRATIVE MOTION TO CONSIDER WHETHER CASES SHOULD BE RELATED (L.R. 3-12(b)) by Cognella, Inc. regarding filing of Administrative Motion in Kadrey v. Meta Platforms, Inc.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "463297377",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "5",
+        "date": "2026-05-05",
+        "raw_text": "Case assigned to Judge Jon S. Tigar. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and all other new case documents upon the opposing parties. For information, visit E-Filing A New Civil Case at http://cand.uscourts.gov/ecf/caseopening.Standing orders can be downloaded from the court's web page at www.cand.uscourts.gov/judges. Upon receipt, the summons will be issued and returned electronically. A scheduling order will be sent by Notice of Electronic Filing (NEF) within two business days. (mxg, COURT STAFF) (Filed on 5/5/2026) (Entered: 05/05/2026)",
+        "summary": "“Case assigned to Judge Jon S. Tigar. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and all other…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465286548",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "4",
+        "date": "2026-05-04",
+        "raw_text": "Certificate of Interested Entities by Cognella, Inc. (Brannen, Elizabeth) (Filed on 5/4/2026) (Entered: 05/04/2026)",
+        "summary": "“Certificate of Interested Entities by Cognella, Inc. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "462947060",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "3",
+        "date": "2026-05-04",
+        "raw_text": "REPORT on the filing or determination of an action regarding Copyrights (AO-121) (cc: form mailed to register). (Brannen, Elizabeth) (Filed on 5/4/2026) (Entered: 05/04/2026)",
+        "summary": "“REPORT on the filing or determination of an action regarding Copyrights (AO-121) (cc: form mailed to register). (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "462947067",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "2",
+        "date": "2026-05-04",
+        "raw_text": "Proposed Summons. (Brannen, Elizabeth) (Filed on 5/4/2026) (Entered: 05/04/2026)",
+        "summary": "“Proposed Summons. (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "462947070",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-05-04",
+        "raw_text": "COMPLAINT against Meta Platforms, Inc. ( Filing fee $ 405, receipt number ACANDC-21944007.). Filed by Cognella, Inc.. (Attachments: # 1 Exhibit A)(Brannen, Elizabeth) (Filed on 5/4/2026) (Entered: 05/04/2026)",
+        "summary": "Cognella, Inc. filed a complaint against Meta Platforms, Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "462947088",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against Meta Platforms, Inc. ( Filing fee $ 405, receipt number ACANDC-21944007.). Filed by Cognella, Inc."
+          }
+        ]
       }
     ],
     "source": "courtlistener",
@@ -29375,62 +31211,57 @@
     "last_updated": "2026-12-16",
     "discovered_date": "2026-12-16",
     "brief": {
-      "label": "Third-party discovery",
-      "stage": "discovery",
-      "method": "record",
+      "label": "Briefing",
+      "stage": "motion_practice",
+      "method": "claude",
       "issue": "",
       "issue_refs": [],
-      "development": "Cognella and Meta each asked for permission to seek evidence from a different person outside the lawsuit.",
-      "effect": "The requests followed Meta’s answer to the amended complaint. Each side asked the judge to allow additional discovery.",
-      "limit": "The motions do not establish whether the judge granted permission or whether either person supplied evidence.",
-      "focus": "170",
+      "development": "Cognella, Inc. filed a corrected opposition to Meta Platforms, Inc.'s administrative motion for leave to serve discovery on third party Professor Tuhin Chakrabarty.",
+      "effect": "The filing presents a party’s position on an issue.",
+      "limit": "A reference to a motion in a brief does not say how the judge ruled.",
+      "focus": "176",
       "refs": [
-        "170",
-        "169",
-        "166"
+        "176",
+        "169"
       ],
-      "date": "2026-12-10",
-      "latest": "2026-12-11",
-      "count": 14,
+      "date": "2026-12-14",
+      "latest": "2026-12-15",
+      "count": 179,
       "status_ref": null,
       "coverage": "partial"
     },
-    "plain_language_summary": "Dec 10, 2026 · Cognella and Meta each asked for permission to seek evidence from a different person outside the lawsuit.",
+    "plain_language_summary": "Dec 14, 2026 · Cognella, Inc. filed a corrected opposition to Meta Platforms, Inc.'s administrative motion for leave to serve discovery on third party Professor Tuhin Chakrabarty.",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Third-party discovery",
-      "why_it_matters": "The requests followed Meta’s answer to the amended complaint. Each side asked the judge to allow additional discovery.",
-      "latest_change": "Cognella and Meta each asked for permission to seek evidence from a different person outside the lawsuit.",
-      "latest_meaningful_event": "Cognella and Meta each asked for permission to seek evidence from a different person outside the lawsuit.",
-      "latest_meaningful_event_date": "2026-12-10",
+      "current_posture": "Briefing",
+      "why_it_matters": "The filing presents a party’s position on an issue.",
+      "latest_change": "Cognella, Inc. filed a corrected opposition to Meta Platforms, Inc.'s administrative motion for leave to serve discovery on third party Professor Tuhin Chakrabarty.",
+      "latest_meaningful_event": "Cognella, Inc. filed a corrected opposition to Meta Platforms, Inc.'s administrative motion for leave to serve discovery on third party Professor Tuhin Chakrabarty.",
+      "latest_meaningful_event_date": "2026-12-14",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "discovery",
+      "procedural_stage": "motion_practice",
       "pending_motion_or_next_event": null,
       "related_cases": [],
       "confidence_level": "medium",
       "missing_information": [
-        "The motions do not establish whether the judge granted permission or whether either person supplied evidence."
+        "A reference to a motion in a brief does not say how the judge ruled."
       ],
       "source_references": [
-        {
-          "entry_number": "166",
-          "date": "2026-12-01"
-        },
         {
           "entry_number": "169",
           "date": "2026-12-09"
         },
         {
-          "entry_number": "170",
-          "date": "2026-12-10"
+          "entry_number": "176",
+          "date": "2026-12-14"
         }
       ]
     },
-    "docket_backlog": true
+    "docket_last_checked": "2026-12-16"
   },
   {
     "id": "ted-entertainment-inc-v-amazon-com-inc",
@@ -29606,6 +31437,172 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "472589564",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "468096695",
+        "date": "2026-04-07",
+        "raw_text": "NOTICE: Pursuant to Fed.R.Civ.P 7.1(a)(1), Plaintiff(s) Ted Entertainment Inc and Golfholics Inc must file a Corporate Disclosure Statement by 4/14/2026. If applicable, a Diversity Disclosure Statement may be required pursuant to Fed.R.Civ.P 7.1(a)(2). In order to properly notify the Court, use the event Corporate/Diversity Disclosure Statement located in CM/ECF under Other Filings, Other Documents.(MIH)",
+        "summary": "“NOTICE: Pursuant to Fed.R.Civ.P 7.1(a)(1), Plaintiff(s) Ted Entertainment Inc and Golfholics Inc must file a Corporate Disclosure Statement by 4/14/2026. If applicable, a Diversity Disclosure Statement may be…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468096695",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "468096698",
+        "date": "2026-05-22",
+        "raw_text": "Attorney Danielle Igbokwe added for Amazon.com Inc; per 7 Notice of Appearance. (KRA)",
+        "summary": "“Attorney Danielle Igbokwe added for Amazon.com Inc; per 7 Notice of Appearance. (KRA)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468096698",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "468096696",
+        "date": "2026-05-20",
+        "raw_text": "***Deadlines/Hearings terminated. Clerk notified that the parties request Initial Deadlines and Joint Status Report be terminated pending a filing of an amended complaint and/or a motion to dismiss is filed and determined. Joint Status Report and related deadlines are terminated. (GC)",
+        "summary": "“***Deadlines/Hearings terminated. Clerk notified that the parties request Initial Deadlines and Joint Status Report be terminated pending a filing of an amended complaint and/or a motion to dismiss is filed…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468096696",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "472589563",
+        "date": "2026-07-01",
+        "raw_text": "Application for Leave to Appear Pro Hac Vice 14 by attorney Thomas J. Kherkher will not be processed at this time. The Pro Hac attorney must submit a Pro Hac Vice access request via Manage My Account on PACER, under the Maintenance tab. See page 2 of the Pro Hac Vice Application Guide for detailed instructions. Please contact the Attorney Admissions Clerk at 206-370-8400 or WAWD_Admissions@wawd.uscourts.gov with additional questions. (Ad hoc Attorney Thomas J. Kherkher) (PS)",
+        "summary": "“Application for Leave to Appear Pro Hac Vice 14 by attorney Thomas J. Kherkher will not be processed at this time. The Pro Hac attorney must submit a Pro Hac Vice access request via Manage My Account on PACER,…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472589563",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "468096694",
+        "date": "2026-04-07",
+        "raw_text": "Judge Jamal N Whitehead added. (MIH)",
+        "summary": "“Judge Jamal N Whitehead added. (MIH)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468096694",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "17",
+        "date": "2026-07-28",
+        "raw_text": "MOTION to Dismiss for Failure to State a Claim [of Plaintiffs' First Amended Class Action Complaint], filed by Defendant Amazon.com Inc. Oral Argument Requested. Noting Date 8/25/2026, (Damle, Sarang) (Entered: 07/28/2026)",
+        "summary": "Amazon.com Inc filed a motion to dismiss plaintiffs' First Amended Class Action Complaint for failure to state a claim.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472453069",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "17",
+            "quote": "MOTION to Dismiss for Failure to State a Claim [of Plaintiffs' First Amended Class Action Complaint], filed by Defendant Amazon.com Inc."
+          },
+          {
+            "ref": "13",
+            "quote": "AMENDED COMPLAINT against defendant(s) Amazon.com Inc with JURY DEMAND filed by Ted Entertainment Inc, Matt Fisher, Golfholics Inc."
+          }
+        ]
+      },
+      {
+        "entry_number": "14",
+        "date": "2026-06-30",
+        "raw_text": "APPLICATION OF ATTORNEY Thomas J. Kherkher FOR LEAVE TO APPEAR PRO HAC VICE for Plaintiffs Matt Fisher, Golfholics Inc, Ted Entertainment Inc (Fee Paid) Receipt No. AWAWDC-9795397 (Bailey, Janelle) (Entered: 06/30/2026)",
+        "summary": "“APPLICATION OF ATTORNEY Thomas J. Kherkher FOR LEAVE TO APPEAR PRO HAC VICE for Plaintiffs Matt Fisher, Golfholics Inc, Ted Entertainment Inc (Fee Paid) Receipt No. AWAWDC-9795397 (Bailey, Janelle)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "469338987",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "13",
+        "date": "2026-06-30",
+        "raw_text": "AMENDED COMPLAINT against defendant(s) Amazon.com Inc with JURY DEMAND filed by Ted Entertainment Inc, Matt Fisher, Golfholics Inc.(Bailey, Janelle) (Entered: 06/30/2026)",
+        "summary": "Ted Entertainment Inc, Matt Fisher, and Golfholics Inc filed an amended complaint with a jury demand against Amazon.com Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "469339002",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "13",
+            "quote": "AMENDED COMPLAINT against defendant(s) Amazon.com Inc with JURY DEMAND filed by Ted Entertainment Inc, Matt Fisher, Golfholics Inc."
+          },
+          {
+            "ref": "11",
+            "quote": "MOTION to Dismiss Plaintiffs' Class Action Complaint, filed by Defendant Amazon.com Inc."
+          }
+        ]
+      },
+      {
+        "entry_number": "12",
+        "date": "2026-06-15",
+        "raw_text": "CORPORATE DISCLOSURE STATEMENT indicating no Corporate Parents and/or Affiliates. Filed pursuant to Fed.R.Civ.P 7.1(a)(1). Filed by Amazon.com Inc. (Damle, Sarang) (Entered: 06/15/2026)",
+        "summary": "“CORPORATE DISCLOSURE STATEMENT indicating no Corporate Parents and/or Affiliates. Filed pursuant to Fed.R.Civ.P 7.1(a)(1). Filed by Amazon.com Inc. (Damle, Sarang)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "467547508",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "11",
+        "date": "2026-06-15",
+        "raw_text": "MOTION to Dismiss Plaintiffs' Class Action Complaint, filed by Defendant Amazon.com Inc. Oral Argument Requested. Noting Date 7/13/2026, (Damle, Sarang) (Entered: 06/15/2026)",
+        "summary": "Amazon.com Inc filed a motion to dismiss the plaintiffs' class action complaint.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "467543184",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "11",
+            "quote": "MOTION to Dismiss Plaintiffs' Class Action Complaint, filed by Defendant Amazon.com Inc. Oral Argument Requested."
+          }
+        ]
+      },
+      {
+        "entry_number": "10",
+        "date": "2026-05-20",
+        "raw_text": "ORDER re 8 Application for Leave to Appear Pro Hac Vice, 9 Application for Leave to Appear Pro Hac Vice. The Court ADMITS Attorneys Allison Levine Stillman, and Sarang Damle for Defendant Amazon.com Inc, by Clerk Joshua C. Lewis. No document associated with this docket entry, text only.NOTE TO COUNSEL: Local counsel agrees to sign all filings and to be prepared to handle the matter, including the trial thereof, in the event the applicant is unable to be present on any date scheduled by the court, pursuant to LCR 83.1(d).(HH) (Entered: 05/20/2026)",
+        "summary": "“ORDER re 8 Application for Leave to Appear Pro Hac Vice, 9 Application for Leave to Appear Pro Hac Vice. The Court ADMITS Attorneys Allison Levine Stillman, and Sarang Damle for Defendant Amazon.com Inc, by…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468096697",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "9",
+        "date": "2026-05-19",
+        "raw_text": "APPLICATION OF ATTORNEY Sarang Vijay Damle FOR LEAVE TO APPEAR PRO HAC VICE for All Defendants (Fee Paid) Receipt No. AWAWDC-9698668 (Freeburg, David) (Entered: 05/19/2026)",
+        "summary": "“APPLICATION OF ATTORNEY Sarang Vijay Damle FOR LEAVE TO APPEAR PRO HAC VICE for All Defendants (Fee Paid) Receipt No. AWAWDC-9698668 (Freeburg, David)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464595573",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "8",
+        "date": "2026-05-19",
+        "raw_text": "APPLICATION OF ATTORNEY Allison Levine Stillman FOR LEAVE TO APPEAR PRO HAC VICE for All Defendants (Fee Paid) Receipt No. AWAWDC-9698653 (Freeburg, David) (Entered: 05/19/2026)",
+        "summary": "“APPLICATION OF ATTORNEY Allison Levine Stillman FOR LEAVE TO APPEAR PRO HAC VICE for All Defendants (Fee Paid) Receipt No. AWAWDC-9698653 (Freeburg, David)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464595579",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "7",
+        "date": "2026-05-19",
+        "raw_text": "NOTICE of Appearance by attorney David Ian Freeburg on behalf of Defendant Amazon.com Inc. (Freeburg, David) (Entered: 05/19/2026)",
+        "summary": "“NOTICE of Appearance by attorney David Ian Freeburg on behalf of Defendant Amazon.com Inc. (Freeburg, David)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "464595604",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "6",
+        "date": "2026-05-06",
+        "raw_text": "ORDER REGARDING INITIAL DISCLOSURES AND JOINT STATUS REPORT FRCP 26(f) Conference Deadline is 5/27/2026, Initial Disclosure Deadline is 6/10/2026, Joint Status Report due by 6/17/2026, signed by Judge Jamal N Whitehead. (GC) (Entered: 05/06/2026)",
+        "summary": "“ORDER REGARDING INITIAL DISCLOSURES AND JOINT STATUS REPORT FRCP 26(f) Conference Deadline is 5/27/2026, Initial Disclosure Deadline is 6/10/2026, Joint Status Report due by 6/17/2026, signed by Judge Jamal N…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "463131161",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
@@ -29616,8 +31613,10 @@
       "label": "Dismissal notice corrected",
       "stage": "motion_practice",
       "method": "record",
-      "issue": "",
-      "issue_refs": [],
+      "issue": "The complaint includes a jury demand.",
+      "issue_refs": [
+        "13"
+      ],
       "development": "The clerk removed Matt Fisher’s name as a filer of Ted Entertainment’s voluntary dismissal notice in the Amazon case.",
       "effect": "The correction concerns who filed the notice. Golfholics had filed a separate dismissal notice in September.",
       "limit": "The correction does not show that Fisher dismissed his own claims or that the entire lawsuit ended.",
@@ -29629,13 +31628,13 @@
       ],
       "date": "2026-10-28",
       "latest": "2026-10-28",
-      "count": 17,
+      "count": 32,
       "status_ref": null,
       "coverage": "partial"
     },
     "plain_language_summary": "Oct 28, 2026 · The clerk removed Matt Fisher’s name as a filer of Ted Entertainment’s voluntary dismissal notice in the Amazon case.",
     "case_intelligence": {
-      "case_theory": "Specific allegations require the underlying filings.",
+      "case_theory": "The complaint includes a jury demand.",
       "current_posture": "Dismissal notice corrected",
       "why_it_matters": "The correction concerns who filed the notice. Golfholics had filed a separate dismissal notice in September.",
       "latest_change": "The clerk removed Matt Fisher’s name as a filer of Ted Entertainment’s voluntary dismissal notice in the Amazon case.",
@@ -29654,6 +31653,10 @@
         "The correction does not show that Fisher dismissed his own claims or that the entire lawsuit ended."
       ],
       "source_references": [
+        {
+          "entry_number": "13",
+          "date": "2026-06-30"
+        },
         {
           "entry_number": "28",
           "date": "2026-09-23"
