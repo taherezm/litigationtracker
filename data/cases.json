@@ -26707,6 +26707,454 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "476104360",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "42",
+        "date": "2026-08-27",
+        "raw_text": "MOTION to Dismiss for Lack of Jurisdiction in Part as to the Amended Counterclaim (ECF No. 36) or, in the Alternative, MOTION for Judgment on the Pleadings in Part ( Responses due by 9/10/2026) by Daniel Benjamin Gilbert. (Attachments: # 1 Text of Proposed Order)(Gilbert, Daniel) (Entered: 08/27/2026)",
+        "summary": "Daniel Benjamin Gilbert filed a motion to dismiss for lack of jurisdiction in part, or in the alternative a motion for judgment on the pleadings in part, directed at Anthropic PBC's amended counterclaim.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476104324",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "42",
+            "quote": "MOTION to Dismiss for Lack of Jurisdiction in Part as to the Amended Counterclaim (ECF No. 36) or, in the Alternative, MOTION for Judgment on the Pleadings in Part"
+          },
+          {
+            "ref": "36",
+            "quote": "AMENDED ANSWER to 23 Amended Complaint,, COUNTERCLAIM against Daniel Benjamin Gilbert by Anthropic PBC."
+          },
+          {
+            "ref": "41",
+            "quote": "ANSWER to Counterclaim (Amended Counterclaim, ECF No. 36) by Daniel Benjamin Gilbert."
+          }
+        ]
+      },
+      {
+        "entry_number": "41",
+        "date": "2026-08-27",
+        "raw_text": "ANSWER to Counterclaim (Amended Counterclaim, ECF No. 36) by Daniel Benjamin Gilbert. (Attachments: # 1 Exhibit A - Covenant Not to Sue)(Gilbert, Daniel) (Entered: 08/27/2026)",
+        "summary": "Daniel Benjamin Gilbert filed an answer to Anthropic PBC's amended counterclaim, attaching a Covenant Not to Sue as an exhibit.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "476103426",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "41",
+            "quote": "ANSWER to Counterclaim (Amended Counterclaim, ECF No. 36) by Daniel Benjamin Gilbert. (Attachments: # 1 Exhibit A - Covenant Not to Sue)"
+          },
+          {
+            "ref": "36",
+            "quote": "AMENDED ANSWER to 23 Amended Complaint,, COUNTERCLAIM against Daniel Benjamin Gilbert by Anthropic PBC."
+          }
+        ]
+      },
+      {
+        "entry_number": "40",
+        "date": "2026-08-26",
+        "raw_text": "Magistrate Judge Christopher L. Morgan: ELECTRONIC ORDER entered granting 35 Motion for Leave to Bring Electronic Devices into the Courthouse by Daniel Benjamin Gilbert. (MPZ) (Entered: 08/26/2026)",
+        "summary": "“Magistrate Judge Christopher L. Morgan: ELECTRONIC ORDER entered granting 35 Motion for Leave to Bring Electronic Devices into the Courthouse by Daniel Benjamin Gilbert. (MPZ)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475815615",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "39",
+        "date": "2026-08-25",
+        "raw_text": "JOINT SUBMISSION pursuant to Local Rule 16.1 with LR 16.1(d)(3) Certifications by Daniel Benjamin Gilbert. (Attachments: # 1 Exhibit 1 - Plaintiff's LR 16.1(d)(3) Certification, # 2 Exhibit 2 - Defendant's LR 16.1(d)(3) Certification)(Gilbert, Daniel) (Entered: 08/25/2026)",
+        "summary": "“JOINT SUBMISSION pursuant to Local Rule 16.1 with LR 16.1(d)(3) Certifications by Daniel Benjamin Gilbert.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475799240",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "38",
+        "date": "2026-08-21",
+        "raw_text": "NOTICE of Scheduling Conference ISSUED: Scheduling Conference set for 9/14/2026 at 11:00 AM in Hampshire Courtroom (In person only) before Magistrate Judge Christopher L. Morgan. Joint statement due by September 8, 2026. See attached Notice of Scheduling Conference for complete details. (MPZ) (Entered: 08/21/2026)",
+        "summary": "“NOTICE of Scheduling Conference ISSUED: Scheduling Conference set for 9/14/2026 at 11:00 AM in Hampshire Courtroom (In person only) before Magistrate Judge Christopher L. Morgan. Joint statement due by…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475380386",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "37",
+        "date": "2026-08-21",
+        "raw_text": "Judge Mark G. Mastroianni: ELECTRONIC ORDER entered. REFERRING CASE to Magistrate Judge Christopher L. Morgan. Referred for: Full Pretrial Management, No Dispositive Motions (ptn). Motions referred: 35 Assented to MOTION for Leave to Bring Electronic Devices into the Courthouse. (MMR) Motions referred to Christopher L. Morgan. (Entered: 08/21/2026)",
+        "summary": "“Judge Mark G. Mastroianni: ELECTRONIC ORDER entered. REFERRING CASE to Magistrate Judge Christopher L. Morgan. Referred for: Full Pretrial Management, No Dispositive Motions (ptn). Motions referred: 35…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475321694",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "36",
+        "date": "2026-08-19",
+        "raw_text": "AMENDED ANSWER to 23 Amended Complaint,, COUNTERCLAIM against Daniel Benjamin Gilbert by Anthropic PBC. (Papenhausen, Lauren) (Entered: 08/19/2026)",
+        "summary": "Anthropic PBC filed an amended answer to Daniel Benjamin Gilbert's amended complaint and asserted a counterclaim against Daniel Benjamin Gilbert.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475105850",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "36",
+            "quote": "AMENDED ANSWER to 23 Amended Complaint,, COUNTERCLAIM against Daniel Benjamin Gilbert by Anthropic PBC."
+          },
+          {
+            "ref": "23",
+            "quote": "AMENDED COMPLAINT against Anthropic PBC, filed by Daniel Benjamin Gilbert."
+          },
+          {
+            "ref": "28",
+            "quote": "ANSWER to 23 Amended Complaint,, COUNTERCLAIM against Daniel Benjamin Gilbert by Anthropic PBC."
+          }
+        ]
+      },
+      {
+        "entry_number": "35",
+        "date": "2026-08-18",
+        "raw_text": "Assented to MOTION for Leave to Bring Electronic Devices into the Courthouse by Daniel Benjamin Gilbert.(Gilbert, Daniel) (Entered: 08/18/2026)",
+        "summary": "“Assented to MOTION for Leave to Bring Electronic Devices into the Courthouse by Daniel Benjamin Gilbert.(Gilbert, Daniel)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474818123",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "34",
+        "date": "2026-08-17",
+        "raw_text": "Subpoena Issued as to for John Wiley & Sons, Inc., c/o Corporation Service Company & JND Legal Administration (JND Holdings LLC).. (TF) (Entered: 08/17/2026)",
+        "summary": "“Subpoena Issued as to for John Wiley & Sons, Inc., c/o Corporation Service Company & JND Legal Administration (JND Holdings LLC).. (TF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474749227",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "33",
+        "date": "2026-08-17",
+        "raw_text": "Judge Mark G. Mastroianni: ELECTRONIC ORDER entered granting 32 Motion for Extension of Time to Answer re 28 Answer to Amended Complaint, Counterclaim Daniel Benjamin Gilbert answer due 9/2/2026. (TRL) (Entered: 08/17/2026)",
+        "summary": "“Judge Mark G. Mastroianni: ELECTRONIC ORDER entered granting 32 Motion for Extension of Time to Answer re 28 Answer to Amended Complaint, Counterclaim Daniel Benjamin Gilbert answer due 9/2/2026. (TRL)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474700263",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "32",
+        "date": "2026-08-14",
+        "raw_text": "Assented to MOTION for Extension of Time to September 2, 2026 to File Answer re 28 Answer to Amended Complaint, Counterclaim by Daniel Benjamin Gilbert.(Gilbert, Daniel) (Entered: 08/14/2026)",
+        "summary": "“Assented to MOTION for Extension of Time to September 2, 2026 to File Answer re 28 Answer to Amended Complaint, Counterclaim by Daniel Benjamin Gilbert.(Gilbert, Daniel)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474560205",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "31",
+        "date": "2026-08-14",
+        "raw_text": "NOTICE of Withdrawal of Appearance of Anna Naydonov (Papenhausen, Lauren) Modified on 8/17/2026 (TF). (Entered: 08/14/2026)",
+        "summary": "“NOTICE of Withdrawal of Appearance of Anna Naydonov (Papenhausen, Lauren) Modified on 8/17/2026 (TF).”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "474523926",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "30",
+        "date": "2026-07-30",
+        "raw_text": "NOTICE of Appearance by Amir Jabbari on behalf of Anthropic PBC (Jabbari, Amir) (Entered: 07/30/2026)",
+        "summary": "“NOTICE of Appearance by Amir Jabbari on behalf of Anthropic PBC (Jabbari, Amir)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472753939",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "29",
+        "date": "2026-07-30",
+        "raw_text": "NOTICE of Appearance by Yar R. Chaikovsky on behalf of Anthropic PBC (Chaikovsky, Yar) (Entered: 07/30/2026)",
+        "summary": "“NOTICE of Appearance by Yar R. Chaikovsky on behalf of Anthropic PBC (Chaikovsky, Yar)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472752213",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "28",
+        "date": "2026-07-29",
+        "raw_text": "ANSWER to 23 Amended Complaint,, COUNTERCLAIM against Daniel Benjamin Gilbert by Anthropic PBC.(Papenhausen, Lauren) (Entered: 07/29/2026)",
+        "summary": "Anthropic PBC filed an answer to the amended complaint and a counterclaim against Daniel Benjamin Gilbert.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472572938",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "28",
+            "quote": "ANSWER to 23 Amended Complaint,, COUNTERCLAIM against Daniel Benjamin Gilbert by Anthropic PBC"
+          },
+          {
+            "ref": "23",
+            "quote": "AMENDED COMPLAINT against Anthropic PBC, filed by Daniel Benjamin Gilbert"
+          }
+        ]
+      },
+      {
+        "entry_number": "27",
+        "date": "2026-07-29",
+        "raw_text": "Judge Mark G. Mastroianni: ELECTRONIC ORDER entered granting 25 Motion for Leave to Appear Pro Hac Vice Added Amir Jabbari. Attorneys admitted Pro Hac Vice must have an individual PACER account, not a shared firm account, to electronically file in the District of Massachusetts. To register for a PACER account, go the Pacer website at https://pacer.uscourts.gov/register-account. You must put the docket number under ADDITIONAL FILER INFORMATION on your form when registering or it will be rejected.Pro Hac Vice Admission Request Instructions https://www.mad.uscourts.gov/caseinfo/nextgen-pro-hac-vice.htm.A Notice of Appearance must be entered on the docket by the newly admitted attorney. (TF) (Entered: 07/29/2026)",
+        "summary": "“Judge Mark G. Mastroianni: ELECTRONIC ORDER entered granting 25 Motion for Leave to Appear Pro Hac Vice Added Amir Jabbari. Attorneys admitted Pro Hac Vice must have an individual PACER account, not a shared…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472544918",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "26",
+        "date": "2026-07-29",
+        "raw_text": "Judge Mark G. Mastroianni: ELECTRONIC ORDER entered granting 24 Motion for Leave to Appear Pro Hac Vice Added Yar R. Chaikovsky. Attorneys admitted Pro Hac Vice must have an individual PACER account, not a shared firm account, to electronically file in the District of Massachusetts. To register for a PACER account, go the Pacer website at https://pacer.uscourts.gov/register-account. You must put the docket number under ADDITIONAL FILER INFORMATION on your form when registering or it will be rejected.Pro Hac Vice Admission Request Instructions https://www.mad.uscourts.gov/caseinfo/nextgen-pro-hac-vice.htm.A Notice of Appearance must be entered on the docket by the newly admitted attorney. (TF) (Entered: 07/29/2026)",
+        "summary": "“Judge Mark G. Mastroianni: ELECTRONIC ORDER entered granting 24 Motion for Leave to Appear Pro Hac Vice Added Yar R. Chaikovsky. Attorneys admitted Pro Hac Vice must have an individual PACER account, not a…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472543438",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "25",
+        "date": "2026-07-28",
+        "raw_text": "Assented to MOTION for Leave to Appear Pro Hac Vice for admission of Amir Jabbari Filing fee: $ 125, receipt number AMADC-11919920 by Anthropic PBC. (Attachments: # 1 Certification by Amir Jabbari)(Papenhausen, Lauren) (Entered: 07/28/2026)",
+        "summary": "“Assented to MOTION for Leave to Appear Pro Hac Vice for admission of Amir Jabbari Filing fee: $ 125, receipt number AMADC-11919920 by Anthropic PBC.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472435569",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "24",
+        "date": "2026-07-28",
+        "raw_text": "Assented to MOTION for Leave to Appear Pro Hac Vice for admission of Yar R. Chaikovsky Filing fee: $ 125, receipt number AMADC-11919853 by Anthropic PBC. (Attachments: # 1 Certification by Yar R. Chaikovsky)(Papenhausen, Lauren) (Entered: 07/28/2026)",
+        "summary": "“Assented to MOTION for Leave to Appear Pro Hac Vice for admission of Yar R. Chaikovsky Filing fee: $ 125, receipt number AMADC-11919853 by Anthropic PBC.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "472433462",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "23",
+        "date": "2026-07-07",
+        "raw_text": "AMENDED COMPLAINT against Anthropic PBC, filed by Daniel Benjamin Gilbert. (Attachments: # 1 Exhibit List, # 2 Exhibit A, # 3 Exhibit B, # 4 Exhibit C, # 5 Exhibit D, # 6 Exhibit E, # 7 Exhibit F, # 8 Exhibit G, # 9 Exhibit H, # 10 Exhibit I, # 11 Exhibit J, # 12 Exhibit K, # 13 Exhibit L, # 14 Exhibit M)(Gilbert, Daniel) (Entered: 07/07/2026)",
+        "summary": "Plaintiff Daniel Benjamin Gilbert filed an amended complaint against Anthropic PBC, superseding the original complaint filed by Daniel Benjamin Gilbert against Anthropic PBC.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "470023131",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "23",
+            "quote": "AMENDED COMPLAINT against Anthropic PBC, filed by Daniel Benjamin Gilbert."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against Anthropic PBC filed by Daniel Benjamin Gilbert."
+          }
+        ]
+      },
+      {
+        "entry_number": "22",
+        "date": "2026-07-06",
+        "raw_text": "NOTICE of Appearance by Andrew Mark Legolvan on behalf of Anthropic PBC (Legolvan, Andrew) (Entered: 07/06/2026)",
+        "summary": "“NOTICE of Appearance by Andrew Mark Legolvan on behalf of Anthropic PBC (Legolvan, Andrew)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "469878505",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "21",
+        "date": "2026-07-06",
+        "raw_text": "NOTICE of Appearance by Anna Balishina Naydonov on behalf of Anthropic PBC (Naydonov, Anna) (Entered: 07/06/2026)",
+        "summary": "“NOTICE of Appearance by Anna Balishina Naydonov on behalf of Anthropic PBC (Naydonov, Anna)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "469878536",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "20",
+        "date": "2026-07-02",
+        "raw_text": "Judge Mark G. Mastroianni: ELECTRONIC ORDER entered granting 18 Motion for Leave to Appear Pro Hac Vice Added Attorney Andy LeGolvan. Attorneys admitted Pro Hac Vice must have an individual PACER account, not a shared firm account, to electronically file in the District of Massachusetts. To register for a PACER account, go the Pacer website at https://pacer.uscourts.gov/register-account. You must put the docket number under ADDITIONAL FILER INFORMATION on your form when registering or it will be rejected.Pro Hac Vice Admission Request Instructions https://www.mad.uscourts.gov/caseinfo/nextgen-pro-hac-vice.htm.A Notice of Appearance must be entered on the docket by the newly admitted attorney. (TRL) (Entered: 07/02/2026)",
+        "summary": "“Judge Mark G. Mastroianni: ELECTRONIC ORDER entered granting 18 Motion for Leave to Appear Pro Hac Vice Added Attorney Andy LeGolvan. Attorneys admitted Pro Hac Vice must have an individual PACER account, not…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "469652808",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "19",
+        "date": "2026-07-02",
+        "raw_text": "Judge Mark G. Mastroianni: ELECTRONIC ORDER entered granting 17 Motion for Leave to Appear Pro Hac Vice Added Attorney Anna Naydonov. Attorneys admitted Pro Hac Vice must have an individual PACER account, not a shared firm account, to electronically file in the District of Massachusetts. To register for a PACER account, go the Pacer website at https://pacer.uscourts.gov/register-account. You must put the docket number under ADDITIONAL FILER INFORMATION on your form when registering or it will be rejected.Pro Hac Vice Admission Request Instructions https://www.mad.uscourts.gov/caseinfo/nextgen-pro-hac-vice.htm.A Notice of Appearance must be entered on the docket by the newly admitted attorney. (TRL) (Entered: 07/02/2026)",
+        "summary": "“Judge Mark G. Mastroianni: ELECTRONIC ORDER entered granting 17 Motion for Leave to Appear Pro Hac Vice Added Attorney Anna Naydonov. Attorneys admitted Pro Hac Vice must have an individual PACER account, not…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "469652807",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "18",
+        "date": "2026-07-01",
+        "raw_text": "MOTION for Leave to Appear Pro Hac Vice for admission of Andy LeGolvan Filing fee: $ 125, receipt number AMADC-11859746 by Anthropic PBC. (Attachments: # 1 Certification by Andy LeGolvan)(Papenhausen, Lauren) (Entered: 07/01/2026)",
+        "summary": "“MOTION for Leave to Appear Pro Hac Vice for admission of Andy LeGolvan Filing fee: $ 125, receipt number AMADC-11859746 by Anthropic PBC.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "469487910",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "17",
+        "date": "2026-07-01",
+        "raw_text": "MOTION for Leave to Appear Pro Hac Vice for admission of Anna Naydonov Filing fee: $ 125, receipt number AMADC-11859708 by Anthropic PBC. (Attachments: # 1 Certification by Anna Naydonov)(Papenhausen, Lauren) (Entered: 07/01/2026)",
+        "summary": "“MOTION for Leave to Appear Pro Hac Vice for admission of Anna Naydonov Filing fee: $ 125, receipt number AMADC-11859708 by Anthropic PBC.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "469487917",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "16",
+        "date": "2026-06-22",
+        "raw_text": "Judge Mark G. Mastroianni: ELECTRONIC ORDER entered granting 15 Motion for Extension of Time to Answer Anthropic PBC answer due 7/29/2026. (TRL) (Entered: 06/22/2026)",
+        "summary": "“Judge Mark G. Mastroianni: ELECTRONIC ORDER entered granting 15 Motion for Extension of Time to Answer Anthropic PBC answer due 7/29/2026. (TRL)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468359100",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "15",
+        "date": "2026-06-18",
+        "raw_text": "Assented to MOTION for Extension of Time to 07/29/2026 to File Answer re 1 Complaint, by Anthropic PBC.(Papenhausen, Lauren) (Entered: 06/18/2026)",
+        "summary": "“Assented to MOTION for Extension of Time to 07/29/2026 to File Answer re 1 Complaint, by Anthropic PBC.(Papenhausen, Lauren)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468054186",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "14",
+        "date": "2026-06-12",
+        "raw_text": "CORPORATE DISCLOSURE STATEMENT by Anthropic PBC identifying Other Affiliate Google LLC, Other Affiliate Amazon Web Services, Inc. for Anthropic PBC.. (Papenhausen, Lauren) (Entered: 06/12/2026)",
+        "summary": "“CORPORATE DISCLOSURE STATEMENT by Anthropic PBC identifying Other Affiliate Google LLC, Other Affiliate Amazon Web Services, Inc. for Anthropic PBC.. (Papenhausen, Lauren)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "467282794",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "13",
+        "date": "2026-06-12",
+        "raw_text": "ELECTRONIC NOTICE of Reassignment. Judge Mark G. Mastroianni added. Magistrate Judge Christopher L. Morgan no longer assigned to case. (MPZ) (Entered: 06/12/2026)",
+        "summary": "“ELECTRONIC NOTICE of Reassignment. Judge Mark G. Mastroianni added. Magistrate Judge Christopher L. Morgan no longer assigned to case. (MPZ)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "467340359",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "12",
+        "date": "2026-06-11",
+        "raw_text": "Refusal to Consent to Proceed Before a US Magistrate Judge. . (Gilbert, Daniel) (Entered: 06/11/2026)",
+        "summary": "“Refusal to Consent to Proceed Before a US Magistrate Judge. . (Gilbert, Daniel)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "467189536",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "11",
+        "date": "2026-06-10",
+        "raw_text": "NOTICE of Appearance by Lauren M. Papenhausen on behalf of Anthropic PBC (Papenhausen, Lauren) (Entered: 06/10/2026)",
+        "summary": "“NOTICE of Appearance by Lauren M. Papenhausen on behalf of Anthropic PBC (Papenhausen, Lauren)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "467026090",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "10",
+        "date": "2026-06-08",
+        "raw_text": "Magistrate Judge Christopher L. Morgan: ELECTRONIC ORDER entered granting 3 Motion for leave to electronically file Pro Se. Pro se litigants must have an individual PACER account to electronically file in the District of Massachusetts and must register to E-file. To register for a PACER account, go the PACER website at https://pacer.uscourts.gov/register-account.To register to E-file, follow the instructions on our website at https://www.mad.uscourts.gov/caseinfo/nextgen-pro-se.htm.If the Massachusetts District Court is not in the dropdown list of courts, please email tracy_mclaughlin@mad.uscourts.gov with the docket number so your account can be updated allowing you to E-file. (MPZ) (Entered: 06/08/2026)",
+        "summary": "“Magistrate Judge Christopher L. Morgan: ELECTRONIC ORDER entered granting 3 Motion for leave to electronically file Pro Se. Pro se litigants must have an individual PACER account to electronically file in the…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "466704447",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "9",
+        "date": "2026-06-08",
+        "raw_text": "SUMMONS Returned Executed Anthropic PBC served on 6/8/2026, answer due 6/29/2026. (TF) (Entered: 06/08/2026)",
+        "summary": "“SUMMONS Returned Executed Anthropic PBC served on 6/8/2026, answer due 6/29/2026. (TF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "466665689",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "8",
+        "date": "2026-06-05",
+        "raw_text": "Filing fee/payment: $ 405.00, receipt number 300000913 for 1 Complaint, (MPZ) (Entered: 06/05/2026)",
+        "summary": "“Filing fee/payment: $ 405.00, receipt number 300000913 for 1 Complaint, (MPZ)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "466704446",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "7",
+        "date": "2026-05-27",
+        "raw_text": "Copy re 6 Summons Issued mailed to Plaintiff on 5/27/2026. (TRL) (Entered: 05/27/2026)",
+        "summary": "“Copy re 6 Summons Issued mailed to Plaintiff on 5/27/2026. (TRL)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "466704445",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "6",
+        "date": "2026-05-27",
+        "raw_text": "Summons Issued as to Anthropic PBC. Counsel receiving this notice electronically should download this summons, complete one for each defendant and serve it in accordance with Fed.R.Civ.P. 4 and LR 4.1. Summons will be mailed to plaintiff(s) not receiving notice electronically for completion of service. (TRL) (Entered: 05/27/2026)",
+        "summary": "“Summons Issued as to Anthropic PBC. Counsel receiving this notice electronically should download this summons, complete one for each defendant and serve it in accordance with Fed.R.Civ.P. 4 and LR 4.1. Summons…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465307424",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "5",
+        "date": "2026-05-26",
+        "raw_text": "Copy re 2 Report on the filing/termination of copyright case mailed to Register of Copyrights on 5/26/2026. (TRL) (Entered: 05/26/2026)",
+        "summary": "“Copy re 2 Report on the filing/termination of copyright case mailed to Register of Copyrights on 5/26/2026. (TRL)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465213654",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "4",
+        "date": "2026-05-26",
+        "raw_text": "NOTICE of Case Assignment. Magistrate Judge Christopher L. Morgan assigned to case. Plaintiff's counsel, or defendant's counsel if this case was initiated by the filing of a Notice of Removal, are required to submit a form indicating whether the parties consent to proceed before a U.S. Magistrate Judge. PROMPT SUBMISSION OF THE COMPLETED FORM IS MANDATORY. The parties are directed to the Notice and Procedures regarding Consent to Proceed before the Magistrate Judge which can be downloaded here. These documents will be mailed to counsel not receiving notice electronically. Pursuant to General Order 26-01, until the Court receives for filing a consent to the Magistrate Judge's jurisdiction, or until a case is reassigned to a District Judge, the initial assignment of a civil case to the Magistrate Judge is a referral to the Magistrate Judge under 28 USC 636(b) for decision on all pretrial non-dispositive matters and for Report and Recommendation on dispositive matters. (MPZ) (Entered: 05/26/2026)",
+        "summary": "“NOTICE of Case Assignment. Magistrate Judge Christopher L. Morgan assigned to case. Plaintiff's counsel, or defendant's counsel if this case was initiated by the filing of a Notice of Removal, are required to…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465213651",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "3",
+        "date": "2026-05-26",
+        "raw_text": "MOTION for Leave to file electronically Pro Se by Daniel Benjamin Gilbert.(TRL) (Entered: 05/26/2026)",
+        "summary": "Daniel Benjamin Gilbert filed a motion for leave to file electronically as a pro se party.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465213650",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "3",
+            "quote": "MOTION for Leave to file electronically Pro Se by Daniel Benjamin Gilbert."
+          }
+        ]
+      },
+      {
+        "entry_number": "2",
+        "date": "2026-05-26",
+        "raw_text": "REPORT on the filing/termination of copyright case. (TRL) (Entered: 05/26/2026)",
+        "summary": "“REPORT on the filing/termination of copyright case. (TRL)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465213646",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-05-26",
+        "raw_text": "COMPLAINT against Anthropic PBC filed by Daniel Benjamin Gilbert.(Attachments: # 1 Civil Cover Sheet, # 2 Category Form, # 3 Exhibit Exhibit List, # 4 Exhibit A, # 5 Exhibit B, # 6 Exhibit C, # 7 Exhibit D, # 8 Exhibit E, # 9 Exhibit F, # 10 Exhibit G).(TRL) (Entered: 05/26/2026)",
+        "summary": "Daniel Benjamin Gilbert filed a complaint against Anthropic PBC.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "465213639",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against Anthropic PBC filed by Daniel Benjamin Gilbert."
+          }
+        ]
       }
     ],
     "source": "courtlistener",
@@ -26730,7 +27178,7 @@
       ],
       "date": "2026-11-19",
       "latest": "2026-11-19",
-      "count": 14,
+      "count": 56,
       "status_ref": null,
       "coverage": "partial"
     },
@@ -26769,7 +27217,7 @@
         }
       ]
     },
-    "docket_backlog": true
+    "docket_last_checked": "2026-12-16"
   },
   {
     "id": "elvis-presley-enterprises-llc-v-suno-inc",
@@ -26918,6 +27366,130 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "487082957",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "12",
+        "date": "2026-11-19",
+        "raw_text": "SUA SPONTE JUDICIAL REFERRAL FOR PURPOSE OF DETERMINING RELATIONSHIP. Signed by Judge Beth Labson Freeman on 11/19/2026. (blflc3, COURT STAFF) (Filed on 11/19/2026) (Entered: 11/19/2026)",
+        "summary": "“SUA SPONTE JUDICIAL REFERRAL FOR PURPOSE OF DETERMINING RELATIONSHIP. Signed by Judge Beth Labson Freeman on 11/19/2026. (blflc3, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486317989",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "11",
+        "date": "2026-11-19",
+        "raw_text": "NOTICE by Round Hill Music LP, Round Hill Music Royalty Fund II, LP, Round Hill Music Royalty Fund III Plus, LP, Round Hill Music Royalty Fund III, LP, GFP Co-Invest, LP, RH Carlin Holdings LLC, Gerencia 360 Music, Inc. of Administrative Motion to Consider Whether Cases Should Be Related (Attachments: # 1 Exhibit A -Administrative Motion to Consider Whether Cases Should Be Related)(Busch, Richard) (Filed on 11/19/2026) (Entered: 11/19/2026)",
+        "summary": "“NOTICE by Round Hill Music LP, Round Hill Music Royalty Fund II, LP, Round Hill Music Royalty Fund III Plus, LP, Round Hill Music Royalty Fund III, LP, GFP Co-Invest, LP, RH Carlin Holdings LLC, Gerencia 360…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486315985",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "10",
+        "date": "2026-11-18",
+        "raw_text": "ORDER REASSIGNING CASE IT IS ORDERED that this case is reassigned using a proportionate, random and blind system pursuant to General Order No. 44 to Judge Beth Labson Freeman. Magistrate Judge Joseph C. Spero no longer assigned to the case. Counsel are instructed that all future filings shall bear the updated judicial initials immediately after the case number. Counsel are reminded to verify the location of the judge on the court website. All hearing and trial dates presently scheduled are vacated. However, existing briefing schedules for motions remain unchanged. Motions must be renoticed for hearing before the judge to whom the case has been reassigned, but the renoticing of the hearing does not affect the prior briefing schedule. Other deadlines such as those for ADR compliance and discovery cutoff also remain unchanged. Notice: The assigned judge participates in the Cameras in the Courtroom Pilot Project. See General Order 65 and cand.uscourts.gov/cameras. Mark B. Busby Clerk, United States District Court (This is a text-only entry generated by the court. There is no document associated with this entry.) (mbc, COURT STAFF) (Filed on 11/18/2026) (Entered: 11/18/2026)",
+        "summary": "“ORDER REASSIGNING CASE IT IS ORDERED that this case is reassigned using a proportionate, random and blind system pursuant to General Order No. 44 to Judge Beth Labson Freeman. Magistrate Judge Joseph C. Spero…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486078226",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "9",
+        "date": "2026-11-17",
+        "raw_text": "CLERK'S NOTICE OF IMPENDING REASSIGNMENT TO A U.S. DISTRICT COURT JUDGE: The Clerk of this Court will now randomly reassign this case to a District Judge because either (1) a party has not consented to the jurisdiction of a Magistrate Judge, or (2) time is of the essence in deciding a pending judicial action for which the necessary consents to Magistrate Judge jurisdiction have not been secured. You will be informed by separate notice of the district judge to whom this case is reassigned. ALL HEARING DATES PRESENTLY SCHEDULED BEFORE THE CURRENT MAGISTRATE JUDGE ARE VACATED AND SHOULD BE RE-NOTICED FOR HEARING BEFORE THE JUDGE TO WHOM THIS CASE IS REASSIGNED. This is a text only docket entry; there is no document associated with this notice. (tl, COURT STAFF) (Filed on 11/17/2026) (Entered: 11/17/2026)",
+        "summary": "“CLERK'S NOTICE OF IMPENDING REASSIGNMENT TO A U.S. DISTRICT COURT JUDGE: The Clerk of this Court will now randomly reassign this case to a District Judge because either (1) a party has not consented to the…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486078225",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "8",
+        "date": "2026-11-17",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice for Andrew Hunt Davis ( Filing fee $ 328, receipt number ACANDC-22733284.) filed by KAREN ZIMMERMAN, JASON SIMEON ABERBACH, ABG EPE IP LLC, ABILENE MUSIC LLC, Steven Baum, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, HELENE KAYE, KAREN KAYE LEE, JANICE MACDOWELL, RALEIGH MUSIC PUBLISHING LLC, THE DECEDENTS EXEMPT TRUST CREATED UNDER THE ANNE-RACHEL ABERBACH FAMILY TRUST AND STEVEN LEE AS TRUSTEE, THE LUIGI CREATORE TRUST AND CLAIRE CREATORE AND STEPHEN CHAPMAN AS TRUSTEES, THE SUSAN T. ABERBACH REVOCABLE TRUST AND SUSAN T. ABERBACH AS TRUSTEE, Lori Zimmerman. (Davis, Andrew) (Filed on 11/17/2026) (Entered: 11/17/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice for Andrew Hunt Davis ( Filing fee $ 328, receipt number ACANDC-22733284.) filed by KAREN ZIMMERMAN, JASON SIMEON ABERBACH, ABG EPE IP LLC, ABILENE MUSIC LLC, Steven…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "485931075",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "7",
+        "date": "2026-11-17",
+        "raw_text": "CONSENT/DECLINATION to Proceed Before a US Magistrate Judge by KAREN ZIMMERMAN, JASON SIMEON ABERBACH, ABG EPE IP LLC, ABILENE MUSIC LLC, Steven Baum, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, HELENE KAYE, KAREN KAYE LEE, JANICE MACDOWELL, RALEIGH MUSIC PUBLISHING LLC, THE DECEDENTS EXEMPT TRUST CREATED UNDER THE ANNE-RACHEL ABERBACH FAMILY TRUST AND STEVEN LEE AS TRUSTEE, THE LUIGI CREATORE TRUST AND CLAIRE CREATORE AND STEPHEN CHAPMAN AS TRUSTEES.. (Busch, Richard) (Filed on 11/17/2026) (Entered: 11/17/2026)",
+        "summary": "“CONSENT/DECLINATION to Proceed Before a US Magistrate Judge by KAREN ZIMMERMAN, JASON SIMEON ABERBACH, ABG EPE IP LLC, ABILENE MUSIC LLC, Steven Baum, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, HELENE…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "485917849",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "6",
+        "date": "2026-11-13",
+        "raw_text": "NOTICE by KAREN ZIMMERMAN, JASON SIMEON ABERBACH, ABG EPE IP LLC, ABILENE MUSIC LLC, Steven Baum, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, HELENE KAYE, KAREN KAYE LEE, JANICE MACDOWELL, RALEIGH MUSIC PUBLISHING LLC, THE DECEDENTS EXEMPT TRUST CREATED UNDER THE ANNE-RACHEL ABERBACH FAMILY TRUST AND STEVEN LEE AS TRUSTEE, THE LUIGI CREATORE TRUST AND CLAIRE CREATORE AND STEPHEN CHAPMAN AS TRUSTEES re 5 Amended Complaint,,,,,, of Manual Lodging of Collective Exhibits A-E and G-L of the Amended Complaint (Busch, Richard) (Filed on 11/13/2026) (Entered: 11/13/2026)",
+        "summary": "“NOTICE by KAREN ZIMMERMAN, JASON SIMEON ABERBACH, ABG EPE IP LLC, ABILENE MUSIC LLC, Steven Baum, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, HELENE KAYE, KAREN KAYE LEE, JANICE MACDOWELL, RALEIGH MUSIC…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "485599654",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "5",
+        "date": "2026-11-13",
+        "raw_text": "AMENDED COMPLAINT against Suno, Inc.. Filed by KAREN KAYE LEE, ABILENE MUSIC LLC, ABG EPE IP LLC, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, JASON SIMEON ABERBACH, THE LUIGI CREATORE TRUST AND CLAIRE CREATORE AND STEPHEN CHAPMAN AS TRUSTEES, JANICE MACDOWELL, Steven Baum, RALEIGH MUSIC PUBLISHING LLC, Lori Zimmerman, KAREN ZIMMERMAN, THE SUSAN T. ABERBACH REVOCABLE TRUST AND SUSAN T. ABERBACH AS TRUSTEE, HELENE KAYE, THE DECEDENTS EXEMPT TRUST CREATED UNDER THE ANNE-RACHEL ABERBACH FAMILY TRUST AND STEVEN LEE AS TRUSTEE. (Attachments: # 1 Exhibit A - Infringing Copies of Elvis NIL & Copyrights - Lodged Manually, # 2 Exhibit B - Infringing Copies of Elvis NIL - Lodged Manually, # 3 Exhibit C - Infringing Copies of Elvis NIL - Lodged Manually, # 4 Exhibit D - Infringing Copies of Elvis Copyrights - Lodged Manually, # 5 Exhibit E - Infringing Copies of Raleigh Plaintiffs' Copyrights - Lodged Manually, # 6 Exhibit F - List of Works, # 7 Exhibit G - Infringing Copies of Elvis Copyrights - Lodged Manually, # 8 Exhibit H - Infringing Copies of Elvis Copyrights - Lodged Manually, # 9 Exhibit I - Infringing Copies of Non-Owned Elvis Songs - Lodged Manually, # 10 Exhibit J - Infringing Copies of Non-Owned Elvis Songs - Lodged Manually, # 11 Exhibit K - Infringing Copies of Non-Owned Elvis Songs - Lodged Manually, # 12 Exhibit L - Infringing Copies of Non-Owned Elvis Songs - Lodged Manually, # 13 Exhibit Redline Comparison)(Busch, Richard) (Filed on 11/13/2026) (Entered: 11/13/2026)",
+        "summary": "The plaintiffs filed an amended complaint against Suno, Inc., superseding the earlier complaint.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "485587423",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "5",
+            "quote": "AMENDED COMPLAINT against Suno, Inc.. Filed by KAREN KAYE LEE, ABILENE MUSIC LLC, ABG EPE IP LLC, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, JASON SIMEON ABERBACH"
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against All Defendants ( Filing fee $ 405, receipt number ACANDC-22697285.). Filed by KAREN KAYE LEE, ABILENE MUSIC LLC, ABG EPE IP LLC, ELVIS PRESLEY ENTERPRISES, LLC"
+          }
+        ]
+      },
+      {
+        "entry_number": "4",
+        "date": "2026-11-09",
+        "raw_text": "Case assigned to Magistrate Judge Joseph C. Spero. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and all other new case documents upon the opposing parties. For information, visit E-Filing A New Civil Case at http://cand.uscourts.gov/ecf/caseopening.Standing orders can be downloaded from the court's web page at www.cand.uscourts.gov/judges. Upon receipt, the summons will be issued and returned electronically. A scheduling order will be sent by Notice of Electronic Filing (NEF) within two business days. Consent/Declination due by 11/23/2026. (mbc, COURT STAFF) (Filed on 11/9/2026) (Entered: 11/09/2026)",
+        "summary": "“Case assigned to Magistrate Judge Joseph C. Spero. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "485048208",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "3",
+        "date": "2026-11-09",
+        "raw_text": "NOTICE of Appearance filed by Jeffrey E. Faucette on behalf of KAREN ZIMMERMAN, JASON SIMEON ABERBACH, ABG EPE IP LLC, ABILENE MUSIC LLC, Steven Baum, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, HELENE KAYE, KAREN KAYE LEE, JANICE MACDOWELL, RALEIGH MUSIC PUBLISHING LLC (Faucette, Jeffrey) (Filed on 11/9/2026) (Entered: 11/09/2026)",
+        "summary": "“NOTICE of Appearance filed by Jeffrey E. Faucette on behalf of KAREN ZIMMERMAN, JASON SIMEON ABERBACH, ABG EPE IP LLC, ABILENE MUSIC LLC, Steven Baum, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, HELENE…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "485048207",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "2",
+        "date": "2026-11-06",
+        "raw_text": "NOTICE by KAREN ZIMMERMAN, JASON SIMEON ABERBACH, ABG EPE IP LLC, ABILENE MUSIC LLC, Steven Baum, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, HELENE KAYE, KAREN KAYE LEE, JANICE MACDOWELL, RALEIGH MUSIC PUBLISHING LLC, THE DECEDENTS EXEMPT TRUST CREATED UNDER THE ANNE-RACHEL ABERBACH FAMILY TRUST AND STEVEN LEE AS TRUSTEE re 1 Complaint,,,, of Manual Lodging of Collective Exhibits A-E of the Complaint (Busch, Richard) (Filed on 11/6/2026) (Entered: 11/06/2026)",
+        "summary": "“NOTICE by KAREN ZIMMERMAN, JASON SIMEON ABERBACH, ABG EPE IP LLC, ABILENE MUSIC LLC, Steven Baum, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, HELENE KAYE, KAREN KAYE LEE, JANICE MACDOWELL, RALEIGH MUSIC…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "484813576",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-11-06",
+        "raw_text": "COMPLAINT against All Defendants ( Filing fee $ 405, receipt number ACANDC-22697285.). Filed by KAREN KAYE LEE, ABILENE MUSIC LLC, ABG EPE IP LLC, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, JASON SIMEON ABERBACH, THE LUIGI CREATORE TRUST AND CLAIRE CREATORE AND STEPHEN CHAPMAN AS TRUSTEES, JANICE MACDOWELL, Steven Baum, RALEIGH MUSIC PUBLISHING LLC, Lori Zimmerman, KAREN ZIMMERMAN, THE SUSAN T. ABERBACH REVOCABLE TRUST AND SUSAN T. ABERBACH AS TRUSTEE, HELENE KAYE, THE DECEDENTS EXEMPT TRUST CREATED UNDER THE ANNE-RACHEL ABERBACH FAMILY TRUST AND STEVEN LEE AS TRUSTEE. (Attachments: # 1 Exhibit A - Infringing Copies of Elvis NIL & Copyrights - Lodged Manually, # 2 Exhibit B - Infringing Copies of Elvis NIL - Lodged Manually, # 3 Exhibit C - Infringing Copies of Elvis NIL - Lodged Manually, # 4 Exhibit D - Infringing Copies of Elvis Copyrights - Lodged Manually, # 5 Exhibit E - Infringing Copies of Raleigh Plaintiffs' Copyrights - Lodged Manually, # 6 Exhibit F - List of Works, # 7 Civil Cover Sheet)(Busch, Richard) (Filed on 11/6/2026) (Entered: 11/06/2026)",
+        "summary": "Elvis Presley Enterprises, LLC and other named plaintiffs filed a complaint against all defendants.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "484813418",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against All Defendants ( Filing fee $ 405, receipt number ACANDC-22697285.). Filed by KAREN KAYE LEE, ABILENE MUSIC LLC, ABG EPE IP LLC, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, JASON SIMEON ABERBACH"
+          }
+        ]
       }
     ],
     "source": "courtlistener",
@@ -26941,7 +27513,7 @@
       ],
       "date": "2026-12-04",
       "latest": "2026-12-04",
-      "count": 14,
+      "count": 26,
       "status_ref": null,
       "coverage": "partial"
     },
@@ -26980,7 +27552,7 @@
         }
       ]
     },
-    "docket_backlog": true
+    "docket_last_checked": "2026-12-16"
   },
   {
     "id": "woulard-v-uncharted-labs-inc",
@@ -26995,7 +27567,7 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Case transferred",
+    "procedural_posture": "Court entry",
     "parties": {
       "plaintiff": "Woulard",
       "defendant": "Uncharted Labs, Inc."
@@ -27179,6 +27751,441 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "486471416",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "486471383",
+        "date": "2025-10-16",
+        "raw_text": "CASE ASSIGNED to the Honorable Sara L. Ellis. Designated as Magistrate Judge the Honorable Jeannice W. Appenteng. Case assignment: Random assignment. (Civil Category 1). (gmc, ) [Transferred from Illinois Northern on 9/12/2026.]",
+        "summary": "“CASE ASSIGNED to the Honorable Sara L. Ellis. Designated as Magistrate Judge the Honorable Jeannice W. Appenteng. Case assignment: Random assignment. (Civil Category 1). (gmc, ) [Transferred from Illinois…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471383",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "486471384",
+        "date": "2025-10-16",
+        "raw_text": "CLERK'S NOTICE: Pursuant to Local Rule 73.1(b), a United States Magistrate Judge of this court is available to conduct all proceedings in this civil action. If all parties consent to have the currently assigned United States Magistrate Judge conduct all proceedings in this case, including trial, the entry of final judgment, and all post-trial proceedings, all parties must sign their names on the attached Consent To form. This consent form is eligible for filing only if executed by all parties. The parties can also express their consent to jurisdiction by a magistrate judge in any joint filing, including the Joint Initial Status Report or proposed Case Management Order. (gmc, ) [Transferred from Illinois Northern on 9/12/2026.]",
+        "summary": "“CLERK'S NOTICE: Pursuant to Local Rule 73.1(b), a United States Magistrate Judge of this court is available to conduct all proceedings in this civil action. If all parties consent to have the currently…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471384",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "50",
+        "date": "2026-10-29",
+        "raw_text": "MEMO ENDORSEMENT on re: 41 Letter filed by Uncharted Labs, Inc.. ENDORSEMENT: After reviewing both cases and the parties' letters, the Court agrees that this case is properly related to Justice v. Uncharted Labs, No. 25-cv-05026. However, Justice was previously assigned to the Court's late colleague, Judge Hellerstein, and the case has not been reassigned as of this writing. The parties shall alert the Court by joint letter when Justice has been reassigned. SO ORDERED. (Signed by Judge Loretta A. Preska on 10/29/2026) (jjc) (Entered: 10/29/2026)",
+        "summary": "“MEMO ENDORSEMENT on re: 41 Letter filed by Uncharted Labs, Inc.. ENDORSEMENT: After reviewing both cases and the parties' letters, the Court agrees that this case is properly related to Justice v. Uncharted…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "483534249",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "49",
+        "date": "2026-10-09",
+        "raw_text": "NOTICE OF APPEARANCE by Jon Loevy on behalf of Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard..(Loevy, Jon) (Entered: 10/09/2026)",
+        "summary": "“NOTICE OF APPEARANCE by Jon Loevy on behalf of Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard..(Loevy, Jon)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "481169517",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "48",
+        "date": "2026-10-09",
+        "raw_text": "LETTER addressed to Judge Loretta A. Preska from Ross Kimbarovsky dated 10/09/2026 re: Response to Defendant's Request to Relate Case (Dkt. 41). Document filed by Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard..(Kimbarovsky, Ross) (Entered: 10/09/2026)",
+        "summary": "“LETTER addressed to Judge Loretta A. Preska from Ross Kimbarovsky dated 10/09/2026 re: Response to Defendant's Request to Relate Case (Dkt. 41). Document filed by Attack the Sound LLC, James Burjek, Stan…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "481169561",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "47",
+        "date": "2026-10-09",
+        "raw_text": "NOTICE OF APPEARANCE by Ross Kimbarovsky on behalf of Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard..(Kimbarovsky, Ross) (Entered: 10/09/2026)",
+        "summary": "“NOTICE OF APPEARANCE by Ross Kimbarovsky on behalf of Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "481169617",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "46",
+        "date": "2026-10-08",
+        "raw_text": "ORDER GRANTING ROSS KIMBAROVSKY'S MOTION FOR ADMISSION PRO HAC VICE granting 43 Motion for Ross Kimbarovsky to Appear Pro Hac Vice. IT IS HEREBY ORDERED that Applicant is admitted to practice Pro Hac Vice in the above captioned case in the United States District Court for the Southern District of New York. All attorneys appearing before this Court are subject to the Local Rules of this Court, including the Rules governing the discipline of attorneys. IT IS ORDERED. (Signed by Judge Loretta A. Preska on 10/8/2026) (jjc) Transmission to Attorney Services/Help Desk. (Entered: 10/08/2026)",
+        "summary": "“ORDER GRANTING ROSS KIMBAROVSKY'S MOTION FOR ADMISSION PRO HAC VICE granting 43 Motion for Ross Kimbarovsky to Appear Pro Hac Vice. IT IS HEREBY ORDERED that Applicant is admitted to practice Pro Hac Vice in…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "481007894",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "45",
+        "date": "2026-10-08",
+        "raw_text": "ORDER GRANTING JONATHAN LOEVY'S MOTION FOR ADMISSION PRO HAC VICE granting 44 Motion for Jonathan Loevy to Appear Pro Hac Vice. IT IS HEREBY ORDERED that Applicant is admitted to practice Pro Hac Vice in the above captioned case in the United States District Court for the Southern District of New York. All attorneys appearing before this Court are subject to the Local Rules of this Court, including the Rules governing the discipline of attorneys. IT IS ORDERED. (Signed by Judge Loretta A. Preska on 10/8/2026) (jjc) Transmission to Attorney Services/Help Desk. (Entered: 10/08/2026)",
+        "summary": "“ORDER GRANTING JONATHAN LOEVY'S MOTION FOR ADMISSION PRO HAC VICE granting 44 Motion for Jonathan Loevy to Appear Pro Hac Vice. IT IS HEREBY ORDERED that Applicant is admitted to practice Pro Hac Vice in the…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "481007902",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "44",
+        "date": "2026-10-07",
+        "raw_text": "MOTION for Jon Isaac Loevy to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33572975. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard. (Attachments: # 1 Affidavit Affidavit, # 2 Proposed Order Proposed Order, # 3 Exhibit Certificate of Good Standing).(Match, Stephen) Modified on 10/7/2026 (sar). Modified on 10/7/2026 (sar). (Entered: 10/07/2026)",
+        "summary": "“MOTION for Jon Isaac Loevy to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33572975. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Attack the Sound…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "480807844",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "43",
+        "date": "2026-10-07",
+        "raw_text": "MOTION for Ross Edward Kimbarovsky to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33572824. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard. (Attachments: # 1 Affidavit Affidavit, # 2 Proposed Order Proposed Order, # 3 Exhibit Certificate of Good Standing).(Match, Stephen) Modified on 10/7/2026 (sar). Modified on 10/7/2026 (sar). (Entered: 10/07/2026)",
+        "summary": "“MOTION for Ross Edward Kimbarovsky to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33572824. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Attack…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "480807897",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "42",
+        "date": "2026-09-17",
+        "raw_text": "NOTICE OF APPEARANCE by Stephen Stich Match on behalf of Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard..(Match, Stephen) (Entered: 09/17/2026)",
+        "summary": "“NOTICE OF APPEARANCE by Stephen Stich Match on behalf of Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "478452777",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "41",
+        "date": "2026-09-17",
+        "raw_text": "LETTER addressed to Judge Loretta A. Preska from Andrew H. Schapiro dated 09/17/2026 re: Request to Relate Case. Document filed by Uncharted Labs, Inc...(Schapiro, Andrew) (Entered: 09/17/2026)",
+        "summary": "“LETTER addressed to Judge Loretta A. Preska from Andrew H. Schapiro dated 09/17/2026 re: Request to Relate Case. Document filed by Uncharted Labs, Inc...(Schapiro, Andrew)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "478428123",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "40",
+        "date": "2026-09-12",
+        "raw_text": "CASE TRANSFERRED IN from the United States District Court - District of Illinois Northern; Case Number: 1:25-cv-12613. Original file certified copy of transfer order and docket entries received. (Entered: 09/12/2026)",
+        "summary": "“CASE TRANSFERRED IN from the United States District Court - District of Illinois Northern; Case Number: 1:25-cv-12613. Original file certified copy of transfer order and docket entries received.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "477784662",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "26",
+        "date": "2026-01-15",
+        "raw_text": "MINUTE entry before the Honorable Sara L. Ellis: The Court grants Defendant's motion for extension of time to answer or otherwise plead 24 . Defendant's responsive pleading is due by 2/6/2026. The Court strikes the status date set for 5/12/2026 and resets it to 2/11/2026 at 9:30 AM. The parties should file a revised joint initial status report by 2/4/2026 and include a proposed briefing schedule if Defendant is responding by way of a motion to dismiss as well as the parties' respective positions on staying discovery pending ruling on any motion to dismiss. Emailed notice. (ecw, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 01/15/2026)",
+        "summary": "“MINUTE entry before the Honorable Sara L. Ellis: The Court grants Defendant's motion for extension of time to answer or otherwise plead 24 . Defendant's responsive pleading is due by 2/6/2026. The Court…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471414",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "25",
+        "date": "2026-01-12",
+        "raw_text": "NOTICE of Motion by Bevin Megan Brennan for presentment of extension of time 24 before Honorable Sara L. Ellis on 1/15/2026 at 01:45 PM. (Brennan, Bevin) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 01/12/2026)",
+        "summary": "“NOTICE of Motion by Bevin Megan Brennan for presentment of extension of time 24 before Honorable Sara L. Ellis on 1/15/2026 at 01:45 PM. (Brennan, Bevin) [Transferred from Illinois Northern on 9/12/2026.]”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471413",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "24",
+        "date": "2026-01-12",
+        "raw_text": "MOTION by Defendant Uncharted Labs, Inc. for extension of time to Respond to Amended Complaint (Agreed) (Brennan, Bevin) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 01/12/2026)",
+        "summary": "Defendant Uncharted Labs, Inc. moved for an agreed extension of time to respond to the first amended complaint filed by plaintiffs.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471412",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "24",
+            "quote": "MOTION by Defendant Uncharted Labs, Inc. for extension of time to Respond to Amended Complaint (Agreed)"
+          },
+          {
+            "ref": "23",
+            "quote": "First AMENDED complaint by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz against All Defendants"
+          }
+        ]
+      },
+      {
+        "entry_number": "23",
+        "date": "2026-01-07",
+        "raw_text": "First AMENDED complaint by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz against All Defendants (Attachments: # 1 Exhibit Exhibit A to First Amended Complaint)(Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 01/07/2026)",
+        "summary": "Plaintiffs filed a first amended complaint against all defendants, superseding the original complaint.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471411",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "23",
+            "quote": "First AMENDED complaint by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz against All Defendants"
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT filed by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz"
+          }
+        ]
+      },
+      {
+        "entry_number": "22",
+        "date": "2026-01-02",
+        "raw_text": "NOTIFICATION of Affiliates pursuant to Local Rule 3.2 by Attack the Sound LLC (Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 01/02/2026)",
+        "summary": "“NOTIFICATION of Affiliates pursuant to Local Rule 3.2 by Attack the Sound LLC (Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.]”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471409",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "21",
+        "date": "2025-12-31",
+        "raw_text": "ANNUAL REMINDER: Pursuant to Local Rule 3.2 (Notification of Affiliates), any nongovernmental party, other than an individual or sole proprietorship, must file a statement identifying all its affiliates known to the party after diligent review or, if the party has identified no affiliates, then a statement reflecting that fact must be filed. An affiliate is defined as follows: any entity or individual owning, directly or indirectly (through ownership of one or more other entities), 5% or more of a party. The statement is to be electronically filed as a PDF in conjunction with entering the affiliates in CM/ECF as prompted. As a reminder to counsel, parties must supplement their statements of affiliates within thirty (30) days of any change in the information previously reported. This minute order is being issued to all counsel of record to remind counsel of their obligation to provide updated information as to additional affiliates if such updating is necessary. If counsel has any questions regarding this process, this LINK will provide additional information. Signed by the Honorable Virginia M. Kendall on 12/31/2025: Mailed notice. (tg, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 01/01/2026)",
+        "summary": "“ANNUAL REMINDER: Pursuant to Local Rule 3.2 (Notification of Affiliates), any nongovernmental party, other than an individual or sole proprietorship, must file a statement identifying all its affiliates known…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471408",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "20",
+        "date": "2025-12-18",
+        "raw_text": "MEMORANDUM by Uncharted Labs, Inc. in support of motion to dismiss, 19 (Attachments: # 1 Exhibit A, # 2 Exhibit B, # 3 Exhibit C, # 4 Exhibit D)(Schapiro, Andrew) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 12/18/2025)",
+        "summary": "Uncharted Labs, Inc. filed a memorandum in support of its motion to dismiss the complaint brought by David Woulard and other plaintiffs.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471407",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "20",
+            "quote": "MEMORANDUM by Uncharted Labs, Inc. in support of motion to dismiss"
+          },
+          {
+            "ref": "19",
+            "quote": "MOTION by Defendant Uncharted Labs, Inc. to dismiss for Lack of Personal Jurisdiction Pursuant to Fed. R. CIV. P. 12(b)(2), or In the Alternative, to Dismiss or Stay Pursuant to The First-Filed Doctrine, Or in The Alternative, to Transfer Venue Pursuant To 28 U.S.C. § 1404(a)"
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT filed by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz"
+          }
+        ]
+      },
+      {
+        "entry_number": "19",
+        "date": "2025-12-18",
+        "raw_text": "MOTION by Defendant Uncharted Labs, Inc. to dismiss for Lack of Personal Jurisdiction Pursuant to Fed. R. CIV. P. 12(b)(2), or In the Alternative, to Dismiss or Stay Pursuant to The First-Filed Doctrine, Or in The Alternative, to Transfer Venue Pursuant To 28 U.S.C. § 1404(a) (Schapiro, Andrew) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 12/18/2025)",
+        "summary": "Defendant Uncharted Labs, Inc. filed a motion to dismiss for lack of personal jurisdiction, or in the alternative to dismiss or stay under the first-filed doctrine, or in the alternative to transfer venue.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471406",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "19",
+            "quote": "MOTION by Defendant Uncharted Labs, Inc. to dismiss for Lack of Personal Jurisdiction Pursuant to Fed. R. CIV. P. 12(b)(2), or In the Alternative, to Dismiss or Stay Pursuant to The First-Filed Doctrine, Or in The Alternative, to Transfer Venue Pursuant To 28 U.S.C. § 1404(a)"
+          }
+        ]
+      },
+      {
+        "entry_number": "18",
+        "date": "2025-12-18",
+        "raw_text": "MINUTE entry before the Honorable Sara L. Ellis: The Court strikes the status date set for 12/18/2025 and resets it to 5/12/2026 at 9:30 AM for ruling on Defendant's motion to dismiss. The Court sets the following briefing schedule on Defendant's motion to dismiss: Plaintiffs' response is due by 1/23/2026 and Defendant's reply is due by 2/6/2026. The Court stays discovery pending ruling on Defendant's motion to dismiss. Attorneys/Parties should appear for the hearing by calling the Toll-Free Number: (650) 479-3207, Access Code: 2314 361 1508. Throughout the telephonic hearing, each speaker will be expected to identify themselves for the record before speaking. Please note that the conference call-in will be used by all cases that are on the court's calendar for the said date, therefore counsel must be in a quiet area while on the line and must have the telephone muted until your case is called. Members of the public and media will be able to call in to listen to this hearing (use toll-free number). Please be sure to keep your phone on mute when you are not speaking. Persons granted remote access to proceedings are reminded of the general prohibition against photographing, recording, and rebroadcasting court proceedings. Violation of these prohibitions may result in sanctions, including removal of court-issued media credentials, restricted entry to future hearings, denial of entry to future hearings, or any other sanctions deemed necessary by the Court. Emailed notice (rj, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 12/18/2025)",
+        "summary": "“MINUTE entry before the Honorable Sara L. Ellis: The Court strikes the status date set for 12/18/2025 and resets it to 5/12/2026 at 9:30 AM for ruling on Defendant's motion to dismiss. The Court sets the…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471404",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "17",
+        "date": "2025-12-15",
+        "raw_text": "MINUTE entry before the Honorable Sara L. Ellis: Telephone Conference set for 12/17/2025 is stricken and reset to 12/18/2025 at 1:30 PM by agreement of the parties. Attorneys/Parties should appear for the hearing by calling the Toll-Free Number: (650) 479-3207, Access Code: 2314 361 1508. Throughout the telephonic hearing, each speaker will be expected to identify themselves for the record before speaking. Please note that the conference call-in will be used by all cases that are on the court's calendar for the said date, therefore counsel must be in a quiet area while on the line and must have the telephone muted until your case is called. Members of the public and media will be able to call in to listen to this hearing (use toll-free number). Please be sure to keep your phone on mute when you are not speaking. Persons granted remote access to proceedings are reminded of the general prohibition against photographing, recording, and rebroadcasting court proceedings. Violation of these prohibitions may result in sanctions, including removal of court-issued media credentials, restricted entry to future hearings, denial of entry to future hearings, or any other sanctions deemed necessary by the Court. Emailed notice (rj, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 12/15/2025)",
+        "summary": "The court rescheduled the telephone conference in Woulard v. Uncharted Labs, Inc. from the date set in the earlier minute entry to a new date and time by agreement of the parties.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471403",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "17",
+            "quote": "Telephone Conference set for 12/17/2025 is stricken and reset to 12/18/2025 at 1:30 PM by agreement of the parties."
+          },
+          {
+            "ref": "3",
+            "quote": "The initial telephonic status conference in this matter is set for 12/17/2025 at 9:30 a.m."
+          }
+        ]
+      },
+      {
+        "entry_number": "16",
+        "date": "2025-12-10",
+        "raw_text": "STATUS Report Joint by Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard (Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 12/10/2025)",
+        "summary": "“STATUS Report Joint by Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard (Kimbarovsky, Ross) [Transferred from…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471402",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "15",
+        "date": "2025-11-11",
+        "raw_text": "MINUTE entry before the Honorable Sara L. Ellis: The Court grants Defendant's motion for extension of time to answer or otherwise plead 9 . Defendant's responsive pleading is due by 12/18/2025. The parties should include a proposed briefing schedule if any Defendant intends to file a motion to dismiss as well as the parties' positions on whether discovery should proceed pending ruling on any such motion. Emailed notice (rj, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 11/11/2025)",
+        "summary": "“MINUTE entry before the Honorable Sara L. Ellis: The Court grants Defendant's motion for extension of time to answer or otherwise plead 9 . Defendant's responsive pleading is due by 12/18/2025. The parties…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471401",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "14",
+        "date": "2025-11-06",
+        "raw_text": "NOTICE of Motion by Bevin Megan Brennan for presentment of motion for extension of time to file answer 13 before Honorable Sara L. Ellis on 11/12/2025 at 09:45 AM. (Brennan, Bevin) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 11/06/2025)",
+        "summary": "“NOTICE of Motion by Bevin Megan Brennan for presentment of motion for extension of time to file answer 13 before Honorable Sara L. Ellis on 11/12/2025 at 09:45 AM. (Brennan, Bevin) [Transferred from Illinois…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471400",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "13",
+        "date": "2025-11-06",
+        "raw_text": "MOTION by Defendant Uncharted Labs, Inc. for extension of time to file answer or respond to Complaint (Brennan, Bevin) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 11/06/2025)",
+        "summary": "Defendant Uncharted Labs, Inc. filed a motion for extension of time to file an answer or otherwise respond to the complaint filed by plaintiffs including David Woulard and others.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471399",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "13",
+            "quote": "MOTION by Defendant Uncharted Labs, Inc. for extension of time to file answer or respond to Complaint"
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT filed by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz"
+          }
+        ]
+      },
+      {
+        "entry_number": "12",
+        "date": "2025-11-05",
+        "raw_text": "MINUTE entry before the Honorable Sara L. Ellis: The Court grants Plaintiffs' motion to correct the case caption 7 . The Court directs the Clerk to correct the case caption to reflect Defendant as Uncharted Labs, Inc. Emailed notice (rj, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 11/05/2025)",
+        "summary": "“MINUTE entry before the Honorable Sara L. Ellis: The Court grants Plaintiffs' motion to correct the case caption 7 . The Court directs the Clerk to correct the case caption to reflect Defendant as Uncharted…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471396",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "11",
+        "date": "2025-11-04",
+        "raw_text": "ATTORNEY Appearance for Defendant Unchartered Labs, Inc. by Bevin Megan Brennan (Brennan, Bevin) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 11/04/2025)",
+        "summary": "“ATTORNEY Appearance for Defendant Unchartered Labs, Inc. by Bevin Megan Brennan (Brennan, Bevin) [Transferred from Illinois Northern on 9/12/2026.]”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471395",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "10",
+        "date": "2025-11-04",
+        "raw_text": "ATTORNEY Appearance for Defendant Unchartered Labs, Inc. by Andrew H. Schapiro (Schapiro, Andrew) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 11/04/2025)",
+        "summary": "“ATTORNEY Appearance for Defendant Unchartered Labs, Inc. by Andrew H. Schapiro (Schapiro, Andrew) [Transferred from Illinois Northern on 9/12/2026.]”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471394",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "9",
+        "date": "2025-10-29",
+        "raw_text": "SUMMONS Returned Executed by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz as to Unchartered Labs, Inc. on 10/28/2025, answer due 11/18/2025. (Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 10/29/2025)",
+        "summary": "“SUMMONS Returned Executed by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz as to Unchartered Labs, Inc. on…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471392",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "8",
+        "date": "2025-10-28",
+        "raw_text": "NOTICE of Motion by Ross Edward Kimbarovsky for presentment of motion for miscellaneous relief, 7 before Honorable Sara L. Ellis on 11/5/2025 at 09:45 AM. (Attachments: # 1 Exhibit Motion, # 2 Exhibit Ex A to Motion)(Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 10/28/2025)",
+        "summary": "“NOTICE of Motion by Ross Edward Kimbarovsky for presentment of motion for miscellaneous relief, 7 before Honorable Sara L. Ellis on 11/5/2025 at 09:45 AM.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471391",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "7",
+        "date": "2025-10-21",
+        "raw_text": "MOTION by Plaintiffs Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard to Correct Case Caption And Direct the Clerk to Correct the Docket (Attachments: # 1 Exhibit Exhibit A)(Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 10/21/2025)",
+        "summary": "Plaintiffs Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, and David Woulard moved to correct the case caption and direct the clerk to correct the docket.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471390",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "7",
+            "quote": "MOTION by Plaintiffs Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard to Correct Case Caption And Direct the Clerk to Correct the Docket"
+          }
+        ]
+      },
+      {
+        "entry_number": "6",
+        "date": "2025-10-21",
+        "raw_text": "NOTICE by All Plaintiffs re complaint, 1 Notice of Errata re: ECF No. 1 (Attachments: # 1 Exhibit Exhibit A)(Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 10/21/2025)",
+        "summary": "“NOTICE by All Plaintiffs re complaint, 1 Notice of Errata re: ECF No. 1”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471389",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "5",
+        "date": "2025-10-20",
+        "raw_text": "SUMMONS Issued (Court Participant) as to Defendant Unchartered Labs, Inc. (axk, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 10/20/2025)",
+        "summary": "“SUMMONS Issued (Court Participant) as to Defendant Unchartered Labs, Inc. (axk, ) [Transferred from Illinois Northern on 9/12/2026.]”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471388",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "4",
+        "date": "2025-10-17",
+        "raw_text": "SUMMONS Submitted (Court Participant) for defendant(s) Uncharted Labs d/b/a Udio.com by Plaintiffs Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun Singh, Maatkara Wilson, David Woulard (Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 10/17/2025)",
+        "summary": "“SUMMONS Submitted (Court Participant) for defendant(s) Uncharted Labs d/b/a Udio.com by Plaintiffs Attack the Sound LLC, James Burjek, Stan Burjek, Berk Ergoz, Magnus Fiennes, Hamza Jilani, Michael Mell, Arjun…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471386",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "3",
+        "date": "2025-10-17",
+        "raw_text": "MINUTE entry before the Honorable Sara L. Ellis: The initial telephonic status conference in this matter is set for 12/17/2025 at 9:30 a.m. The parties are directed to review the procedures and requirements for this conference on Judge Ellis's web site and to submit the required Initial Status Report by 12/10/2025. Attorneys/Parties should appear for the hearing by calling the Toll-Free Number: (650) 479-3207, Access Code: 2314 361 1508. Throughout the telephonic hearing, each speaker will be expected to identify themselves for the record before speaking. Please note that the conference call-in will be used by all cases that are on the court's calendar for the said date, therefore counsel must be in a quiet area while on the line and must have the telephone muted until your case is called. Members of the public and media will be able to call in to listen to this hearing (use toll-free number). Please be sure to keep your phone on mute when you are not speaking. Persons granted remote access to proceedings are reminded of the general prohibition against photographing, recording, and rebroadcasting court proceedings. Violation of these prohibitions may result in sanctions, including removal of court-issued media credentials, restricted entry to future hearings, denial of entry to future hearings, or any other sanctions deemed necessary by the Court. Emailed notice (rj, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 10/17/2025)",
+        "summary": "The court scheduled an initial telephonic status conference in Woulard v. Uncharted Labs, Inc., with parties directed to submit a required Initial Status Report before the conference date.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471385",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "3",
+            "quote": "The initial telephonic status conference in this matter is set for 12/17/2025 at 9:30 a.m. The parties are directed to review the procedures and requirements for this conference on Judge Ellis's web site and to submit the required Initial Status Report by 12/10/2025."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT filed by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz"
+          }
+        ]
+      },
+      {
+        "entry_number": "2",
+        "date": "2025-10-16",
+        "raw_text": "MAILED Copyright report to Registrar, Washington DC (lj, ) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 10/16/2025)",
+        "summary": "“MAILED Copyright report to Registrar, Washington DC (lj, ) [Transferred from Illinois Northern on 9/12/2026.]”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471382",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2025-10-15",
+        "raw_text": "COMPLAINT filed by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz; Jury Demand. Filing fee $ 405, receipt number CILNDC-24204184. (Attachments: # 1 Exhibit Exhibit A to Complaint, # 2 Civil Cover Sheet Civil Cover Sheet + Attachment)(Kimbarovsky, Ross) [Transferred from Illinois Northern on 9/12/2026.] (Entered: 10/15/2025)",
+        "summary": "Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, and Berk Ergoz filed a complaint against Uncharted Labs, Inc. with a jury demand.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "486471379",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "1",
+            "quote": "COMPLAINT filed by Hamza Jilani, Stan Burjek, Maatkara Wilson, Magnus Fiennes, Attack the Sound LLC, Arjun Singh, David Woulard, James Burjek, Michael Mell, Berk Ergoz; Jury Demand."
+          }
+        ]
       }
     ],
     "source": "courtlistener",
@@ -27186,62 +28193,58 @@
     "last_updated": "2026-12-16",
     "discovered_date": "2026-12-16",
     "brief": {
-      "label": "Case transferred",
-      "stage": "motion_practice",
-      "method": "record",
-      "issue": "",
-      "issue_refs": [],
-      "development": "The Illinois court sent Woulard’s case against Uncharted Labs to the Southern District of New York. Judge Ellis denied dismissal without prejudice.",
-      "effect": "The order lets Uncharted Labs renew its motion to dismiss in New York, where the court assigned the case to Judge Preska.",
-      "limit": "The transfer entries do not say whether the company renewed the motion or how a New York judge would decide it.",
-      "focus": "39",
-      "refs": [
-        "39",
-        "36",
-        "486471432"
+      "label": "Court entry",
+      "stage": "unknown",
+      "method": "excerpt",
+      "issue": "The complaint includes a jury demand.",
+      "issue_refs": [
+        "1"
       ],
-      "date": "2026-09-08",
-      "latest": "2026-10-07",
-      "count": 19,
+      "development": "“OPINION and ORDER Signed by the Honorable Sara L. Ellis on 8/3/2026. Mailed notice (qrtr, ) [Transferred from Illinois Northern on 9/12/2026.]”",
+      "effect": "The entry records court activity.",
+      "limit": "The order or minutes are needed to determine the precise scope and effect.",
+      "focus": "38",
+      "refs": [
+        "38"
+      ],
+      "date": "2026-08-03",
+      "latest": "2026-10-29",
+      "count": 58,
       "status_ref": null,
-      "coverage": "partial"
+      "coverage": "limited"
     },
-    "plain_language_summary": "Sep 8, 2026 · The Illinois court sent Woulard’s case against Uncharted Labs to the Southern District of New York. Judge Ellis denied dismissal without prejudice.",
+    "plain_language_summary": "Aug 3, 2026 · “OPINION and ORDER Signed by the Honorable Sara L. Ellis on 8/3/2026. Mailed notice (qrtr, ) [Transferred from Illinois Northern on 9/12/2026.]”",
     "case_intelligence": {
-      "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Case transferred",
-      "why_it_matters": "The order lets Uncharted Labs renew its motion to dismiss in New York, where the court assigned the case to Judge Preska.",
-      "latest_change": "The Illinois court sent Woulard’s case against Uncharted Labs to the Southern District of New York. Judge Ellis denied dismissal without prejudice.",
-      "latest_meaningful_event": "The Illinois court sent Woulard’s case against Uncharted Labs to the Southern District of New York. Judge Ellis denied dismissal without prejudice.",
-      "latest_meaningful_event_date": "2026-09-08",
+      "case_theory": "The complaint includes a jury demand.",
+      "current_posture": "Court entry",
+      "why_it_matters": "The entry records court activity.",
+      "latest_change": "“OPINION and ORDER Signed by the Honorable Sara L. Ellis on 8/3/2026. Mailed notice (qrtr, ) [Transferred from Illinois Northern on 9/12/2026.]”",
+      "latest_meaningful_event": "“OPINION and ORDER Signed by the Honorable Sara L. Ellis on 8/3/2026. Mailed notice (qrtr, ) [Transferred from Illinois Northern on 9/12/2026.]”",
+      "latest_meaningful_event_date": "2026-08-03",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "motion_practice",
+      "procedural_stage": "unknown",
       "pending_motion_or_next_event": null,
       "related_cases": [],
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "missing_information": [
-        "The transfer entries do not say whether the company renewed the motion or how a New York judge would decide it."
+        "The order or minutes are needed to determine the precise scope and effect."
       ],
       "source_references": [
         {
-          "entry_number": "36",
+          "entry_number": "1",
+          "date": "2025-10-15"
+        },
+        {
+          "entry_number": "38",
           "date": "2026-08-03"
-        },
-        {
-          "entry_number": "39",
-          "date": "2026-09-08"
-        },
-        {
-          "entry_number": "486471432",
-          "date": "2026-09-12"
         }
       ]
     },
-    "docket_backlog": true
+    "docket_last_checked": "2026-12-16"
   },
   {
     "id": "bishop-v-uncharted-labs-inc",
@@ -27488,6 +28491,21 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "480500416",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-10-02",
+        "raw_text": "COMPLAINT against Microsoft Corporation, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI Holdings, LLC, OpenAI LP, OpenAI OpCo, LLC, OpenAI, Inc., OpenAI, LLC ( Filing fee $ 405 receipt number AMSSDC-6189933), filed by Emmerich Newspapers, Inc., Coopwood Media Group, Inc., Coopwood Magazine, Inc., Coopwood Publishing Group, Inc., Ojai Media, LLC, Coopwood Newspapers, Inc. (Attachments: # 1 Civil Cover Sheet)(CO) (Entered: 10/05/2026)",
+        "summary": "Emmerich Newspapers, Inc. and related plaintiffs filed a complaint against Microsoft Corporation and multiple OpenAI entities.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "480488479",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against Microsoft Corporation, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI Holdings, LLC, OpenAI LP, OpenAI OpCo, LLC, OpenAI, Inc., OpenAI, LLC"
+          }
+        ]
       }
     ],
     "source": "courtlistener",
@@ -27512,7 +28530,7 @@
       ],
       "date": "2026-12-08",
       "latest": "2026-12-08",
-      "count": 14,
+      "count": 15,
       "status_ref": null,
       "coverage": "partial"
     },
@@ -27555,7 +28573,7 @@
         }
       ]
     },
-    "docket_backlog": true
+    "docket_last_checked": "2026-12-16"
   },
   {
     "id": "emmerich-newspapers-inc-v-microsoft-corporation-2",
@@ -27570,7 +28588,7 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Multidistrict litigation",
+    "procedural_posture": "Court entry",
     "parties": {
       "plaintiff": "Emmerich Newspapers, Inc.",
       "defendant": "Microsoft Corporation"
@@ -27729,6 +28747,60 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "488951383",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "19",
+        "date": "2026-12-11",
+        "raw_text": "MDL CASE TRANSFERRED IN from the United States District Court - District of Mississippi Southern; Case Number: 3:26-cv-00791. Original file certified copy of transfer order and docket entries received. Modified on 12/11/2026 (tro). (Entered: 12/11/2026)",
+        "summary": "“MDL CASE TRANSFERRED IN from the United States District Court - District of Mississippi Southern; Case Number: 3:26-cv-00791. Original file certified copy of transfer order and docket entries received.…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488835103",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "10",
+        "date": "2026-10-12",
+        "raw_text": "SUMMONS Returned Executed by Coopwood Publishing Group, Inc., Emmerich Newspapers, Inc., Coopwood Media Group, Inc., Ojai Media, LLC, Coopwood Magazine, Inc., Coopwood Newspapers, Inc.. OpenAI LP served on 10/9/2026, answer due 10/30/2026. (Barrett, John) [Transferred from Mississippi Southern on 12/11/2026.] (Entered: 10/12/2026)",
+        "summary": "“SUMMONS Returned Executed by Coopwood Publishing Group, Inc., Emmerich Newspapers, Inc., Coopwood Media Group, Inc., Ojai Media, LLC, Coopwood Magazine, Inc., Coopwood Newspapers, Inc.. OpenAI LP served on…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488951382",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "9",
+        "date": "2026-10-12",
+        "raw_text": "SUMMONS Returned Executed by Ojai Media, LLC, Coopwood Media Group, Inc., Coopwood Newspapers, Inc., Coopwood Magazine, Inc., Coopwood Publishing Group, Inc., Emmerich Newspapers, Inc.. OpenAI Holdings, LLC served on 10/9/2026, answer due 10/30/2026. (Barrett, John) [Transferred from Mississippi Southern on 12/11/2026.] (Entered: 10/12/2026)",
+        "summary": "“SUMMONS Returned Executed by Ojai Media, LLC, Coopwood Media Group, Inc., Coopwood Newspapers, Inc., Coopwood Magazine, Inc., Coopwood Publishing Group, Inc., Emmerich Newspapers, Inc.. OpenAI Holdings, LLC…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488951380",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "8",
+        "date": "2026-10-12",
+        "raw_text": "SUMMONS Returned Executed by Coopwood Newspapers, Inc., Ojai Media, LLC, Coopwood Magazine, Inc., Coopwood Media Group, Inc., Coopwood Publishing Group, Inc., Emmerich Newspapers, Inc.. OpenAI Group PBC served on 10/9/2026, answer due 10/30/2026. (Barrett, John) [Transferred from Mississippi Southern on 12/11/2026.] (Entered: 10/12/2026)",
+        "summary": "“SUMMONS Returned Executed by Coopwood Newspapers, Inc., Ojai Media, LLC, Coopwood Magazine, Inc., Coopwood Media Group, Inc., Coopwood Publishing Group, Inc., Emmerich Newspapers, Inc.. OpenAI Group PBC served…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488951376",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "7",
+        "date": "2026-10-12",
+        "raw_text": "SUMMONS Returned Executed by Coopwood Publishing Group, Inc., Coopwood Media Group, Inc., Emmerich Newspapers, Inc., Coopwood Magazine, Inc., Ojai Media, LLC, Coopwood Newspapers, Inc.. OpenAI GP, LLC served on 10/9/2026, answer due 10/30/2026. (Barrett, John) [Transferred from Mississippi Southern on 12/11/2026.] (Entered: 10/12/2026)",
+        "summary": "“SUMMONS Returned Executed by Coopwood Publishing Group, Inc., Coopwood Media Group, Inc., Emmerich Newspapers, Inc., Coopwood Magazine, Inc., Ojai Media, LLC, Coopwood Newspapers, Inc.. OpenAI GP, LLC served…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488951375",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "6",
+        "date": "2026-10-12",
+        "raw_text": "SUMMONS Returned Executed by Coopwood Media Group, Inc., Emmerich Newspapers, Inc., Coopwood Publishing Group, Inc., Ojai Media, LLC, Coopwood Newspapers, Inc., Coopwood Magazine, Inc.. OAI Corporation, LLC served on 10/9/2026, answer due 10/30/2026. (Barrett, John) [Transferred from Mississippi Southern on 12/11/2026.] (Entered: 10/12/2026)",
+        "summary": "“SUMMONS Returned Executed by Coopwood Media Group, Inc., Emmerich Newspapers, Inc., Coopwood Publishing Group, Inc., Ojai Media, LLC, Coopwood Newspapers, Inc., Coopwood Magazine, Inc.. OAI Corporation, LLC…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488951374",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
@@ -27736,58 +28808,48 @@
     "last_updated": "2026-12-16",
     "discovered_date": "2026-12-16",
     "brief": {
-      "label": "Multidistrict litigation",
-      "stage": "motion_practice",
-      "method": "record",
+      "label": "Court entry",
+      "stage": "unknown",
+      "method": "excerpt",
       "issue": "",
       "issue_refs": [],
-      "development": "The New York court linked the Emmerich Newspapers case transferred from Mississippi to multidistrict litigation before Judge Stein.",
-      "effect": "This docket continues the Mississippi lawsuit. The clerk associated it with the group of cases under number 25-md-03143.",
-      "limit": "The docket entries do not identify which issues the court will handle jointly or decide any publisher’s claims.",
-      "focus": "488951399",
+      "development": "“CERTIFIED COPY OF CONDITIONAL TRANSFER ORDER: Transferring this case to the Southern District of New York and assigned to Honorable Sidney H. Stein. (CO) [Transferred from Mississippi Southern on 12/11/2026.]”",
+      "effect": "The entry records court activity.",
+      "limit": "The order or minutes are needed to determine the precise scope and effect.",
+      "focus": "18",
       "refs": [
-        "488951399",
-        "488951398",
         "18"
       ],
-      "date": "2026-12-11",
+      "date": "2026-12-08",
       "latest": "2026-12-11",
-      "count": 16,
+      "count": 22,
       "status_ref": null,
-      "coverage": "partial"
+      "coverage": "limited"
     },
-    "plain_language_summary": "Dec 11, 2026 · The New York court linked the Emmerich Newspapers case transferred from Mississippi to multidistrict litigation before Judge Stein.",
+    "plain_language_summary": "Dec 8, 2026 · “CERTIFIED COPY OF CONDITIONAL TRANSFER ORDER: Transferring this case to the Southern District of New York and assigned to Honorable Sidney H. Stein. (CO) [Transferred from Mississippi Southern on 12/11/2026.]”",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Multidistrict litigation",
-      "why_it_matters": "This docket continues the Mississippi lawsuit. The clerk associated it with the group of cases under number 25-md-03143.",
-      "latest_change": "The New York court linked the Emmerich Newspapers case transferred from Mississippi to multidistrict litigation before Judge Stein.",
-      "latest_meaningful_event": "The New York court linked the Emmerich Newspapers case transferred from Mississippi to multidistrict litigation before Judge Stein.",
-      "latest_meaningful_event_date": "2026-12-11",
+      "current_posture": "Court entry",
+      "why_it_matters": "The entry records court activity.",
+      "latest_change": "“CERTIFIED COPY OF CONDITIONAL TRANSFER ORDER: Transferring this case to the Southern District of New York and assigned to Honorable Sidney H. Stein. (CO) [Transferred from Mississippi Southern on 12/11/2026.]”",
+      "latest_meaningful_event": "“CERTIFIED COPY OF CONDITIONAL TRANSFER ORDER: Transferring this case to the Southern District of New York and assigned to Honorable Sidney H. Stein. (CO) [Transferred from Mississippi Southern on 12/11/2026.]”",
+      "latest_meaningful_event_date": "2026-12-08",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "motion_practice",
+      "procedural_stage": "unknown",
       "pending_motion_or_next_event": null,
       "related_cases": [],
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "missing_information": [
-        "The docket entries do not identify which issues the court will handle jointly or decide any publisher’s claims."
+        "The order or minutes are needed to determine the precise scope and effect."
       ],
       "source_references": [
         {
           "entry_number": "18",
           "date": "2026-12-08"
-        },
-        {
-          "entry_number": "488951398",
-          "date": "2026-12-11"
-        },
-        {
-          "entry_number": "488951399",
-          "date": "2026-12-11"
         }
       ]
     },
