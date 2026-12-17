@@ -187,7 +187,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73020880/beaulier-v-meta-platforms-inc/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-17",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Case schedule",
@@ -2324,7 +2324,7 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Party proposal",
+    "procedural_posture": "Briefing",
     "parties": {
       "plaintiff": "Chicken Soup for the Soul, LLC",
       "defendant": "Meta Platforms Inc."
@@ -2699,21 +2699,266 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "488998429",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "206",
+        "date": "2026-12-17",
+        "raw_text": "Administrative Motion to File Under Seal Declaration of Bassim Hamadeh in Connection with Plaintiffs' Motion for Partial Summary Judgment filed by Chicken Soup for the Soul, LLC. (Attachments: # 1 Declaration of Bassim Hamadeh in Relation to Plaintiffs' Administrative Motion to Seal, # 2 Exhibit A - Declaration of Bassim Hamadeh in Relation to Plaintiffs' Administrative Motion to Seal [FILED UNDER SEAL], # 3 Proposed Order)(Brannen, Elizabeth) (Filed on 12/17/2026) (Entered: 12/17/2026)",
+        "summary": "“Administrative Motion to File Under Seal Declaration of Bassim Hamadeh in Connection with Plaintiffs' Motion for Partial Summary Judgment filed by Chicken Soup for the Soul, LLC.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489467300",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "205",
+        "date": "2026-12-16",
+        "raw_text": "EXHIBITS re 204 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Motion for Partial Summary Judgment filed byChicken Soup for the Soul, LLC. (Attachments: # 1 Brannen Decl. Ex. 62 - Grosul Dep. Ex. 23, # 2 Brannen Decl. Ex. 63 - Meta Data Licensing Budget (META_CCC_00031690), # 3 Brannen Decl. Ex. 64 - Venus Dep. Ex. 24B, # 4 Brannen Decl. Ex. 65 - Grosul Dep. Tr. Excerpts, # 5 Brannen Decl. Ex. 66 - Meta Resp. & Objs. to Cambronne 1st RFAs (6.26.26), # 6 Brannen Decl. Ex. 67 - Meta Resp. & Objs. to Chicken Soup 1st RFAs (6.22.26), # 7 Brannen Decl. Ex. 68 - Meta Resp. & Objs. to Cognella 1st RFAs (6.22.26), # 8 Brannen Decl. Ex. 69 - Hamadeh Dep. Tr. Excerpts, # 9 Brannen Decl. Ex. 70 - Publisher Price Quote for AI Training Rights (META_EM_CCC_K_00922048), # 10 Brannen Decl. Ex. 71 - Publisher Price Quote for AI Training Rights (META_EM_CCC_K_00729349), # 11 Brannen Decl. Ex. 72 - Taylor & Francis Data Form (META_EM_CCC_K_00932987), # 12 Brannen Decl. Ex. 73 - Publisher Price Quote for AI Training Rights (META_CCC_00011484), # 13 Brannen Decl. Ex. 74 - Meta Standard Data License Agreement (META_EM_CCC_K_00724917), # 14 Brannen Decl. Ex. 75 - Meta Gen AI Publisher Deals Term Sheet (META_KADRE_CCC_00237617), # 15 Brannen Decl. Ex. 76 - Wang Dep. Ex. 35 (META_EM_CCC_K_00042715), # 16 Brannen Decl. Ex. 77 - Foss Dep. Tr. Excerpts, # 17 Brannen Decl. Ex. 78 - Meta News Content License Agreement (META_EM_CCC_K_00896779), # 18 Brannen Decl. Ex. 79 - Meta Doc re Licensing and Fair Use (META_CCC_00031689), # 19 Brannen Decl. Ex. 80 - Meta Doc re Licensing and Fair Use (META_EM_CCC_K_00963834), # 20 Brannen Decl. Ex. 81 - Meta Doc re Licensing and Fair Use (META_EM_CCC_K_00911235), # 21 Brannen Decl. Ex. 82 - Meta Doc re Llama 4 Goals (META_KADRE_CCC_00172959), # 22 Brannen Decl. Ex. 84 - Beldock 30(b)(6) Dep. Ex. 6, # 23 Brannen Decl. Ex. 89 - Sankararman Dep. Ex. 2 (META_KADRE_CCC_00235739), # 24 Brannen Decl. Ex. 90 - Meta Doc re IP Risk of Model Outputs (META_EM_CCC_K_16231687), # 25 Brannen Decl. Ex. 91 - Meta Doc re IP Risk of Model Outputs (META_EM_CCC_K_03082521), # 26 Brannen Decl. Ex. 92 - Meta Doc re IP Risk of Model Outputs (META_EM_CCC_K_00040104), # 27 Brannen Decl. Ex. 93 - Zuckerberg Dep. Ex. 13 (META_EM_CCC_K_01244310), # 28 Brannen Decl. Ex. 96 - Scissors 30(b)(1) Dep. Tr. Excerpts, # 29 Brannen Decl. Ex. 98 - Meta Employee Communication re Copyright (META_KADRE_CCC_00238836), # 30 Brannen Decl. Ex. 99 - Venus Dep. Tr. Excerpts, # 31 Brannen Decl. Ex. 103 - Berger Reply Expert Rpt. (11.13.26), # 32 Brannen Decl. Ex. 104 - Berger Opening Expert Rpt. (10.2.26), # 33 Brannen Decl. Ex. 107 - Tucker Rebuttal Expert Rpt. (10.30.26), # 34 Brannen Decl. Ex. 108 - Meta Doc re Licensing and Fair Use (META_EM_CCC_K_00941132), # 35 Brannen Decl. Ex. 109 - Meta Doc re Licensing and Fair Use (META_EM_CCC_K_00963979), # 36 Brannen Decl. Ex. 110 - Meta Doc re Licensing and Fair Use (META_EM_CCC_K_15071127), # 37 Brannen Decl. Ex. 111 - Meta Doc re Licensing and Fair Use (META_EM_CCC_K_15071332), # 38 Choffnes Decl. Ex. A - Corrected Expert Report, # 39 Choffnes Decl. Ex. B - Rebuttal Expert Report, # 40 Choffnes Decl. Ex. C - Reply Expert Report, # 41 Choffnes Decl. Ex. D - Errata to Expert Reports, # 42 Malackowski Decl. Ex. A - Rebuttal Expert Report and Appendices, # 43 Dhillon Decl. Ex. A - Opening Expert Report, # 44 Dhillon Decl. Ex. B - Rebuttal Expert Report, # 45 Dhillon Decl. Ex. C - Reply Expert Report)(Related document(s) 204 ) (Brannen, Elizabeth) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "“EXHIBITS re 204 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Motion for Partial Summary Judgment filed byChicken Soup for the Soul, LLC.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489467058",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "204",
+        "date": "2026-12-16",
+        "raw_text": "Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Motion for Partial Summary Judgment filed by Chicken Soup for the Soul, LLC. (Attachments: # 1 Declaration of Lauren Martin in Support of Admin. Mot. to Consider, # 2 2026.12.16 SEALED Plaintiffs' Motion for Summary Judgment (Redactions Highlighted), # 3 Brannen Decl. Ex. 7 - Meta Doc re AI Investment Plans (META_EM_CCC_K_02560096), # 4 Brannen Decl. Ex. 8 - Zuckerberg Dep. Tr. Excerpts, # 5 Brannen Decl. Ex. 9 - Meta GenAI Revenue Projections (META_EM_CCC_K_01120190), # 6 Brannen Decl. Ex. 10 - Meta 4th Supp. Resp. to Chicken Soup 1st Interrogs. (12.9.26), # 7 Brannen Decl. Ex. 11 - Beldock 30(b)(1) Dep. Ex. 12 (META_EM_CCC_K_01271719), # 8 Brannen Decl. Ex. 13 - Berger Dep. Tr. Excerpts, # 9 Brannen Decl. Ex. 14 - Beldock 30(b)(6) Dep. Tr. Excerpts, # 10 Brannen Decl. Ex. 15 - Sundararajan Expert Rpt, # 11 Brannen Decl. Ex. 18 - Meta Doc re Llama Downloads (META_EM_CCC_K_16167909), # 12 Brannen Decl. Ex. 19 - Sankararman Dep. Tr. Excerpts, # 13 Brannen Decl. Ex. 20 - Zhang Dep. Tr. Excerpts, # 14 Brannen Decl. Ex. 21 - Beldock 30(b)(1) Dep. Tr. Excerpts, # 15 Brannen Decl. Ex. 22 - Bilmes Opening Expert Rpt., # 16 Brannen Decl. Ex. 23 - Cox Dep. Tr. Excerpts, # 17 Brannen Decl. Ex. 24 - Zuckerberg Dep. Ex. 9 (META_EM_CCC_K_00915375), # 18 Brannen Decl. Ex. 31 - Roller Dep. Ex. 3 (META_KADREY_00254958), # 19 Brannen Decl. Ex. 32 - Roller Dep. Ex. 11 (META_KADREY_00243366), # 20 Brannen Decl. Ex. 34 - Grosul Dep. Ex. 5 (META_EM_CCC_K_00941453), # 21 Brannen Decl. Ex. 35 - Grosul Dep. Ex. 2 (META_EM_CCC_K_00933565), # 22 Brannen Decl. Ex. 36 - Meta Doc re LibGen and Anna's Archive (META_CCC_00014015), # 23 Brannen Decl. Ex. 37 - Kambadur Dep. Ex. 11 (META_ENTRE_KADRE_00255016), # 24 Brannen Decl. Ex. 38 - Meta Resp. & Objs. to Pls.' 2d RFAs (8.31.26), # 25 Brannen Decl. Ex. 39 - Meta Doc re The Pile Dataset (META_KADRE_CCC_00252295), # 26 Brannen Decl. Ex. 41 - Roller Dep. Tr. Excerpts, # 27 Brannen Decl. Ex. 42 - Civin Dep. Tr. Excerpts, # 28 Brannen Decl. Ex. 43 - Kambadur Dep. Tr. Excerpts, # 29 Brannen Decl. Ex. 44 - Kambadur Dep. Ex. 8 (META_ENTRE_KADREY_00161213), # 30 Brannen Decl. Ex. 45 - Meta Doc re Approval to Ingest Annas Archive (META_KADRE_CCC_00204707), # 31 Brannen Decl. Ex. 46 - Wang Dep. Tr. Excerpts, # 32 Brannen Decl. Ex. 47 - Frederiksen-Cross Dep. Tr. Excerpts, # 33 Brannen Decl. Ex. 48 - Grosul Dep. Ex. 4 (META_EM_CCC_K_00936825), # 34 Brannen Decl. Ex. 49 - Grosul Dep. Ex. 22 (META_ENTRE_KADREY_00173041), # 35 Brannen Decl. Ex. 50 - Lindsay 30(b)(6) Dep. Tr. Excerpts, # 36 Brannen Decl. Ex. 51 - Meta 4th Supp. Resp. to Cambronne 1st Interrogs. (12.9.26), # 37 Brannen Decl. Ex. 52 - Meta 4th Supp. Resp. to Cognella 1st Interrogs. (12.9.26), # 38 Brannen Decl. Ex. 53 - Grosul Dep. Ex. 18 (META_EM_CCC_K_00948453), # 39 Brannen Decl. Ex. 54 - Cox Dep. Ex. 2 (META_EM_CCC_K_15075002), # 40 Brannen Decl. Ex. 55 - Cox Dep. Ex. 4 (META_EM_CCC_K_15074995), # 41 Brannen Decl. Ex. 56 - Beldock 30(b)(1) Dep. Ex. 11A (META_EM_CCC_K_01273686), # 42 Brannen Decl. Ex. 57 - Beldock 30(b)(6) Dep. Ex. 10, # 43 Brannen Decl. Ex. 58 - Meta Golden List of Books to Acquire (META_ENTRE_CCC_00025337), # 44 Brannen Decl. Ex. 60 - Consolidated Golden Domain Spreadsheet Excerpt (META_EM_CCC_K_00525801), # 45 Brannen Decl. Ex. 61 - Wang Dep. Ex. 36)(Brannen, Elizabeth) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "“Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Motion for Partial Summary Judgment filed by Chicken Soup for the Soul, LLC.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489466673",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "203",
+        "date": "2026-12-16",
+        "raw_text": "Declaration of Paramveer Dhillon in Support of 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC. (Attachments: # 1 Dhillon Decl. Ex. A - Filed Under Seal, # 2 Dhillon Decl. Ex. B - Filed Under Seal, # 3 Dhillon Decl. Ex. C - Filed Under Seal)(Related document(s) 195 ) (Brannen, Elizabeth) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "Chicken Soup for the Soul, LLC filed the Declaration of Paramveer Dhillon in support of its motion for partial summary judgment against Meta Platforms Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489466187",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "203",
+            "quote": "Declaration of Paramveer Dhillon in Support of 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC."
+          },
+          {
+            "ref": "195",
+            "quote": "MOTION for Partial Summary Judgment filed by Chicken Soup for the Soul, LLC."
+          }
+        ]
+      },
+      {
+        "entry_number": "202",
+        "date": "2026-12-16",
+        "raw_text": "Declaration of James E. Malackowski in Support of 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC. (Attachments: # 1 Malackowski Decl. Ex. A - Filed Under Seal)(Related document(s) 195 ) (Brannen, Elizabeth) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "Chicken Soup for the Soul, LLC filed the Declaration of James E. Malackowski in support of its motion for partial summary judgment against Meta Platforms Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489466188",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "202",
+            "quote": "Declaration of James E. Malackowski in Support of 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC."
+          },
+          {
+            "ref": "195",
+            "quote": "MOTION for Partial Summary Judgment filed by Chicken Soup for the Soul, LLC."
+          }
+        ]
+      },
+      {
+        "entry_number": "201",
+        "date": "2026-12-16",
+        "raw_text": "Declaration of David R. Choffnes in Support of 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC. (Attachments: # 1 Choffnes Decl. Ex. A - Filed Under Seal, # 2 Choffnes Decl. Ex. B - Filed Under Seal, # 3 Choffnes Decl. Ex. C - Filed Under Seal, # 4 Choffnes Decl. Ex. D - Filed Under Seal)(Related document(s) 195 ) (Brannen, Elizabeth) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "Chicken Soup for the Soul, LLC filed the Declaration of David R. Choffnes in support of its Motion for Partial Summary Judgment against Meta Platforms Inc., with exhibits filed under seal.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489466191",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "201",
+            "quote": "Declaration of David R. Choffnes in Support of 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC. (Attachments: # 1 Choffnes Decl. Ex. A - Filed Under Seal, # 2 Choffnes Decl. Ex. B - Filed Under Seal, # 3 Choffnes Decl. Ex. C - Filed Under Seal, # 4 Choffnes Decl. Ex. D - Filed Under Seal)"
+          },
+          {
+            "ref": "195",
+            "quote": "MOTION for Partial Summary Judgment filed by Chicken Soup for the Soul, LLC."
+          }
+        ]
+      },
+      {
+        "entry_number": "200",
+        "date": "2026-12-16",
+        "raw_text": "Declaration of Bassim Hamadeh in Support of 195 MOTION for Partial Summary Judgment [REDACTED] filed byChicken Soup for the Soul, LLC. (Related document(s) 195 ) (Brannen, Elizabeth) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "Bassim Hamadeh filed a declaration in support of Chicken Soup for the Soul, LLC's motion for partial summary judgment against Meta Platforms Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489466192",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "200",
+            "quote": "Declaration of Bassim Hamadeh in Support of 195 MOTION for Partial Summary Judgment [REDACTED] filed byChicken Soup for the Soul, LLC."
+          },
+          {
+            "ref": "195",
+            "quote": "MOTION for Partial Summary Judgment filed by Chicken Soup for the Soul, LLC."
+          }
+        ]
+      },
+      {
+        "entry_number": "199",
+        "date": "2026-12-16",
+        "raw_text": "Declaration of Amy Newmark in Support of 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC. (Related document(s) 195 ) (Brannen, Elizabeth) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "Chicken Soup for the Soul, LLC filed the declaration of Amy Newmark in support of its motion for partial summary judgment against Meta Platforms Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489466194",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "199",
+            "quote": "Declaration of Amy Newmark in Support of 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC."
+          },
+          {
+            "ref": "195",
+            "quote": "MOTION for Partial Summary Judgment filed by Chicken Soup for the Soul, LLC."
+          }
+        ]
+      },
+      {
+        "entry_number": "198",
+        "date": "2026-12-16",
+        "raw_text": "Declaration of Lisa Barretta in Support of 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC. (Related document(s) 195 ) (Brannen, Elizabeth) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "Chicken Soup for the Soul, LLC filed the Declaration of Lisa Barretta in support of its motion for partial summary judgment against Meta Platforms Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489466195",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "198",
+            "quote": "Declaration of Lisa Barretta in Support of 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC."
+          },
+          {
+            "ref": "195",
+            "quote": "MOTION for Partial Summary Judgment filed by Chicken Soup for the Soul, LLC."
+          }
+        ]
+      },
+      {
+        "entry_number": "197",
+        "date": "2026-12-16",
+        "raw_text": "Declaration of John Carreyrou in Support of 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC. (Related document(s) 195 ) (Brannen, Elizabeth) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "Chicken Soup for the Soul, LLC filed the Declaration of John Carreyrou in support of its motion for partial summary judgment against Meta Platforms Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489466196",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "197",
+            "quote": "Declaration of John Carreyrou in Support of 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC."
+          },
+          {
+            "ref": "195",
+            "quote": "MOTION for Partial Summary Judgment filed by Chicken Soup for the Soul, LLC."
+          }
+        ]
+      },
+      {
+        "entry_number": "196",
+        "date": "2026-12-16",
+        "raw_text": "EXHIBITS re 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC. (Attachments: # 1 Brannen Decl. Ex. 31 - Filed Under Seal, # 2 Brannen Decl. Ex. 32 - Filed Under Seal, # 3 Brannen Decl. Ex. 33 - USTR 2022 Notorious Markets List, # 4 Brannen Decl. Ex. 34 - Filed Under Seal, # 5 Brannen Decl. Ex. 35 - Filed Under SealBrannen Decl. Ex. 35 - Filed Under Seal, # 6 Brannen Decl. Ex. 36 - Filed Under Seal, # 7 Brannen Decl. Ex. 37 - Filed Under Seal, # 8 Brannen Decl. Ex. 38 - Filed Under Seal, # 9 Brannen Decl. Ex. 39 - Filed Under Seal, # 10 Brannen Decl. Ex. 40 - Meta Resp. to Chicken Soup 2d Interrogs. (8.7.26), # 11 Brannen Decl. Ex. 41 - Filed Under Seal, # 12 Brannen Decl. Ex. 42 - Filed Under Seal, # 13 Brannen Decl. Ex. 43 - Filed Under Seal, # 14 Brannen Decl. Ex. 44 - Filed Under Seal, # 15 Brannen Decl. Ex. 45 - Filed Under Seal, # 16 Brannen Decl. Ex. 46 - Filed Under Seal, # 17 Brannen Decl. Ex. 47 - Filed Under Seal, # 18 Brannen Decl. Ex. 48 - Filed Under Seal, # 19 Brannen Decl. Ex. 49 - Filed Under Seal, # 20 Brannen Decl. Ex. 50 - Filed Under Seal, # 21 Brannen Decl. Ex. 51 - Filed Under Seal, # 22 Brannen Decl. Ex. 52 - Filed Under Seal, # 23 Brannen Decl. Ex. 53 - Filed Under Seal, # 24 Brannen Decl. Ex. 54 - Filed Under Seal, # 25 Brannen Decl. Ex. 55 - Filed Under Seal, # 26 Brannen Decl. Ex. 56 - Filed Under Seal, # 27 Brannen Decl. Ex. 57 - Filed Under Seal, # 28 Brannen Decl. Ex. 58 - Filed Under Seal, # 29 Brannen Decl. Ex. 60 - Filed Under Seal, # 30 Brannen Decl. Ex. 61 - Filed Under Seal, # 31 Brannen Decl. Ex. 62 - Filed Under Seal, # 32 Brannen Decl. Ex. 63 - Filed Under Seal, # 33 Brannen Decl. Ex. 64 - Filed Under Seal, # 34 Brannen Decl. Ex. 65 - Filed Under Seal, # 35 Brannen Decl. Ex. 66 - Filed Under Seal, # 36 Brannen Decl. Ex. 67 - Filed Under Seal, # 37 Brannen Decl. Ex. 68 - Filed Under Seal, # 38 Brannen Decl. Ex. 69 - Filed Under Seal, # 39 Brannen Decl. Ex. 70 - Filed Under Seal, # 40 Brannen Decl. Ex. 71 - Filed Under Seal, # 41 Brannen Decl. Ex. 72 - Filed Under Seal, # 42 Brannen Decl. Ex. 73 - Filed Under Seal, # 43 Brannen Decl. Ex. 74 - Filed Under Seal, # 44 Brannen Decl. Ex. 75 - Filed Under Seal, # 45 Brannen Decl. Ex. 76 - Filed Under Seal, # 46 Brannen Decl. Ex. 77 - Filed Under Seal, # 47 Brannen Decl. Ex. 78 - Filed Under Seal, # 48 Brannen Decl. Ex. 79 - Filed Under Seal, # 49 Brannen Decl. Ex. 80 - Filed Under Seal, # 50 Brannen Decl. Ex. 81 - Filed Under Seal, # 51 Brannen Decl. Ex. 82 - Filed Under Seal, # 52 Brannen Decl. Ex. 83 - Newmark Dep. Tr. Excerpts, # 53 Brannen Decl. Ex. 84 - Filed Under Seal, # 54 Brannen Decl. Ex. 85 - Article re Meta AI as Writing Assistant (CCC_META_00000224), # 55 Brannen Decl. Ex. 86 - Article re Meta AI Story Writing (CCC_META_00000252), # 56 Brannen Decl. Ex. 87 - Meta Webpage - How to Create an Ebook with AI (CCC_META_00000267), # 57 Brannen Decl. Ex. 88 - Sankararman Dep. Ex. 3, # 58 Brannen Decl. Ex. 89 - Filed Under Seal, # 59 Brannen Decl. Ex. 90 - Filed Under Seal, # 60 Brannen Decl. Ex. 91 - Filed Under Seal, # 61 Brannen Decl. Ex. 92 - Filed Under Seal, # 62 Brannen Decl. Ex. 93 - Filed Under Seal, # 63 Brannen Decl. Ex. 94 - Berger Dep. Ex. 7, # 64 Brannen Decl. Ex. 95 - Sundararajan Dep. Ex. 4, # 65 Brannen Decl. Ex. 96 - Filed Under Seal, # 66 Brannen Decl. Ex. 97 - Tucker Dep. Ex. 20, # 67 Brannen Decl. Ex. 98 - Filed Under Seal, # 68 Brannen Decl. Ex. 99 - Filed Under Seal, # 69 Brannen Decl. Ex. 100 - Meta Webpage - How to Study with AI (CCC_META_00000275), # 70 Brannen Decl. Ex. 101 - Meta Webpage - Writing with AI (CCC_META_00000283), # 71 Brannen Decl. Ex. 102 - Meta Webpage - How to Write a Story with AI, # 72 Brannen Decl. Ex. 103 - Filed Under Seal, # 73 Brannen Decl. Ex. 104 - Filed Under Seal, # 74 Brannen Decl. Ex. 105 - Sundararajan Dep. Ex. 5, # 75 Brannen Decl. Ex. 106 - Zuckerberg Dep. Ex. 19, # 76 Brannen Decl. Ex. 107 - Filed Under Seal, # 77 Brannen Decl. Ex. 108 - Filed Under Seal, # 78 Brannen Decl. Ex. 109 - Filed Under Seal, # 79 Brannen Decl. Ex. 110 - Filed Under Seal, # 80 Brannen Decl. Ex. 111 - Filed Under Seal)(Related document(s) 195 ) (Brannen, Elizabeth) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "“EXHIBITS re 195 MOTION for Partial Summary Judgment filed byChicken Soup for the Soul, LLC.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489462426",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "195",
+        "date": "2026-12-16",
+        "raw_text": "MOTION for Partial Summary Judgment filed by Chicken Soup for the Soul, LLC. Motion Hearing set for 2/25/2027 10:00 AM in San Francisco, Courtroom 04, 17th Floor before Judge Vince Chhabria. Responses due by 1/12/2027. Replies due by 1/29/2027. (Attachments: # 1 Declaration of Elizabeth Brannen in Support of Plaintiffs' Motion for Partial Summary Judgment, # 2 Brannen Decl. Appendix 1 - Rule 1006 Summary Chart of Chicken Soup Works, # 3 Brannen Decl. Appendix 2 - Rule 1006 Summary Chart of Cognella Works, # 4 Brannen Decl. Appendix 3, # 5 Brannen Decl. Appendix 4, # 6 Brannen Decl. Ex. 1 - Cambronne Pls. Copyright Registrations, # 7 Brannen Decl. Ex. 2 - Carreyrou Dep. Tr. Excerpts, # 8 Brannen Decl. Ex. 3 - Adams Dep. Tr. Excerpts, # 9 Brannen Decl. Ex. 4 - Barretta Dep. Tr. Excerpts, # 10 Brannen Decl. Ex. 5 - Sacks Dep. Tr. Excerpts, # 11 Brannen Decl. Ex. 6 - Beldock 30(b)(6) Dep. Ex. 3, # 12 Brannen Decl. Ex. 7 - Filed Under Seal, # 13 Brannen Decl. Ex. 8 - Filed Under Seal, # 14 Brannen Decl. Ex. 9 - Filed Under Seal, # 15 Brannen Decl. Ex. 10 - Filed Under Seal, # 16 Brannen Decl. Ex. 11 - Filed Under Seal, # 17 Brannen Decl. Ex. 12 - Meta 2025 Form 10-K, # 18 Brannen Decl. Ex. 13 - Filed Under Seal, # 19 Brannen Decl. Ex. 14 - Filed Under Seal, # 20 Brannen Decl. Ex. 15 - Filed Under Seal, # 21 Brannen Decl. Ex. 16 - Berger Dep. Ex. 4, # 22 Brannen Decl. Ex. 17 - Meta Comment to Copyright Office (META_KADRE_CCC_00000163), # 23 Brannen Decl. Ex. 18 - Filed Under Seal, # 24 Brannen Decl. Ex. 19 - Filed Under Seal, # 25 Brannen Decl. Ex. 20 - Filed Under Seal, # 26 Brannen Decl. Ex. 21 - Filed Under Seal, # 27 Brannen Decl. Ex. 22 - Filed Under Seal, # 28 Brannen Decl. Ex. 23 - Filed Under Seal, # 29 Brannen Decl. Ex. 24 - Filed Under Seal, # 30 Brannen Decl. Ex. 25 - Meta 2d Supp. Resp. to Chicken Soup 1st Interrogs. (9.4.26), # 31 Brannen Decl. Ex. 26 - Lindsay Verification of Meta Interrog. Resps. (9.18.26), # 32 Brannen Decl. Ex. 27 - Beldock Verification of Meta Interrog. Resps. (9.18.26), # 33 Brannen Decl. Ex. 28 - Meta Supp. Resp. to Pls.' 3d Interrogs. (9.4.26), # 34 Brannen Decl. Ex. 29 - Meta 2d Supp. Resp. to Cambronne 1st Interrogs. (9.4.26), # 35 Brannen Decl. Ex. 30 - Meta 2d Supp. Resp. to Cognella 1st Interrogs. (9.4.26))(Brannen, Elizabeth) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "Chicken Soup for the Soul, LLC filed a motion for partial summary judgment against Meta Platforms Inc. regarding claims in the amended complaint.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489454122",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "195",
+            "quote": "MOTION for Partial Summary Judgment filed by Chicken Soup for the Soul, LLC."
+          },
+          {
+            "ref": "63",
+            "quote": "AMENDED COMPLAINT against Meta Platforms Inc.. Filed by Chicken Soup for the Soul, LLC."
+          }
+        ]
+      },
+      {
+        "entry_number": "194",
+        "date": "2026-12-14",
+        "raw_text": "OPPOSITION/RESPONSE (re 187 ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Professor Tuhin Chakrabarty) ) [Corrected] filed byChicken Soup for the Soul, LLC. (Attachments: # 1 Declaration of K. Roche, # 2 Exhibit A, # 3 Exhibit B, # 4 Exhibit C, # 5 Exhibit D, # 6 Exhibit E)(Roche, Kyle) (Filed on 12/14/2026) (Entered: 12/14/2026)",
+        "summary": "Chicken Soup for the Soul, LLC filed a corrected opposition to Meta Platforms Inc.'s administrative motion for leave to serve discovery on third party Professor Tuhin Chakrabarty.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489071283",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "194",
+            "quote": "OPPOSITION/RESPONSE (re 187 ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Professor Tuhin Chakrabarty) ) [Corrected] filed byChicken Soup for the Soul, LLC."
+          },
+          {
+            "ref": "192",
+            "quote": "OPPOSITION/RESPONSE (re 187 ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Professor Tuhin Chakrabarty) ) filed byChicken Soup for the Soul, LLC."
+          }
+        ]
+      },
+      {
+        "entry_number": "193",
+        "date": "2026-12-14",
+        "raw_text": "OPPOSITION/RESPONSE (re 188 ADMINISTRATIVE MOTION for Leave to Service Discovery on a Third Party (Giuseppina DAuria) ) filed byMeta Platforms Inc.. (Attachments: # 1 Proposed Order)(Governski, Meryl) (Filed on 12/14/2026) (Entered: 12/14/2026)",
+        "summary": "Meta Platforms Inc. filed an opposition to Chicken Soup for the Soul, LLC's administrative motion for leave to serve discovery on third party Giuseppina D'Auria.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489068060",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "193",
+            "quote": "OPPOSITION/RESPONSE (re 188 ADMINISTRATIVE MOTION for Leave to Service Discovery on a Third Party (Giuseppina DAuria) ) filed byMeta Platforms Inc."
+          },
+          {
+            "ref": "63",
+            "quote": "AMENDED COMPLAINT against Meta Platforms Inc.. Filed by Chicken Soup for the Soul, LLC."
+          }
+        ]
+      },
+      {
+        "entry_number": "192",
+        "date": "2026-12-14",
+        "raw_text": "OPPOSITION/RESPONSE (re 187 ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Professor Tuhin Chakrabarty) ) filed byChicken Soup for the Soul, LLC. (Attachments: # 1 Declaration of K. Roche, # 2 Exhibit A, # 3 Exhibit B, # 4 Exhibit C, # 5 Exhibit D)(Roche, Kyle) (Filed on 12/14/2026) (Entered: 12/14/2026)",
+        "summary": "Chicken Soup for the Soul, LLC filed an opposition to Meta Platforms Inc.'s administrative motion for leave to serve discovery on third party Professor Tuhin Chakrabarty.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489068086",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "192",
+            "quote": "OPPOSITION/RESPONSE (re 187 ADMINISTRATIVE MOTION for Leave to Serve Discovery on a Third Party (Professor Tuhin Chakrabarty) ) filed byChicken Soup for the Soul, LLC."
+          },
+          {
+            "ref": "63",
+            "quote": "AMENDED COMPLAINT against Meta Platforms Inc.. Filed by Chicken Soup for the Soul, LLC."
+          }
+        ]
       }
     ],
-    "plain_language_summary": "Dec 11, 2026 · Meta Platforms Inc. filed a stipulation with proposed order concerning summary judgment briefing.",
+    "plain_language_summary": "Dec 16, 2026 · Chicken Soup for the Soul, LLC filed the Declaration of Paramveer Dhillon in support of its motion for partial summary judgment against Meta Platforms Inc.",
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/72505713/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-17",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-17",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Party proposal",
-      "why_it_matters": "The entry records what the parties proposed.",
-      "latest_change": "Meta Platforms Inc. filed a stipulation with proposed order concerning summary judgment briefing.",
-      "latest_meaningful_event": "Meta Platforms Inc. filed a stipulation with proposed order concerning summary judgment briefing.",
-      "latest_meaningful_event_date": "2026-12-11",
+      "current_posture": "Briefing",
+      "why_it_matters": "The filing presents a party’s position on an issue.",
+      "latest_change": "Chicken Soup for the Soul, LLC filed the Declaration of Paramveer Dhillon in support of its motion for partial summary judgment against Meta Platforms Inc.",
+      "latest_meaningful_event": "Chicken Soup for the Soul, LLC filed the Declaration of Paramveer Dhillon in support of its motion for partial summary judgment against Meta Platforms Inc.",
+      "latest_meaningful_event_date": "2026-12-16",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
@@ -2724,7 +2969,7 @@
       "related_cases": [],
       "confidence_level": "medium",
       "missing_information": [
-        "Check for a signed order before relying on proposed terms."
+        "A reference to a motion in a brief does not say how the judge ruled."
       ],
       "source_references": [
         {
@@ -2740,27 +2985,32 @@
           "date": "2026-11-19"
         },
         {
-          "entry_number": "191",
-          "date": "2026-12-11"
+          "entry_number": "195",
+          "date": "2026-12-16"
+        },
+        {
+          "entry_number": "203",
+          "date": "2026-12-16"
         }
       ]
     },
     "brief": {
-      "label": "Party proposal",
+      "label": "Briefing",
       "stage": "motion_practice",
       "method": "claude",
       "issue": "",
       "issue_refs": [],
-      "development": "Meta Platforms Inc. filed a stipulation with proposed order concerning summary judgment briefing.",
-      "effect": "The entry records what the parties proposed.",
-      "limit": "Check for a signed order before relying on proposed terms.",
-      "focus": "191",
+      "development": "Chicken Soup for the Soul, LLC filed the Declaration of Paramveer Dhillon in support of its motion for partial summary judgment against Meta Platforms Inc.",
+      "effect": "The filing presents a party’s position on an issue.",
+      "limit": "A reference to a motion in a brief does not say how the judge ruled.",
+      "focus": "203",
       "refs": [
-        "191"
+        "203",
+        "195"
       ],
-      "date": "2026-12-11",
-      "latest": "2026-12-11",
-      "count": 45,
+      "date": "2026-12-16",
+      "latest": "2026-12-17",
+      "count": 60,
       "status_ref": null,
       "coverage": "partial",
       "background": {
@@ -3544,7 +3794,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72344359/businessing-llc-v-runway-ai-inc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-17",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Consolidation ordered",
@@ -3746,7 +3996,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73328849/poseidon-wave-media-llc-v-suno-inc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-17",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Pleading schedule",
@@ -4244,7 +4494,8 @@
       "count": 46,
       "status_ref": null,
       "coverage": "partial"
-    }
+    },
+    "docket_backlog": true
   },
   {
     "id": "carreyrou-v-openai-inc",
@@ -8762,7 +9013,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72502129/amazoncom-services-llc-v-perplexity-ai-inc/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-17",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -10446,14 +10697,23 @@
         "summary": "“TRANSCRIPT ORDER for proceedings held on 10/15/2026 before Judge P. Casey Pitts by Stability AI U.S. Services Corporation, Stability AI, Inc., for Court Reporter Summer Fisher. (Chaput, Isaac)”",
         "significance": "minor_update",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "111",
+        "date": "2026-12-14",
+        "raw_text": "TRANSFER ORDER to the Western District of Arkansas. Signed by MDL Panel 12/14/2026. (kab, COURT STAFF) (Filed on 12/14/2026)",
+        "summary": "“TRANSFER ORDER to the Western District of Arkansas. Signed by MDL Panel 12/14/2026. (kab, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489285215",
+        "summary_method": "excerpt"
       }
     ],
     "plain_language_summary": "Oct 15, 2026 · After hearing argument, Judge Pitts denied both the request for an evidence preservation order and the request to pause the case pending a transfer decision.",
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/72495765/doe-1-v-xai-corp/",
-    "last_updated": "2026-10-22",
+    "last_updated": "2026-12-17",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-17",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Two motions denied",
@@ -10499,8 +10759,8 @@
         "70"
       ],
       "date": "2026-10-15",
-      "latest": "2026-10-20",
-      "count": 41,
+      "latest": "2026-12-14",
+      "count": 42,
       "status_ref": null,
       "coverage": "partial"
     }
@@ -10686,7 +10946,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73488419/apress-media-llc-v-welib/",
     "last_updated": "2026-11-10",
     "discovered_date": "2026-06-16",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-17",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Default judgment",
@@ -11094,7 +11354,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73494355/shakespeare-v-anthropic-pbc/",
     "last_updated": "2026-12-03",
     "discovered_date": "2026-06-21",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-17",
     "case_intelligence": {
       "case_theory": "The complaint lists an exhibit of allegedly infringed works. The immediate dispute is whether discovery should wait.",
       "current_posture": "Discovery pause requested",
@@ -11802,7 +12062,7 @@
       ]
     },
     "plain_language_summary": "Aug 13, 2026 · Jamendo filed a voluntary dismissal notice in its action against Suno.",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-17",
     "brief": {
       "label": "Dismissal notice",
       "stage": "motion_practice",
@@ -12461,7 +12721,7 @@
       ]
     },
     "plain_language_summary": "Dec 8, 2026 · After Abnormal AI answered Anthropic’s trademark and unfair competition complaint, Judge Kim scheduled a settlement conference for January 21, 2027.",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-17",
     "brief": {
       "label": "Conference scheduled",
       "stage": "motion_practice",
@@ -15562,7 +15822,7 @@
       ]
     },
     "plain_language_summary": "Oct 19, 2026 · Round Hill’s complaint alleges copyright infringement, circumvention of protection measures and changes to copyright management information. The parties proposed a timetable for amendment and dismissal briefing.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-17",
     "brief": {
       "label": "Proposed schedule",
       "stage": "motion_practice",
@@ -15834,7 +16094,7 @@
       ]
     },
     "plain_language_summary": "Oct 19, 2026 · The Round Hill plaintiffs filed a dismissal notice naming two Bright Data entities and filed an amended complaint against Suno.",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-17",
     "brief": {
       "label": "Amended complaint",
       "stage": "motion_practice",
@@ -17274,7 +17534,7 @@
       ]
     },
     "plain_language_summary": "Aug 23, 2026 · IOT Innovations listed six patent use charts in its complaint against Signify Netherlands, including a chart for reissue patent RE44,742.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-17",
     "brief": {
       "label": "Patent complaint",
       "stage": "newly_filed",
@@ -18029,7 +18289,7 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Briefing schedule",
+    "procedural_posture": "Case schedule",
     "parties": {
       "plaintiff": "Sony Music Publishing (US) LLC",
       "defendant": "Anthropic PBC"
@@ -18436,19 +18696,52 @@
         "summary": "“NOTICE of Change of Address by Robin C. Burrell (Burrell, Robin)”",
         "significance": "minor_update",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "60",
+        "date": "2026-12-17",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 12/16/2026 before Judge Eumi K. Lee by Anthropic PBC, for Recorded Proceeding - San Jose. (Mehta, Sonal) (Filed on 12/17/2026) (Entered: 12/17/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 12/16/2026 before Judge Eumi K. Lee by Anthropic PBC, for Recorded Proceeding - San Jose. (Mehta, Sonal)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489515277",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "59",
+        "date": "2026-12-16",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on December 16, 2026 before Judge Eumi K. Lee by EMI Consortium Music Publishing, Inc., EMI Robbins Catalog Inc., Colgems-EMI Music Inc., Combine Music Corp., Cotillion Music, Inc., EMI April Music Inc., EMI Blackwood Music Inc., EMI Consortium Songs, Inc., EMI Entertainment World Inc. d/b/a EMI Pop Music Publishing, EMI Feist Catalog Inc., EMI Gold Horizon Music Corp., EMI U Catalog, Inc., EMI UNART Catalog, Inc., Entertainment World Music Inc., Famous Music LLC, Gene Autrys Western Music Publishing Co., Hipgnosis SC I (Delaware) L.P., Hipgnosis SC II (Delaware) L.P., Hipgnosis Songs Group LLC, Intersong U.S.A., Inc., Jobete Music Co., Inc., Lyra SA (Delaware) L.P., Lyra SC III (Delaware) L.P., Ridgeway Music Co., Inc., Rightsong Music Inc., SMG-Three LLC, Screen Gems-EMI Music Inc., Sony Music Publishing (US) LLC, Stone Diamond Music Corp, Unichappell Music Inc., W Chappell Music Corp. d/b/a WC Music Corp., W.C.M. Music Corp., Walden Music Inc., Warner Chappell Music, Inc., Warner-Tamerlane Publishing Corp., for Recorded Proceeding - San Jose. (Chung, Timothy) (Filed on 12/16/2026). Transcriber Velvet Quill Communications, Email: info@velvetquill.com. Modified on 12/16/2026 (jcf, COURT STAFF). (Entered: 12/16/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on December 16, 2026 before Judge Eumi K. Lee by EMI Consortium Music Publishing, Inc., EMI Robbins Catalog Inc., Colgems-EMI Music Inc., Combine Music Corp., Cotillion…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489436168",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "58",
+        "date": "2026-12-16",
+        "raw_text": "Minute Entry for proceedings held before Judge Eumi K. Lee: Initial Case Management Conference held on 12/16/2026.Parties to file a joint statement regarding the use of a special master by 1/11/2027. Further Case Management Conference set for 3/10/2027 at 01:30 PM in San Jose, - Videoconference Only. Case Management Statement due two weeks before the hearing. Plaintiff Attorney: For Round Hill + Plaintiffs: Richard Busch, Drew Davis, David, Niemierzycki, Mark Block, Jeff Faucette, Marty Glick; For Sony + Plaintiffs: Corey Miller, Nick Hailey, Timothy Chung. Defendant Attorney: For Defendant Anthropic: Sonal Mehta, Louis Tompros, Robin Burrell, Jared Grubow; For Defendants Dario Amodei, Benjamin Mann: Felipe Corredor. Zoom Recording Time: 1:40 PM - 2:36 PM (54 Minutes; time split between cases). (This is a text-only entry generated by the court. There is no document associated with this entry.) (lrt, COURT STAFF) (Date Filed: 12/16/2026). Transcriber Velvet Quill Communications, Email: info@velvetquill.com. Modified on 12/16/2026 (jcf, COURT STAFF). (Entered: 12/16/2026)",
+        "summary": "The court held an initial case management conference and directed the parties to file a joint statement regarding the use of a special master, with a further case management conference scheduled.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489474362",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "58",
+            "quote": "Initial Case Management Conference held on 12/16/2026.Parties to file a joint statement regarding the use of a special master by 1/11/2027. Further Case Management Conference set for 3/10/2027 at 01:30 PM in San Jose, - Videoconference Only."
+          }
+        ]
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/74720572/sony-music-publishing-us-llc-v-anthropic-pbc/",
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-17",
     "discovered_date": "2026-08-29",
     "case_intelligence": {
-      "case_theory": "The parties asked the court to approve a timetable for revising the complaint and briefing dismissal.",
-      "current_posture": "Briefing schedule",
-      "why_it_matters": "The judge granted scheduling stipulations. The orders determine when the parties can argue over dismissal.",
-      "latest_change": "Judge Lee approved a schedule for amendment and dismissal briefing in Sony Music Publishing’s case against Anthropic, then modified briefing arrangements across two cases.",
-      "latest_meaningful_event": "Judge Lee approved a schedule for amendment and dismissal briefing in Sony Music Publishing’s case against Anthropic, then modified briefing arrangements across two cases.",
-      "latest_meaningful_event_date": "2026-11-12",
+      "case_theory": "Specific allegations require the underlying filings.",
+      "current_posture": "Case schedule",
+      "why_it_matters": "The court addressed how the case will proceed.",
+      "latest_change": "The court held an initial case management conference and directed the parties to file a joint statement regarding the use of a special master, with a further case management conference scheduled.",
+      "latest_meaningful_event": "The court held an initial case management conference and directed the parties to file a joint statement regarding the use of a special master, with a further case management conference scheduled.",
+      "latest_meaningful_event_date": "2026-12-16",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
@@ -18459,7 +18752,7 @@
       "related_cases": [],
       "confidence_level": "medium",
       "missing_information": [
-        "The orders do not show that the court dismissed a copyright claim."
+        "Scheduling is distinct from resolving the underlying claims. Check later orders for changes."
       ],
       "source_references": [
         {
@@ -18473,34 +18766,42 @@
         {
           "entry_number": "49",
           "date": "2026-11-12"
+        },
+        {
+          "entry_number": "58",
+          "date": "2026-12-16"
         }
       ]
     },
-    "plain_language_summary": "Nov 12, 2026 · Judge Lee approved a schedule for amendment and dismissal briefing in Sony Music Publishing’s case against Anthropic, then modified briefing arrangements across two cases.",
-    "docket_last_checked": "2026-12-15",
+    "plain_language_summary": "Dec 16, 2026 · The court held an initial case management conference and directed the parties to file a joint statement regarding the use of a special master, with a further case management conference scheduled.",
+    "docket_last_checked": "2026-12-17",
     "brief": {
-      "label": "Briefing schedule",
+      "label": "Case schedule",
       "stage": "motion_practice",
-      "method": "record",
-      "issue": "The parties asked the court to approve a timetable for revising the complaint and briefing dismissal.",
-      "issue_refs": [
-        "45",
-        "46"
-      ],
-      "development": "Judge Lee approved a schedule for amendment and dismissal briefing in Sony Music Publishing’s case against Anthropic, then modified briefing arrangements across two cases.",
-      "effect": "The judge granted scheduling stipulations. The orders determine when the parties can argue over dismissal.",
-      "limit": "The orders do not show that the court dismissed a copyright claim.",
-      "focus": "49",
+      "method": "claude",
+      "issue": "",
+      "issue_refs": [],
+      "development": "The court held an initial case management conference and directed the parties to file a joint statement regarding the use of a special master, with a further case management conference scheduled.",
+      "effect": "The court addressed how the case will proceed.",
+      "limit": "Scheduling is distinct from resolving the underlying claims. Check later orders for changes.",
+      "focus": "58",
       "refs": [
-        "49",
-        "45",
-        "46"
+        "58"
       ],
-      "date": "2026-11-12",
-      "latest": "2026-12-02",
-      "count": 50,
+      "date": "2026-12-16",
+      "latest": "2026-12-17",
+      "count": 53,
       "status_ref": null,
-      "coverage": "partial"
+      "coverage": "partial",
+      "background": {
+        "text": "Judge Lee approved a schedule for amendment and dismissal briefing in Sony Music Publishing’s case against Anthropic, then modified briefing arrangements across two cases.",
+        "refs": [
+          "49",
+          "45",
+          "46"
+        ],
+        "date": "2026-11-12"
+      }
     }
   },
   {
@@ -23432,7 +23733,7 @@
       ]
     },
     "plain_language_summary": "Oct 23, 2026 · Hewlett Packard Enterprise accused Brian Wheeler of trade secret misappropriation and breach of contract and sought a temporary restraining order and preliminary injunction.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-17",
     "brief": {
       "label": "Interim relief requested",
       "stage": "motion_practice",
@@ -23557,7 +23858,7 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Conference scheduled",
+    "procedural_posture": "Case schedule",
     "parties": {
       "plaintiff": "Daily News LP",
       "defendant": "Brave Software, Inc."
@@ -23620,30 +23921,67 @@
         "summary": "“MOTION for Mary L. Mullins to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33858419. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Chicago Tribune…”",
         "significance": "minor_update",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "489336500",
+        "date": "2026-12-15",
+        "raw_text": ">>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 34 MOTION for Jenny L. Colgate to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. The document has been reviewed and there are no deficiencies. (sar)",
+        "summary": "“>>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 34 MOTION for Jenny L. Colgate to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. The document has…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489336500",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "36",
+        "date": "2026-12-16",
+        "raw_text": "NOTICE OF APPEARANCE by Paris Sanders on behalf of Brave Software, Inc...(Sanders, Paris) (Entered: 12/16/2026)",
+        "summary": "“NOTICE OF APPEARANCE by Paris Sanders on behalf of Brave Software, Inc...(Sanders, Paris)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489336504",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "35",
+        "date": "2026-12-15",
+        "raw_text": "ORDER RE SCHEDULING AND INITIAL PRETRIAL CONFERENCE: This action having been assigned to me for all purposes, it is hereby, ORDERED as follows: 1. Counsel receiving this order shall promptly mail copies hereof to all other counsel of record or, in the case of parties for which no appearance has been made, to such parties. 2. Counsel for all parties are directed to confer regarding an agreed scheduling order. If counsel are able to agree on a schedule and the agreed schedule calls for filing of the pretrial order not more than six (6) months from the date of this order, counsel shall sign and file by 1/14/2027 a consent order in the form annexed for consideration by the Court. If such a consent order is not filed within the time provided, a videoconference invite will be emailed to counsel setting a video-conference on 1/21/2027 at 11:30AM. 3. Any patty desiring a conference with the Court for purposes of discussing settlement, narrowing of issues, or other pertinent pretrial matters may request a conference by letter. 4. Counsel should be aware that this case has been designated for Electronic Case Filing (ECF). It is the responsibility of counsel to become familiar with and follow ECF procedures. Information regarding the ECF system can be found on the Court's website at www.nysd.uscourts.gov. (Signed by Judge Lewis A. Kaplan on 12/11/2026) Initial Conference set for 1/12/2027 at 11:30 AM before Judge Lewis A. Kaplan. (ar) (Entered: 12/15/2026)",
+        "summary": "“ORDER RE SCHEDULING AND INITIAL PRETRIAL CONFERENCE: This action having been assigned to me for all purposes, it is hereby, ORDERED as follows: 1. Counsel receiving this order shall promptly mail copies hereof…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489262307",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "34",
+        "date": "2026-12-15",
+        "raw_text": "MOTION for Jenny L. Colgate to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Chicago Tribune Company, LLC, Daily News, LP, Orlando Sentinel Communications Company, LLC. (Attachments: # 1 Affidavit Declaration of Jenny L. Colgate, # 2 Exhibit A, # 3 Proposed Order for Admission Pro Hac Vice).(Colgate, Jenny) (Entered: 12/15/2026)",
+        "summary": "“MOTION for Jenny L. Colgate to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Chicago Tribune Company, LLC, Daily News, LP, Orlando Sentinel…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489127239",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75056336/daily-news-lp-v-brave-software-inc/",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-17",
     "discovered_date": "2026-11-03",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Conference scheduled",
-      "why_it_matters": "The exhibits identify registrations the publishers rely on. The conference concerns case management.",
-      "latest_change": "Daily News, Chicago Tribune and Orlando Sentinel publishers filed a complaint against Brave Software with copyright registration exhibits. The court scheduled an initial conference.",
-      "latest_meaningful_event": "Daily News, Chicago Tribune and Orlando Sentinel publishers filed a complaint against Brave Software with copyright registration exhibits. The court scheduled an initial conference.",
-      "latest_meaningful_event_date": "2026-11-16",
+      "current_posture": "Case schedule",
+      "why_it_matters": "The court addressed how the case will proceed.",
+      "latest_change": "“ORDER RE SCHEDULING AND INITIAL PRETRIAL CONFERENCE: This action having been assigned to me for all purposes, it is hereby, ORDERED as follows: 1. Counsel receiving this order shall promptly mail copies hereof…”",
+      "latest_meaningful_event": "“ORDER RE SCHEDULING AND INITIAL PRETRIAL CONFERENCE: This action having been assigned to me for all purposes, it is hereby, ORDERED as follows: 1. Counsel receiving this order shall promptly mail copies hereof…”",
+      "latest_meaningful_event_date": "2026-12-15",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "service_or_initial_admin",
+      "procedural_stage": "motion_practice",
       "pending_motion_or_next_event": null,
       "related_cases": [],
       "confidence_level": "medium",
       "missing_information": [
-        "The entries do not establish how Brave allegedly used the works or whether the court accepted that account."
+        "Scheduling is distinct from resolving the underlying claims. Check later orders for changes."
       ],
       "source_references": [
         {
@@ -23653,30 +23991,41 @@
         {
           "entry_number": "486242002",
           "date": "2026-11-16"
+        },
+        {
+          "entry_number": "35",
+          "date": "2026-12-15"
         }
       ]
     },
-    "plain_language_summary": "Nov 16, 2026 · Daily News, Chicago Tribune and Orlando Sentinel publishers filed a complaint against Brave Software with copyright registration exhibits. The court scheduled an initial conference.",
-    "docket_last_checked": "2026-12-15",
+    "plain_language_summary": "Dec 15, 2026 · “ORDER RE SCHEDULING AND INITIAL PRETRIAL CONFERENCE: This action having been assigned to me for all purposes, it is hereby, ORDERED as follows: 1. Counsel receiving this order shall promptly mail copies hereof…”",
+    "docket_last_checked": "2026-12-17",
     "brief": {
-      "label": "Conference scheduled",
-      "stage": "service_or_initial_admin",
-      "method": "record",
+      "label": "Case schedule",
+      "stage": "motion_practice",
+      "method": "excerpt",
       "issue": "",
       "issue_refs": [],
-      "development": "Daily News, Chicago Tribune and Orlando Sentinel publishers filed a complaint against Brave Software with copyright registration exhibits. The court scheduled an initial conference.",
-      "effect": "The exhibits identify registrations the publishers rely on. The conference concerns case management.",
-      "limit": "The entries do not establish how Brave allegedly used the works or whether the court accepted that account.",
-      "focus": "486242002",
+      "development": "“ORDER RE SCHEDULING AND INITIAL PRETRIAL CONFERENCE: This action having been assigned to me for all purposes, it is hereby, ORDERED as follows: 1. Counsel receiving this order shall promptly mail copies hereof…”",
+      "effect": "The court addressed how the case will proceed.",
+      "limit": "Scheduling is distinct from resolving the underlying claims. Check later orders for changes.",
+      "focus": "35",
       "refs": [
-        "486242002",
-        "1"
+        "35"
       ],
-      "date": "2026-11-16",
-      "latest": "2026-12-03",
-      "count": 7,
+      "date": "2026-12-15",
+      "latest": "2026-12-16",
+      "count": 11,
       "status_ref": null,
-      "coverage": "partial"
+      "coverage": "partial",
+      "background": {
+        "text": "Daily News, Chicago Tribune and Orlando Sentinel publishers filed a complaint against Brave Software with copyright registration exhibits. The court scheduled an initial conference.",
+        "refs": [
+          "486242002",
+          "1"
+        ],
+        "date": "2026-11-16"
+      }
     }
   },
   {
@@ -23692,7 +24041,7 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Counsel withdrawal requested",
+    "procedural_posture": "Case schedule",
     "parties": {
       "plaintiff": "The New York Times Co.",
       "defendant": "Brave Software, Inc."
@@ -23979,19 +24328,62 @@
         "summary": "“NOTICE OF APPEARANCE by Sarang Damle on behalf of Brave Software, Inc...(Damle, Sarang)”",
         "significance": "minor_update",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "489336144",
+        "date": "2026-12-15",
+        "raw_text": ">>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 37 MOTION for Jenny L. Colgate to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. The document has been reviewed and there are no deficiencies. (sar)",
+        "summary": "“>>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 37 MOTION for Jenny L. Colgate to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. The document has…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489336144",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "39",
+        "date": "2026-12-16",
+        "raw_text": "NOTICE OF APPEARANCE by Paris Sanders on behalf of Brave Software, Inc...(Sanders, Paris) (Entered: 12/16/2026)",
+        "summary": "“NOTICE OF APPEARANCE by Paris Sanders on behalf of Brave Software, Inc...(Sanders, Paris)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489336148",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "38",
+        "date": "2026-12-15",
+        "raw_text": "ORDER RE SCHEDULING AND INITIAL PRETRIAL CONFERENCE: This action having been assigned to me for all purposes, it is hereby, ORDERED as follows: 1. Counsel receiving this order shall promptly mail copies hereof to all other counsel of record or, in the case of parties for which no appearance has been made, to such parties. 2. Counsel for all parties are directed to confer regarding an agreed scheduling order. If counsel are able to agree on a schedule and the agreed schedule calls for filing of the pretrial order not more than six (6) months from the date of this order, counsel shall sign and file by 1/14/2027 a consent order in the form annexed for consideration by the Court. If such a consent order is not filed within the time provided, a videoconference invite will be emailed to counsel setting a video-conference on 1/21/2027 at 11:30AM. 3. Any party desiring a conference with the Court for purposes of discussing settlement, narrowing of issues, or other pertinent pretrial matters may request a conference by letter. 4. Counsel should be aware that this case has been designated for Electronic Case Filing (ECF). It is the responsibility of counsel to become familiar with and follow ECF procedures. Information regarding the ECF system can be found on the Court's website at www.nysd.uscourts.gov. (Signed by Judge Lewis A. Kaplan on 12/11/2026) Initial Conference set for 1/21/2027 at 11:30 AM before Judge Lewis A. Kaplan. (ar) (Entered: 12/15/2026)",
+        "summary": "The court issued a scheduling and initial pretrial conference order directing counsel for all parties to confer regarding an agreed scheduling order and setting a videoconference if a consent order is not timely filed.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489262341",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "38",
+            "quote": "Counsel for all parties are directed to confer regarding an agreed scheduling order. If counsel are able to agree on a schedule and the agreed schedule calls for filing of the pretrial order not more than six (6) months from the date of this order, counsel shall sign and file by 1/14/2027 a consent order in the form annexed for consideration by the Court."
+          }
+        ]
+      },
+      {
+        "entry_number": "37",
+        "date": "2026-12-15",
+        "raw_text": "MOTION for Jenny L. Colgate to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by The New York Times Company. (Attachments: # 1 Affidavit Declaration of Jenny L. Colgate, # 2 Exhibit A, # 3 Proposed Order for Admission Pro Hac Vice).(Colgate, Jenny) (Entered: 12/15/2026)",
+        "summary": "“MOTION for Jenny L. Colgate to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by The New York Times Company.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489108108",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75055933/the-new-york-times-co-v-brave-software-inc/",
-    "last_updated": "2026-12-10",
+    "last_updated": "2026-12-17",
     "discovered_date": "2026-11-03",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
-      "current_posture": "Counsel withdrawal requested",
-      "why_it_matters": "The request concerns who represents Brave. An earlier order addressed the filing of an exhibit to the complaint.",
-      "latest_change": "Brave Software asked to withdraw a law firm as counsel in the New York Times case. A declaration supports that request.",
-      "latest_meaningful_event": "Brave Software asked to withdraw a law firm as counsel in the New York Times case. A declaration supports that request.",
-      "latest_meaningful_event_date": "2026-12-08",
+      "current_posture": "Case schedule",
+      "why_it_matters": "The court addressed how the case will proceed.",
+      "latest_change": "The court issued a scheduling and initial pretrial conference order directing counsel for all parties to confer regarding an agreed scheduling order and setting a videoconference if a consent order is not timely filed.",
+      "latest_meaningful_event": "The court issued a scheduling and initial pretrial conference order directing counsel for all parties to confer regarding an agreed scheduling order and setting a videoconference if a consent order is not timely filed.",
+      "latest_meaningful_event_date": "2026-12-15",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
@@ -24002,7 +24394,7 @@
       "related_cases": [],
       "confidence_level": "medium",
       "missing_information": [
-        "The request does not establish that counsel withdrew or that the court decided any copyright issue."
+        "Scheduling is distinct from resolving the underlying claims. Check later orders for changes."
       ],
       "source_references": [
         {
@@ -24020,33 +24412,44 @@
         {
           "entry_number": "32",
           "date": "2026-12-08"
+        },
+        {
+          "entry_number": "38",
+          "date": "2026-12-15"
         }
       ]
     },
-    "plain_language_summary": "Dec 8, 2026 · Brave Software asked to withdraw a law firm as counsel in the New York Times case. A declaration supports that request.",
-    "docket_last_checked": "2026-12-15",
+    "plain_language_summary": "Dec 15, 2026 · The court issued a scheduling and initial pretrial conference order directing counsel for all parties to confer regarding an agreed scheduling order and setting a videoconference if a consent order is not timely filed.",
+    "docket_last_checked": "2026-12-17",
     "brief": {
-      "label": "Counsel withdrawal requested",
+      "label": "Case schedule",
       "stage": "motion_practice",
-      "method": "record",
+      "method": "claude",
       "issue": "The docket includes a copyright filing report.",
       "issue_refs": [
         "6"
       ],
-      "development": "Brave Software asked to withdraw a law firm as counsel in the New York Times case. A declaration supports that request.",
-      "effect": "The request concerns who represents Brave. An earlier order addressed the filing of an exhibit to the complaint.",
-      "limit": "The request does not establish that counsel withdrew or that the court decided any copyright issue.",
-      "focus": "31",
+      "development": "The court issued a scheduling and initial pretrial conference order directing counsel for all parties to confer regarding an agreed scheduling order and setting a videoconference if a consent order is not timely filed.",
+      "effect": "The court addressed how the case will proceed.",
+      "limit": "Scheduling is distinct from resolving the underlying claims. Check later orders for changes.",
+      "focus": "38",
       "refs": [
-        "31",
-        "32",
-        "14"
+        "38"
       ],
-      "date": "2026-12-08",
-      "latest": "2026-12-09",
-      "count": 35,
+      "date": "2026-12-15",
+      "latest": "2026-12-16",
+      "count": 39,
       "status_ref": null,
-      "coverage": "partial"
+      "coverage": "partial",
+      "background": {
+        "text": "Brave Software asked to withdraw a law firm as counsel in the New York Times case. A declaration supports that request.",
+        "refs": [
+          "31",
+          "32",
+          "14"
+        ],
+        "date": "2026-12-08"
+      }
     }
   },
   {
@@ -24128,57 +24531,74 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Case record only",
+    "procedural_posture": "Docket administration",
     "parties": {
       "plaintiff": "Chicken Soup for the Soul, LLC",
       "defendant": "SpaceX Super Intelligence Corp."
     },
     "judges": [],
     "key_rulings": [],
-    "docket_entries": [],
+    "docket_entries": [
+      {
+        "entry_number": "11",
+        "date": "2026-12-16",
+        "raw_text": "CLERK'S NOTICE RESETTING INITIAL CASE MANAGEMENT CONFERENCE. Initial Case Management Conference previously set for 2/18/2027 is RESET for 2/16/2027 at 02:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case Management Statement due by 2/9/2027. (This is a text-only entry generated by the court. There is no document associated with this entry.) (nmc, COURT STAFF) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "“CLERK'S NOTICE RESETTING INITIAL CASE MANAGEMENT CONFERENCE. Initial Case Management Conference previously set for 2/18/2027 is RESET for 2/16/2027 at 02:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489396422",
+        "summary_method": "excerpt"
+      }
+    ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75073718/chicken-soup-for-the-soul-llc-v-spacex-super-intelligence-corp/",
-    "last_updated": "2026-11-05",
+    "last_updated": "2026-12-17",
     "discovered_date": "2026-11-05",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Case record only",
-      "why_it_matters": "The caption and filing information identify the case.",
-      "latest_change": "Chicken Soup for the Soul, LLC v. SpaceX Super Intelligence Corp. · November 4, 2026. Only the case record is available.",
-      "latest_meaningful_event": "Chicken Soup for the Soul, LLC v. SpaceX Super Intelligence Corp. · November 4, 2026. Only the case record is available.",
-      "latest_meaningful_event_date": null,
+      "current_posture": "Docket administration",
+      "why_it_matters": "This entry concerns administration of the case.",
+      "latest_change": "“CLERK'S NOTICE RESETTING INITIAL CASE MANAGEMENT CONFERENCE. Initial Case Management Conference previously set for 2/18/2027 is RESET for 2/16/2027 at 02:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case…”",
+      "latest_meaningful_event": "“CLERK'S NOTICE RESETTING INITIAL CASE MANAGEMENT CONFERENCE. Initial Case Management Conference previously set for 2/18/2027 is RESET for 2/16/2027 at 02:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case…”",
+      "latest_meaningful_event_date": "2026-12-16",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "unknown",
+      "procedural_stage": "service_or_initial_admin",
       "pending_motion_or_next_event": null,
       "related_cases": [],
       "confidence_level": "low",
       "missing_information": [
-        "The complaint and later filings are needed to assess the allegations and posture."
+        "The available record does not establish the underlying allegations or outcome."
       ],
-      "source_references": []
+      "source_references": [
+        {
+          "entry_number": "11",
+          "date": "2026-12-16"
+        }
+      ]
     },
-    "plain_language_summary": "Chicken Soup for the Soul, LLC v. SpaceX Super Intelligence Corp. · November 4, 2026. Only the case record is available.",
-    "docket_last_checked": "2026-12-13",
+    "plain_language_summary": "Dec 16, 2026 · “CLERK'S NOTICE RESETTING INITIAL CASE MANAGEMENT CONFERENCE. Initial Case Management Conference previously set for 2/18/2027 is RESET for 2/16/2027 at 02:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case…”",
+    "docket_last_checked": "2026-12-17",
     "brief": {
-      "stage": "unknown",
-      "label": "Case record only",
-      "method": "metadata",
+      "label": "Docket administration",
+      "stage": "service_or_initial_admin",
+      "method": "excerpt",
       "issue": "",
-      "development": "Chicken Soup for the Soul, LLC v. SpaceX Super Intelligence Corp. · November 4, 2026. Only the case record is available.",
-      "effect": "The caption and filing information identify the case.",
-      "limit": "The complaint and later filings are needed to assess the allegations and posture.",
-      "refs": [],
-      "focus": null,
-      "date": null,
-      "latest": null,
-      "count": 0,
-      "coverage": "limited",
+      "issue_refs": [],
+      "development": "“CLERK'S NOTICE RESETTING INITIAL CASE MANAGEMENT CONFERENCE. Initial Case Management Conference previously set for 2/18/2027 is RESET for 2/16/2027 at 02:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case…”",
+      "effect": "This entry concerns administration of the case.",
+      "limit": "The available record does not establish the underlying allegations or outcome.",
+      "focus": "11",
+      "refs": [
+        "11"
+      ],
+      "date": "2026-12-16",
+      "latest": "2026-12-16",
+      "count": 1,
       "status_ref": null,
-      "issue_refs": []
+      "coverage": "limited"
     }
   },
   {
@@ -24290,7 +24710,7 @@
       ]
     },
     "plain_language_summary": "Nov 17, 2026 · The Cambronne plaintiffs filed executed waivers of service in their copyright case against SpaceX Super Intelligence entities. The complaint lists an exhibit of the plaintiffs’ works.",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-17",
     "brief": {
       "label": "Service waived",
       "stage": "service_or_initial_admin",
@@ -24494,7 +24914,7 @@
       ]
     },
     "plain_language_summary": "Nov 25, 2026 · Judge Lin found the Eight Mile Style action against Suno related to three other cases.",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-17",
     "brief": {
       "label": "Related cases",
       "stage": "motion_practice",
@@ -24804,7 +25224,7 @@
       ]
     },
     "plain_language_summary": "Dec 7, 2026 · The defendants proposed a schedule in Rosen’s California stockholder derivative action involving Alphabet and individual defendants.",
-    "docket_last_checked": "2026-12-13",
+    "docket_last_checked": "2026-12-17",
     "brief": {
       "label": "Schedule proposed",
       "stage": "motion_practice",
@@ -26021,57 +26441,108 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Case record only",
+    "procedural_posture": "Complaint filed",
     "parties": {
       "plaintiff": "Skyhorse Publishing, Inc.",
       "defendant": "SpaceX Super Intelligence Corp."
     },
     "judges": [],
     "key_rulings": [],
-    "docket_entries": [],
+    "docket_entries": [
+      {
+        "entry_number": "4",
+        "date": "2026-12-16",
+        "raw_text": "Case assigned to Magistrate Judge Nathanael M. Cousins. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and all other new case documents upon the opposing parties. For information, visit E-Filing A New Civil Case at http://cand.uscourts.gov/ecf/caseopening.Standing orders can be downloaded from the court's web page at www.cand.uscourts.gov/judges. Upon receipt, the summons will be issued and returned electronically. A scheduling order will be sent by Notice of Electronic Filing (NEF) within two business days. Consent/Declination due by 12/30/2026. (krp, COURT STAFF) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "“Case assigned to Magistrate Judge Nathanael M. Cousins. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489474363",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "3",
+        "date": "2026-12-15",
+        "raw_text": "REPORT on the filing or determination of an action regarding Copyrights (AO-121) (cc: form mailed to register). (Brannen, Elizabeth) (Filed on 12/15/2026) (Entered: 12/15/2026)",
+        "summary": "“REPORT on the filing or determination of an action regarding Copyrights (AO-121) (cc: form mailed to register). (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489285438",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "2",
+        "date": "2026-12-15",
+        "raw_text": "Certificate of Interested Entities by Skyhorse Publishing, Inc. identifying Other Affiliate ClaimsHero Holdings LLC, Other Affiliate Stris & Maher LLP, Other Affiliate Freedman Norman Friedland LLP, Other Affiliate Skyhorse Publishing, Inc. for Skyhorse Publishing, Inc.. (Brannen, Elizabeth) (Filed on 12/15/2026) (Entered: 12/15/2026)",
+        "summary": "“Certificate of Interested Entities by Skyhorse Publishing, Inc. identifying Other Affiliate ClaimsHero Holdings LLC, Other Affiliate Stris & Maher LLP, Other Affiliate Freedman Norman Friedland LLP, Other…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489282849",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-12-11",
+        "raw_text": "COMPLAINT against All Defendants ( Filing fee $ 411, receipt number ACANDC-22846348.). Filed by Skyhorse Publishing, Inc.. (Attachments: # 1 Exhibit A)(Brannen, Elizabeth) (Filed on 12/11/2026) (Entered: 12/11/2026)",
+        "summary": "Skyhorse Publishing, Inc. filed a complaint against all defendants.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488818477",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against All Defendants ( Filing fee $ 411, receipt number ACANDC-22846348.). Filed by Skyhorse Publishing, Inc."
+          }
+        ]
+      }
+    ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75500153/skyhorse-publishing-inc-v-spacex-super-intelligence-corp/",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-17",
     "discovered_date": "2026-12-12",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Case record only",
-      "why_it_matters": "The caption and filing information identify the case.",
-      "latest_change": "Skyhorse Publishing, Inc. v. SpaceX Super Intelligence Corp. · December 11, 2026. Only the case record is available.",
-      "latest_meaningful_event": "Skyhorse Publishing, Inc. v. SpaceX Super Intelligence Corp. · December 11, 2026. Only the case record is available.",
-      "latest_meaningful_event_date": null,
+      "current_posture": "Complaint filed",
+      "why_it_matters": "The complaint states the plaintiff’s allegations.",
+      "latest_change": "Skyhorse Publishing, Inc. filed a complaint against all defendants.",
+      "latest_meaningful_event": "Skyhorse Publishing, Inc. filed a complaint against all defendants.",
+      "latest_meaningful_event_date": "2026-12-11",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "unknown",
+      "procedural_stage": "newly_filed",
       "pending_motion_or_next_event": null,
       "related_cases": [],
-      "confidence_level": "low",
+      "confidence_level": "medium",
       "missing_information": [
-        "The complaint and later filings are needed to assess the allegations and posture."
+        "The docket description does not establish what conduct occurred or whether the claims have merit."
       ],
-      "source_references": []
+      "source_references": [
+        {
+          "entry_number": "1",
+          "date": "2026-12-11"
+        }
+      ]
     },
-    "plain_language_summary": "Skyhorse Publishing, Inc. v. SpaceX Super Intelligence Corp. · December 11, 2026. Only the case record is available.",
+    "plain_language_summary": "Dec 11, 2026 · Skyhorse Publishing, Inc. filed a complaint against all defendants.",
     "brief": {
-      "stage": "unknown",
-      "label": "Case record only",
-      "method": "metadata",
+      "label": "Complaint filed",
+      "stage": "newly_filed",
+      "method": "claude",
       "issue": "",
-      "development": "Skyhorse Publishing, Inc. v. SpaceX Super Intelligence Corp. · December 11, 2026. Only the case record is available.",
-      "effect": "The caption and filing information identify the case.",
-      "limit": "The complaint and later filings are needed to assess the allegations and posture.",
-      "refs": [],
-      "focus": null,
-      "date": null,
-      "latest": null,
-      "count": 0,
-      "coverage": "limited",
+      "issue_refs": [],
+      "development": "Skyhorse Publishing, Inc. filed a complaint against all defendants.",
+      "effect": "The complaint states the plaintiff’s allegations.",
+      "limit": "The docket description does not establish what conduct occurred or whether the claims have merit.",
+      "focus": "1",
+      "refs": [
+        "1"
+      ],
+      "date": "2026-12-11",
+      "latest": "2026-12-16",
+      "count": 4,
       "status_ref": null,
-      "issue_refs": []
-    }
+      "coverage": "partial"
+    },
+    "docket_last_checked": "2026-12-17"
   },
   {
     "id": "encyclopaedia-britannica-inc-v-anthropic-pbc",
@@ -31603,11 +32074,62 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "463131161",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "5",
+        "date": "2026-04-10",
+        "raw_text": "CORPORATE DISCLOSURE STATEMENT indicating no Corporate Parents and/or Affiliates. Filed pursuant to Fed.R.Civ.P 7.1(a)(1). Filed by Golfholics Inc. (Bailey, Janelle) (Entered: 04/10/2026)",
+        "summary": "“CORPORATE DISCLOSURE STATEMENT indicating no Corporate Parents and/or Affiliates. Filed pursuant to Fed.R.Civ.P 7.1(a)(1). Filed by Golfholics Inc. (Bailey, Janelle)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "460406392",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "4",
+        "date": "2026-04-10",
+        "raw_text": "CORPORATE DISCLOSURE STATEMENT indicating no Corporate Parents and/or Affiliates. Filed pursuant to Fed.R.Civ.P 7.1(a)(1). Filed by Ted Entertainment Inc. (Bailey, Janelle) (Entered: 04/10/2026)",
+        "summary": "“CORPORATE DISCLOSURE STATEMENT indicating no Corporate Parents and/or Affiliates. Filed pursuant to Fed.R.Civ.P 7.1(a)(1). Filed by Ted Entertainment Inc. (Bailey, Janelle)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "460406393",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "3",
+        "date": "2026-04-07",
+        "raw_text": "Summons(es) Electronically Issued as to Defendant Amazon.com Inc (MIH) (Entered: 04/07/2026)",
+        "summary": "“Summons(es) Electronically Issued as to Defendant Amazon.com Inc (MIH)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "460021692",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "2",
+        "date": "2026-04-07",
+        "raw_text": "Notice of Filing Deficiency re 1 Complaint,. ***Action Required*** Copyright/Patent/Trademark Forms Omitted.See attached letter for more information and instructions. (MIH) (Entered: 04/07/2026)",
+        "summary": "“Notice of Filing Deficiency re 1 Complaint,. ***Action Required*** Copyright/Patent/Trademark Forms Omitted.See attached letter for more information and instructions. (MIH)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "460021700",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-04-03",
+        "raw_text": "COMPLAINT against defendant(s) Amazon.com, Inc. with JURY DEMAND (Receipt # AWAWDC-9590281) filed by Ted Entertainment, Inc., Matt Fisher, Golfholics, Inc.. (Attachments: # 1 Summons Summons, # 2 Civil Cover Sheet Civil Cover Sheet)(Bailey, Janelle) (Attachment 2 replaced on 4/8/2026 due to malformed PDF) (CDA). (Entered: 04/03/2026)",
+        "summary": "Ted Entertainment, Inc., Matt Fisher, and Golfholics, Inc. filed a complaint with a jury demand against Amazon.com, Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "459660025",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against defendant(s) Amazon.com, Inc. with JURY DEMAND (Receipt # AWAWDC-9590281) filed by Ted Entertainment, Inc., Matt Fisher, Golfholics, Inc."
+          }
+        ]
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/73143369/ted-entertainment-inc-v-amazoncom-inc/",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "discovered_date": "2026-12-16",
     "brief": {
       "label": "Dismissal notice corrected",
@@ -31615,7 +32137,7 @@
       "method": "record",
       "issue": "The complaint includes a jury demand.",
       "issue_refs": [
-        "13"
+        "1"
       ],
       "development": "The clerk removed Matt Fisher’s name as a filer of Ted Entertainment’s voluntary dismissal notice in the Amazon case.",
       "effect": "The correction concerns who filed the notice. Golfholics had filed a separate dismissal notice in September.",
@@ -31628,7 +32150,7 @@
       ],
       "date": "2026-10-28",
       "latest": "2026-10-28",
-      "count": 32,
+      "count": 37,
       "status_ref": null,
       "coverage": "partial"
     },
@@ -31654,8 +32176,8 @@
       ],
       "source_references": [
         {
-          "entry_number": "13",
-          "date": "2026-06-30"
+          "entry_number": "1",
+          "date": "2026-04-03"
         },
         {
           "entry_number": "28",
@@ -31671,7 +32193,7 @@
         }
       ]
     },
-    "docket_backlog": true
+    "docket_last_checked": "2026-12-17"
   },
   {
     "id": "das-v-meta-platforms-inc",
@@ -31722,11 +32244,71 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "478074260",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "17",
+        "date": "2026-08-25",
+        "raw_text": "SUPPLEMENT by Kalishwar Das to 11 Amended Complaint. (Attachments: # 1 Duplicates of page 1, # 2 Exhibit Index, # 3 Exhibit ZENODO-1, # 4 Exhibit CC-LICENSE-1, # 5 Exhibit META-1, # 6 Exhibit META-2, # 7 Exhibit GOOGLE-1, # 8 Exhibit GOOGLE-2, # 9 Exhibit OPENAI-1, # 10 Exhibit OPENAI-2, # 11 Exhibit XCORP-1, # 12 Exhibit CXORP-2, # 13 Certificate of Service, # 14 Envelope)(wmil, ) (Entered: 08/25/2026)",
+        "summary": "“SUPPLEMENT by Kalishwar Das to 11 Amended Complaint.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "475734783",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "14",
+        "date": "2026-07-23",
+        "raw_text": "Local Rule 26.01 Answers to Interrogatories by Kalishwar Das. (Attachments: # 1 Envelope)(wmil, ) (Entered: 07/23/2026)",
+        "summary": "“Local Rule 26.01 Answers to Interrogatories by Kalishwar Das.”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "471923570",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "11",
+        "date": "2026-07-17",
+        "raw_text": "AMENDED COMPLAINT against Google LLC, Meta Platforms, Inc., OpenAI, Inc., X Corp., Does 1-50, filed by Kalishwar Das. Service due by 10/15/2026 (Attachments: # 1 Exhibit Index, # 2 Exhibit A-1: GTOE copyright registration certificate (TXu 2-541-568), # 3 Exhibit A-2: TTOD pending copyright application, # 4 Exhibit B-1: GTOE publication on CERN Zenodo, # 5 Exhibit B-2: TTOD publication on CERN Zenodo, # 6 Exhibit B-3: GTOE other platform publication, # 7 Exhibit B-4: Propaedeutic works characterization document, # 8 Exhibit B-5: GTOE additional platform publication, # 9 Exhibit C-1: GTOE original expression (formulations, prose, structure), # 10 Exhibit D-1: noai/ noimageai directives + cdtproject.org restrictions, # 11 Exhibit D-2: Additional restrictions documentation, # 12 Exhibit D-3: UZ-Tech / metadata-level restrictions, # 13 Exhibit D-4: CDTAI.US authorized channel documentation, # 14 Exhibit E-1: CDT segments -only GTOE and TTOD publicly released, # 15 Exhibit F-1: Authorship/ ownership documentation, # 16 Exhibit F-2: Financial harm / commercialization disruption, # 17 Exhibit F-4: Notice confirmation documentation, # 18 Exhibit F-5: Server access logs (crawler activity post-December 20, 2025), # 19 Exhibit G-1 through G-4: Certified mail notices to each defendant's CLO, # 20 Exhibit H-1 through H-6: Delivery confirmations for both notice rounds, # 21 Exhibit July 14, 2026 AI Outputs, # 22 Envelope)(wmil, ) Supplement filed at 17 on 8/25/2026 (wmil, ). (Entered: 07/20/2026)",
+        "summary": "“AMENDED COMPLAINT against Google LLC, Meta Platforms, Inc., OpenAI, Inc., X Corp., Does 1-50, filed by Kalishwar Das. Service due by 10/15/2026”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "471491621",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "9",
+        "date": "2026-07-15",
+        "raw_text": "PROPER FORM ORDER: Case to be brought into proper form by 8/5/2026. Add an additional 3 days only if served by mail or otherwise allowed under Fed. R. Civ. P. 6. Signed by Magistrate Judge Paige J Gossett on 7/15/2026. (wmil, ) (Entered: 07/15/2026)",
+        "summary": "“PROPER FORM ORDER: Case to be brought into proper form by 8/5/2026. Add an additional 3 days only if served by mail or otherwise allowed under Fed. R. Civ. P. 6. Signed by Magistrate Judge Paige J Gossett on…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "470925160",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "5",
+        "date": "2026-06-23",
+        "raw_text": "Report on the Filing or Determination of an Action or Appeal Regarding a Copyright. (lbak) (Entered: 06/23/2026)",
+        "summary": "“Report on the Filing or Determination of an Action or Appeal Regarding a Copyright. (lbak)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468465606",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-06-18",
+        "raw_text": "COMPLAINT against Google LLC, Meta Platforms, Inc., OpenAI, Inc., X Corp. (Filing fee $ 405 receipt number 300122506.), filed by Kalishwar Das. (Attachments: # 1 Supporting Documents) (lbak) (Entered: 06/22/2026)",
+        "summary": "Kalishwar Das filed a complaint against Google LLC, Meta Platforms, Inc., OpenAI, Inc., and X Corp.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "468231063",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against Google LLC, Meta Platforms, Inc., OpenAI, Inc., X Corp. (Filing fee $ 405 receipt number 300122506.), filed by Kalishwar Das."
+          }
+        ]
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/73511432/das-v-meta-platofrms-inc/",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "discovered_date": "2026-12-16",
     "brief": {
       "label": "Amendment denied without prejudice",
@@ -31743,7 +32325,7 @@
       ],
       "date": "2026-11-30",
       "latest": "2026-11-30",
-      "count": 3,
+      "count": 9,
       "status_ref": null,
       "coverage": "partial"
     },
@@ -31774,7 +32356,7 @@
         }
       ]
     },
-    "docket_backlog": true
+    "docket_last_checked": "2026-12-17"
   },
   {
     "id": "the-post-and-courier-inc-v-microsoft-corporation",
