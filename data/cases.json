@@ -31775,5 +31775,70 @@
       ]
     },
     "docket_backlog": true
+  },
+  {
+    "id": "the-post-and-courier-inc-v-microsoft-corporation",
+    "name": "The Post and Courier, Inc. v. MICROSOFT CORPORATION",
+    "court": "District Court, S.D. New York",
+    "court_full": "District Court, S.D. New York",
+    "docket_number": "1:26-cv-11111",
+    "courtlistener_docket_id": "75526272",
+    "date_filed": "2026-12-16",
+    "claims": [
+      "copyright infringement"
+    ],
+    "legal_theories": [],
+    "status": "active",
+    "procedural_posture": "Case record only",
+    "parties": {
+      "plaintiff": "The Post and Courier, Inc.",
+      "defendant": "MICROSOFT CORPORATION"
+    },
+    "judges": [],
+    "key_rulings": [],
+    "docket_entries": [],
+    "source": "courtlistener",
+    "courtlistener_url": "https://www.courtlistener.com/docket/75526272/the-post-and-courier-inc-v-microsoft-corporation/",
+    "last_updated": "2026-12-17",
+    "discovered_date": "2026-12-17",
+    "brief": {
+      "stage": "unknown",
+      "label": "Case record only",
+      "method": "metadata",
+      "issue": "",
+      "development": "The Post and Courier, Inc. v. MICROSOFT CORPORATION · December 16, 2026. Only the case record is available.",
+      "effect": "The caption and filing information identify the case.",
+      "limit": "The complaint and later filings are needed to assess the allegations and posture.",
+      "refs": [],
+      "focus": null,
+      "date": null,
+      "latest": null,
+      "count": 0,
+      "coverage": "limited",
+      "status_ref": null,
+      "issue_refs": []
+    },
+    "plain_language_summary": "The Post and Courier, Inc. v. MICROSOFT CORPORATION · December 16, 2026. Only the case record is available.",
+    "case_intelligence": {
+      "case_theory": "Specific allegations require the underlying filings.",
+      "current_posture": "Case record only",
+      "why_it_matters": "The caption and filing information identify the case.",
+      "latest_change": "The Post and Courier, Inc. v. MICROSOFT CORPORATION · December 16, 2026. Only the case record is available.",
+      "latest_meaningful_event": "The Post and Courier, Inc. v. MICROSOFT CORPORATION · December 16, 2026. Only the case record is available.",
+      "latest_meaningful_event_date": null,
+      "claim_category": "unknown",
+      "claims_asserted": [],
+      "ai_conduct_alleged": null,
+      "works_or_data_at_issue": null,
+      "technology_or_model_at_issue": null,
+      "procedural_stage": "unknown",
+      "pending_motion_or_next_event": null,
+      "related_cases": [],
+      "confidence_level": "low",
+      "missing_information": [
+        "The complaint and later filings are needed to assess the allegations and posture."
+      ],
+      "source_references": []
+    }
   }
 ]
