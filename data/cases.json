@@ -2951,7 +2951,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72505713/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/",
     "last_updated": "2026-12-17",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Briefing",
@@ -4449,7 +4449,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73294740/elsevier-inc-v-meta-platforms-inc/",
     "last_updated": "2026-09-27",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Transfer ordered",
@@ -4494,8 +4494,7 @@
       "count": 46,
       "status_ref": null,
       "coverage": "partial"
-    },
-    "docket_backlog": true
+    }
   },
   {
     "id": "carreyrou-v-openai-inc",
@@ -4916,7 +4915,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73284844/carreyrou-v-openai-inc/",
     "last_updated": "2026-10-31",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay under consideration",
@@ -5006,7 +5005,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73384790/hobbs-v-meta-platforms-inc/",
     "last_updated": "2026-06-11",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Complaint filed",
@@ -5451,7 +5450,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73243293/seiu-pension-plan-master-trust-v-adobe-inc/",
     "last_updated": "2026-11-07",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Related-case referral",
@@ -6229,7 +6228,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72492986/encyclopaedia-britannica-inc-v-openai-inc/",
     "last_updated": "2026-11-01",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Stay ordered · stay order recorded",
@@ -6365,7 +6364,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73399431/tesseract-systems-llc-v-soundhound-inc/",
     "last_updated": "2026-06-06",
     "discovered_date": "2026-06-01",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Patent complaint",
@@ -6500,7 +6499,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72392052/poulin-holdings-llc-v-databricks-inc/",
     "last_updated": "2026-06-11",
     "discovered_date": "2026-06-01",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Patent complaint",
@@ -6654,7 +6653,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72377338/kogon-v-google-llc/",
     "last_updated": "2026-07-29",
     "discovered_date": "2026-06-01",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Google challenged the complaint. The plaintiffs opposed dismissal and asked to file another response.",
       "current_posture": "Dismissal briefing",
@@ -6807,7 +6806,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73446028/american-federation-of-musicians-of-the-united-states-and-canada-v/",
     "last_updated": "2026-08-22",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Partial dismissal",
@@ -6969,7 +6968,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73166286/valtrus-innovations-limited-v-lumen-technologies-inc/",
     "last_updated": "2026-06-11",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Complaint filed",
@@ -7564,7 +7563,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72505829/bmg-rights-management-us-llc-v-anthropic-pbc/",
     "last_updated": "2026-12-15",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -9275,7 +9274,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73402641/cable-news-network-inc-v-perplexity-ai-inc/",
     "last_updated": "2026-10-01",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Partial dismissal requested",
@@ -9428,7 +9427,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73231690/true-footage-inc-v-automax-ai-inc/",
     "last_updated": "2026-12-06",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Order entered",
@@ -9758,7 +9757,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72518947/xai-llc-v-bonta/",
     "last_updated": "2026-11-19",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Appellate briefing",
@@ -10296,7 +10295,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72384605/gracenote-media-services-llc-v-openai-foundation/",
     "last_updated": "2026-10-28",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Stay ordered · stay order recorded",
@@ -10791,7 +10790,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73237887/semantic-engines-llc-v-microsoft-corporation/",
     "last_updated": "2026-06-06",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Case record only",
@@ -11354,7 +11353,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73494355/shakespeare-v-anthropic-pbc/",
     "last_updated": "2026-12-03",
     "discovered_date": "2026-06-21",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-18",
     "case_intelligence": {
       "case_theory": "The complaint lists an exhibit of allegedly infringed works. The immediate dispute is whether discovery should wait.",
       "current_posture": "Discovery pause requested",
@@ -11863,7 +11862,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "brief": {
       "label": "Coordinated proceedings",
       "stage": "motion_practice",
@@ -15822,7 +15821,7 @@
       ]
     },
     "plain_language_summary": "Oct 19, 2026 · Round Hill’s complaint alleges copyright infringement, circumvention of protection measures and changes to copyright management information. The parties proposed a timetable for amendment and dismissal briefing.",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-18",
     "brief": {
       "label": "Proposed schedule",
       "stage": "motion_practice",
@@ -17534,7 +17533,7 @@
       ]
     },
     "plain_language_summary": "Aug 23, 2026 · IOT Innovations listed six patent use charts in its complaint against Signify Netherlands, including a chart for reissue patent RE44,742.",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-18",
     "brief": {
       "label": "Patent complaint",
       "stage": "newly_filed",
@@ -22613,7 +22612,7 @@
       ]
     },
     "plain_language_summary": "Oct 19, 2026 · Levine filed a complaint against Meta. The docket includes a report to the Register of Copyrights.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "brief": {
       "label": "Copyright filing",
       "stage": "newly_filed",
@@ -22752,7 +22751,7 @@
       ]
     },
     "plain_language_summary": "Nov 3, 2026 · The court assigned Winspear’s copyright case against Meta to Judge Vince Chhabria.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "brief": {
       "label": "Reassignment",
       "stage": "service_or_initial_admin",
@@ -22838,7 +22837,7 @@
       ]
     },
     "plain_language_summary": "Nov 17, 2026 · The plaintiffs filed an executed waiver of service in Reno v. Meta.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-18",
     "brief": {
       "label": "Service waiver",
       "stage": "service_or_initial_admin",
@@ -22975,7 +22974,7 @@
       ]
     },
     "plain_language_summary": "Dec 11, 2026 · Plaintiffs filed a brief responding to the court's order to show cause regarding joinder.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-18",
     "brief": {
       "label": "Briefing",
       "stage": "motion_practice",
@@ -23119,7 +23118,7 @@
       ]
     },
     "plain_language_summary": "Dec 11, 2026 · Plaintiffs filed a response brief to the court's order to show cause regarding joinder.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-18",
     "brief": {
       "label": "Briefing",
       "stage": "motion_practice",
@@ -27961,11 +27960,20 @@
             "quote": "COMPLAINT against All Defendants ( Filing fee $ 405, receipt number ACANDC-22697285.). Filed by KAREN KAYE LEE, ABILENE MUSIC LLC, ABG EPE IP LLC, ELVIS PRESLEY ENTERPRISES, LLC, MELISSA FERRICK, JASON SIMEON ABERBACH"
           }
         ]
+      },
+      {
+        "entry_number": "28",
+        "date": "2026-12-16",
+        "raw_text": "WAIVER OF SERVICE Returned Executed filed by Karen Kaye Lee, Abilene Music LLC, ABG EPE IP LLC, Elvis Presley Enterprises, LLC, Melissa Ferrick, Jason Simeon Aberbach, The Luigi Creatore Trust and Claire Creatore and Stephen Chapman as Trustees, Janice Macdowell, Steven Baum, Raleigh Music Publishing LLC, Lori Zimmerman, Karen Zimmerman, The Susan T. Aberbach Revocable Trust and Susan T. Aberbach as Trustee, Helene Kaye, The Decedents Exempt Trust Created Under the Anne-Rachel Aberbach Family Trust and Steven Lee as Trustee. Service waived by Suno, Inc. waiver sent on 12/11/2026, answer due 2/9/2027. (Busch, Richard) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "“WAIVER OF SERVICE Returned Executed filed by Karen Kaye Lee, Abilene Music LLC, ABG EPE IP LLC, Elvis Presley Enterprises, LLC, Melissa Ferrick, Jason Simeon Aberbach, The Luigi Creatore Trust and Claire…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489335040",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75087621/elvis-presley-enterprises-llc-v-suno-inc/",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-18",
     "discovered_date": "2026-12-16",
     "brief": {
       "label": "Proposed schedule",
@@ -27983,8 +27991,8 @@
         "14"
       ],
       "date": "2026-12-04",
-      "latest": "2026-12-04",
-      "count": 26,
+      "latest": "2026-12-16",
+      "count": 27,
       "status_ref": null,
       "coverage": "partial"
     },
@@ -28023,7 +28031,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-16"
+    "docket_last_checked": "2026-12-18"
   },
   {
     "id": "woulard-v-uncharted-labs-inc",
@@ -31675,11 +31683,203 @@
             "quote": "COMPLAINT against Meta Platforms, Inc. ( Filing fee $ 405, receipt number ACANDC-21944007.). Filed by Cognella, Inc."
           }
         ]
+      },
+      {
+        "entry_number": "189",
+        "date": "2026-12-17",
+        "raw_text": "Administrative Motion to File Under Seal Unredacted Declaration of Bassim Hamadeh in Connection with Plaintiffs' Motion for Partial Summary Judgment filed by Cognella, Inc.. (Attachments: # 1 Declaration of Bassim Hamadeh in Relation to Plaintiffs' Administrative Motion to Seal, # 2 Exhibit A - Declaration of Bassim Hamadeh in Relation to Plaintiffs' Administrative Motion to Seal [FILED UNDER SEAL], # 3 Proposed Order)(Brannen, Elizabeth) (Filed on 12/17/2026) (Entered: 12/17/2026)",
+        "summary": "“Administrative Motion to File Under Seal Unredacted Declaration of Bassim Hamadeh in Connection with Plaintiffs' Motion for Partial Summary Judgment filed by Cognella, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489470194",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "188",
+        "date": "2026-12-17",
+        "raw_text": "EXHIBITS re 187 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Motion for Partial Summary Judgment filed byCognella, Inc.. (Attachments: # 1 Brannen Decl. Ex. 62 - Grosul Dep. Ex. 23, # 2 Brannen Decl. Ex. 63 - Meta Data Licensing Budget (META_CCC_00031690), # 3 Brannen Decl. Ex. 64 - Venus Dep. Ex. 24B (META_EM_CCC_K_00913828), # 4 Brannen Decl. Ex. 65 - Grosul Dep. Tr. Excerpts, # 5 Brannen Decl. Ex. 66 - Meta Resp. & Objs. to Cambronne 1st RFAs (6.26.26), # 6 Brannen Decl. Ex. 67 - Meta Resp. & Objs. to Chicken Soup 1st RFAs (6.22.26), # 7 Brannen Decl. Ex. 68 - Meta Resp. & Objs. to Cognella 1st RFAs (6.22.26), # 8 Brannen Decl. Ex. 69 - Hamadeh Dep. Tr. Excerpts, # 9 Brannen Decl. Ex. 70 - Publisher Price Quote for AI Training Rights (META_EM_CCC_K_00922048), # 10 Brannen Decl. Ex. 71 - Publisher Price Quote for AI Training Rights (META_EM_CCC_K_00729349), # 11 Brannen Decl. Ex. 72 - Taylor & Francis Data Form (META_EM_CCC_K_00932987), # 12 Brannen Decl. Ex. 73 - Publisher Price Quote for AI Training Rights (META_CCC_00011484), # 13 Brannen Decl. Ex. 74 - Meta Standard Data License Agreement (META_EM_CCC_K_00724917), # 14 Brannen Decl. Ex. 75 - Meta Gen AI Publisher Deals Term Sheet (META_KADRE_CCC_00237617), # 15 Brannen Decl. Ex. 76 - Wang Dep. Ex. 35 (META_EM_CCC_K_00042715), # 16 Brannen Decl. Ex. 77 - Foss Dep. Tr. Excerpts, # 17 Brannen Decl. Ex. 78 - Meta News Content License Agreement (META_EM_CCC_K_00896779), # 18 Brannen Decl. Ex. 79 - Meta Doc re Licensing and Fair Use (META_CCC_00031689), # 19 Brannen Decl. Ex. 80 - Meta Doc re Licensing and Fair Use (META_EM_CCC_K_00963834), # 20 Brannen Decl. Ex. 81 - Meta Doc re Licensing and Fair Use (META_EM_CCC_K_00911235), # 21 Brannen Decl. Ex. 82 - Meta Doc re Llama 4 Goals (META_KADRE_CCC_00172959), # 22 Brannen Decl. Ex. 84 - Beldock 30(b)(6) Dep. Ex. 6, # 23 Brannen Decl. Ex. 89 - Sankararman Dep. Ex. 2 (META_KADRE_CCC_00235739), # 24 Brannen Decl. Ex. 90 - Meta Doc re IP Risk of Model Outputs (META_EM_CCC_K_16231687), # 25 Brannen Decl. Ex. 91 - Meta Doc re IP Risk of Model Outputs (META_EM_CCC_K_03082521), # 26 Brannen Decl. Ex. 92 - Meta Doc re IP Risk of Model Outputs (META_EM_CCC_K_00040104), # 27 Brannen Decl. Ex. 93 - Zuckerberg Dep. Ex. 13 (META_EM_CCC_K_01244310), # 28 Brannen Decl. Ex. 96 - Scissors 30(b)(1) Dep. Tr. Excerpts, # 29 Brannen Decl. Ex. 98 - Meta Employee Communication re Copyright (META_KADRE_CCC_00238836), # 30 Brannen Decl. Ex. 99 - Venus Dep. Tr. Excerpts, # 31 Brannen Decl. Ex. 103 - Berger Reply Expert Rpt. (11.13.26), # 32 Brannen Decl. Ex. 104 - Berger Opening Expert Rpt. (10.2.26), # 33 Brannen Decl. Ex. 107 - Tucker Rebuttal Expert Rpt. (10.30.26), # 34 Brannen Decl. Ex. 108 - Meta Doc re Licensing and Fair Use (META_EM_CCC_K_00941132), # 35 Brannen Decl. Ex. 109 - Meta Doc re Licensing and Fair Use (META_EM_CCC_K_00963979), # 36 Brannen Decl. Ex. 110 - Meta Doc re Licensing and Fair Use (META_EM_CCC_K_15071127), # 37 Brannen Decl. Ex. 111 - Meta Doc re Licensing and Fair Use (META_EM_CCC_K_15071332), # 38 Choffnes Decl. Ex. A - Corrected Expert Report, # 39 Choffnes Decl. Ex. B - Rebuttal Expert Report, # 40 Choffnes Decl. Ex. C - Reply Expert Report, # 41 Choffnes Decl. Ex. D - Errata to Expert Reports, # 42 Malackowski Decl. Ex. A - Rebuttal Report and Appendices, # 43 Dhillon Decl. Ex. A - Opening Expert Report, # 44 Dhillon Decl. Ex. B - Rebuttal Expert Report, # 45 Dhillon Decl. Ex. C - Reply Expert Report)(Related document(s) 187 ) (Brannen, Elizabeth) (Filed on 12/17/2026) (Entered: 12/17/2026)",
+        "summary": "“EXHIBITS re 187 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Motion for Partial Summary Judgment filed byCognella, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489470195",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "187",
+        "date": "2026-12-17",
+        "raw_text": "Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Motion for Partial Summary Judgment filed by Cognella, Inc.. (Attachments: # 1 Declaration of Lauren Martin in Support of Admin. Mot. to Consider Sealing Another Party's Material, # 2 2026.12.16 SEALED Plaintiffs' Motion for Summary Judgment (Redactions Highlighted), # 3 Brannen Decl. Ex. 7 - Meta Doc re AI Investment Plans (META_EM_CCC_K_02560096), # 4 Brannen Decl. Ex. 8 - Zuckerberg Dep. Tr. Excerpts, # 5 Brannen Decl. Ex. 9 - Meta GenAI Revenue Projections (META_EM_CCC_K_01120190), # 6 Brannen Decl. Ex. 10 - Meta 4th Supp. Resp. to Chicken Soup 1st Interrogs. (12.9.26), # 7 Brannen Decl. Ex. 11 - Beldock 30(b)(1) Dep. Ex. 12 (META_EM_CCC_K_01271719), # 8 Brannen Decl. Ex. 13 - Berger Dep. Tr. Excerpts, # 9 Brannen Decl. Ex. 14 - Beldock 30(b)(6) Dep. Tr. Excerpts, # 10 Brannen Decl. Ex. 15 - Sundararajan Expert Rpt, # 11 Brannen Decl. Ex. 18 - Meta Doc re Llama Downloads (META_EM_CCC_K_16167909), # 12 Brannen Decl. Ex. 19 - Sankararman Dep. Tr. Excerpts, # 13 Brannen Decl. Ex. 20 - Zhang Dep. Tr. Excerpts, # 14 Brannen Decl. Ex. 21 - Beldock 30(b)(1) Dep. Tr. Excerpts, # 15 Brannen Decl. Ex. 22 - Bilmes Opening Expert Rpt, # 16 Brannen Decl. Ex. 23 - Cox Dep. Tr. Excerpts, # 17 Brannen Decl. Ex. 24 - Zuckerberg Dep. Ex. 9 (META_EM_CCC_K_00915375), # 18 Brannen Decl. Ex. 31 - Roller Dep. Ex. 3 (META_KADREY_00254958), # 19 Brannen Decl. Ex. 32 - Roller Dep. Ex. 11 (META_KADREY_00243366), # 20 Brannen Decl. Ex. 34 - Grosul Dep. Ex. 5 (META_EM_CCC_K_00941453), # 21 Brannen Decl. Ex. 35 - Grosul Dep. Ex. 2 (META_EM_CCC_K_00933565), # 22 Brannen Decl. Ex. 36 - Meta Doc re LibGen and Anna's Archive (META_CCC_00014015), # 23 Brannen Decl. Ex. 37 - Kambadur Dep. Ex. 11 (META_ENTRE_KADRE_00255016), # 24 Brannen Decl. Ex. 38 - Meta Resp. & Objs. to Pls.' 2d RFAs (8.31.26), # 25 Brannen Decl. Ex. 39 - Meta Doc re The Pile Dataset (META_KADRE_CCC_00252295), # 26 Brannen Decl. Ex. 41 - Roller Dep. Tr. Excerpts, # 27 Brannen Decl. Ex. 42 - Civin Dep. Tr. Excerpts, # 28 Brannen Decl. Ex. 43 - Kambadur Dep. Tr. Excerpts, # 29 Brannen Decl. Ex. 44 - Kambadur Dep. Ex. 8 (META_ENTRE_KADREY_00161213), # 30 Brannen Decl. Ex. 45 - Meta Doc re Approval to Ingest Annas Archive (META_KADRE_CCC_00204707), # 31 Brannen Decl. Ex. 46 - Wang Dep. Tr. Excerpts, # 32 Brannen Decl. Ex. 47 - Frederiksen-Cross Dep. Tr. Excerpts, # 33 Brannen Decl. Ex. 48 - Grosul Dep. Ex. 4 (META_EM_CCC_K_00936825), # 34 Brannen Decl. Ex. 49 - Grosul Dep. Ex. 22 (META_ENTRE_KADREY_00173041), # 35 Brannen Decl. Ex. 50 - Lindsay 30(b)(6) Dep. Tr. Excerpts, # 36 Brannen Decl. Ex. 51 - Meta 4th Supp. Resp. to Cambronne 1st Interrogs. (12.9.26), # 37 Brannen Decl. Ex. 52 - Meta 4th Supp. Resp. to Cognella 1st Interrogs. (12.9.26), # 38 Brannen Decl. Ex. 53 - Grosul Dep. Ex. 18 (META_EM_CCC_K_00948453), # 39 Brannen Decl. Ex. 54 - Cox Dep. Ex. 2 (META_EM_CCC_K_15075002), # 40 Brannen Decl. Ex. 55 - Cox Dep. Ex. 4 (META_EM_CCC_K_15074995), # 41 Brannen Decl. Ex. 56 - Beldock 30(b)(1) Dep. Ex. 11A (META_EM_CCC_K_01273686), # 42 Brannen Decl. Ex. 57 - Beldock 30(b)(6) Dep. Ex. 10, # 43 Brannen Decl. Ex. 58 - Meta Golden List of Books to Acquire (META_ENTRE_CCC_00025337), # 44 Brannen Decl. Ex. 60 - Consolidated Golden Domain Spreadsheet Excerpt (META_EM_CCC_K_00525801), # 45 Brannen Decl. Ex. 61 - Wang Dep. Ex. 36)(Brannen, Elizabeth) (Filed on 12/17/2026) (Entered: 12/17/2026)",
+        "summary": "“Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Motion for Partial Summary Judgment filed by Cognella, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489469799",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "186",
+        "date": "2026-12-17",
+        "raw_text": "Declaration of Paramveer Dhillon in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.. (Attachments: # 1 Dhillon Decl. Ex. A - Filed Under Seal, # 2 Dhillon Decl. Ex. B - Filed Under Seal, # 3 Dhillon Decl. Ex. C - Filed Under Seal)(Related document(s) 178 ) (Brannen, Elizabeth) (Filed on 12/17/2026) (Entered: 12/17/2026)",
+        "summary": "Cognella, Inc. filed the Declaration of Paramveer Dhillon, with exhibits filed under seal, in support of its motion for partial summary judgment against Meta Platforms, Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489469805",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "186",
+            "quote": "Declaration of Paramveer Dhillon in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.. (Attachments: # 1 Dhillon Decl. Ex. A - Filed Under Seal, # 2 Dhillon Decl. Ex. B - Filed Under Seal, # 3 Dhillon Decl. Ex. C - Filed Under Seal)"
+          },
+          {
+            "ref": "178",
+            "quote": "MOTION for Partial Summary Judgment filed by Cognella, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "185",
+        "date": "2026-12-17",
+        "raw_text": "Declaration of James E. Malackowski in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.. (Attachments: # 1 Malackowski Decl. Ex. A - Filed Under Seal)(Related document(s) 178 ) (Brannen, Elizabeth) (Filed on 12/17/2026) (Entered: 12/17/2026)",
+        "summary": "James E. Malackowski filed a declaration in support of Cognella, Inc.'s motion for partial summary judgment against Meta Platforms, Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489469234",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "185",
+            "quote": "Declaration of James E. Malackowski in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.."
+          },
+          {
+            "ref": "178",
+            "quote": "MOTION for Partial Summary Judgment filed by Cognella, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "184",
+        "date": "2026-12-17",
+        "raw_text": "Declaration of David R. Choffnes in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.. (Attachments: # 1 Choffnes Decl. Ex. A - Filed Under Seal, # 2 Choffnes Decl. Ex. B - Filed Under Seal, # 3 Choffnes Decl. Ex. C - Filed Under Seal, # 4 Choffnes Decl. Ex. D - Filed Under Seal)(Related document(s) 178 ) (Brannen, Elizabeth) (Filed on 12/17/2026) (Entered: 12/17/2026)",
+        "summary": "Cognella, Inc. filed the Declaration of David R. Choffnes in support of its motion for partial summary judgment against Meta Platforms, Inc., with four exhibits filed under seal.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489469237",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "184",
+            "quote": "Declaration of David R. Choffnes in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.. (Attachments: # 1 Choffnes Decl. Ex. A - Filed Under Seal, # 2 Choffnes Decl. Ex. B - Filed Under Seal, # 3 Choffnes Decl. Ex. C - Filed Under Seal, # 4 Choffnes Decl. Ex. D - Filed Under Seal)"
+          },
+          {
+            "ref": "178",
+            "quote": "MOTION for Partial Summary Judgment filed by Cognella, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "183",
+        "date": "2026-12-17",
+        "raw_text": "Declaration of Bassim Hamadeh in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.. (Related document(s) 178 ) (Brannen, Elizabeth) (Filed on 12/17/2026) (Entered: 12/17/2026)",
+        "summary": "Bassim Hamadeh filed a declaration in support of Cognella, Inc.'s motion for partial summary judgment against Meta Platforms, Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489469245",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "183",
+            "quote": "Declaration of Bassim Hamadeh in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.."
+          },
+          {
+            "ref": "178",
+            "quote": "MOTION for Partial Summary Judgment filed by Cognella, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "182",
+        "date": "2026-12-17",
+        "raw_text": "Declaration of Amy Newmark in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.. (Related document(s) 178 ) (Brannen, Elizabeth) (Filed on 12/17/2026) (Entered: 12/17/2026)",
+        "summary": "Amy Newmark submitted a declaration in support of Cognella, Inc.'s motion for partial summary judgment against Meta Platforms, Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489469247",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "182",
+            "quote": "Declaration of Amy Newmark in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.."
+          },
+          {
+            "ref": "178",
+            "quote": "MOTION for Partial Summary Judgment filed by Cognella, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "181",
+        "date": "2026-12-17",
+        "raw_text": "Declaration of Lisa Barretta in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.. (Related document(s) 178 ) (Brannen, Elizabeth) (Filed on 12/17/2026) (Entered: 12/17/2026)",
+        "summary": "Cognella, Inc. filed the Declaration of Lisa Barretta in support of its Motion for Partial Summary Judgment against Meta Platforms, Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489469259",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "181",
+            "quote": "Declaration of Lisa Barretta in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.."
+          },
+          {
+            "ref": "178",
+            "quote": "MOTION for Partial Summary Judgment filed by Cognella, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "180",
+        "date": "2026-12-17",
+        "raw_text": "Declaration of John Carreyrou in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.. (Related document(s) 178 ) (Brannen, Elizabeth) (Filed on 12/17/2026) (Entered: 12/17/2026)",
+        "summary": "Cognella, Inc. filed the Declaration of John Carreyrou in support of its Motion for Partial Summary Judgment against Meta Platforms, Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489469265",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "180",
+            "quote": "Declaration of John Carreyrou in Support of 178 MOTION for Partial Summary Judgment filed byCognella, Inc.."
+          },
+          {
+            "ref": "178",
+            "quote": "MOTION for Partial Summary Judgment filed by Cognella, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "179",
+        "date": "2026-12-17",
+        "raw_text": "EXHIBITS re 178 MOTION for Partial Summary Judgment filed byCognella, Inc.. (Attachments: # 1 Brannen Decl. Ex. 31 - Filed Under Seal, # 2 Brannen Decl. Ex. 32 - Filed Under Seal, # 3 Brannen Decl. Ex. 33 - USTR 2022 Notorious Markets List, # 4 Brannen Decl. Ex. 34 - Filed Under Seal, # 5 Brannen Decl. Ex. 35 - Filed Under Seal, # 6 Brannen Decl. Ex. 36 - Filed Under Seal, # 7 Brannen Decl. Ex. 37 - Filed Under Seal, # 8 Brannen Decl. Ex. 38 - Filed Under Seal, # 9 Brannen Decl. Ex. 39 - Filed Under Seal, # 10 Brannen Decl. Ex. 40 - Meta Resp. to Chicken Soup 2d Interrogs. (8.7.26), # 11 Brannen Decl. Ex. 41 - Filed Under Seal, # 12 Brannen Decl. Ex. 42 - Filed Under Seal, # 13 Brannen Decl. Ex. 43 - Filed Under Seal, # 14 Brannen Decl. Ex. 44 - Filed Under Seal, # 15 Brannen Decl. Ex. 45 - Filed Under Seal, # 16 Brannen Decl. Ex. 46 - Filed Under Seal, # 17 Brannen Decl. Ex. 47 - Filed Under Seal, # 18 Brannen Decl. Ex. 48 - Filed Under Seal, # 19 Brannen Decl. Ex. 49 - Filed Under Seal, # 20 Brannen Decl. Ex. 50 - Filed Under Seal, # 21 Brannen Decl. Ex. 51 - Filed Under Seal, # 22 Brannen Decl. Ex. 52 - Filed Under Seal, # 23 Brannen Decl. Ex. 53 - Filed Under Seal, # 24 Brannen Decl. Ex. 54 - Filed Under Seal, # 25 Brannen Decl. Ex. 55 - Filed Under Seal, # 26 Brannen Decl. Ex. 56 - Filed Under Seal, # 27 Brannen Decl. Ex. 57 - Filed Under Seal, # 28 Brannen Decl. Ex. 58 - Filed Under Seal, # 29 Brannen Decl. Ex. 60 - Filed Under Seal, # 30 Brannen Decl. Ex. 61 - Filed Under Seal, # 31 Brannen Decl. Ex. 62 - Filed Under Seal, # 32 Brannen Decl. Ex. 63 - Filed Under Seal, # 33 Brannen Decl. Ex. 64 - Filed Under Seal, # 34 Brannen Decl. Ex. 65 - Filed Under Seal, # 35 Brannen Decl. Ex. 66 - Filed Under Seal, # 36 Brannen Decl. Ex. 67 - Filed Under Seal, # 37 Brannen Decl. Ex. 68 - Filed Under Seal, # 38 Brannen Decl. Ex. 69 - Filed Under Seal, # 39 Brannen Decl. Ex. 70 - Filed Under Seal, # 40 Brannen Decl. Ex. 71 - Filed Under Seal, # 41 Brannen Decl. Ex. 72 - Filed Under Seal, # 42 Brannen Decl. Ex. 73 - Filed Under Seal, # 43 Brannen Decl. Ex. 74 - Filed Under Seal, # 44 Brannen Decl. Ex. 75 - Filed Under Seal, # 45 Brannen Decl. Ex. 76 - Filed Under Seal, # 46 Brannen Decl. Ex. 77 - Filed Under Seal, # 47 Brannen Decl. Ex. 78 - Filed Under Seal, # 48 Brannen Decl. Ex. 79 - Filed Under Seal, # 49 Brannen Decl. Ex. 80 - Filed Under Seal, # 50 Brannen Decl. Ex. 81 - Filed Under Seal, # 51 Brannen Decl. Ex. 82 - Filed Under Seal, # 52 Brannen Decl. Ex. 83 - Newmark Dep. Tr. Excerpts, # 53 Brannen Decl. Ex. 84 - Filed Under Seal, # 54 Brannen Decl. Ex. 85 - Article re Meta AI as Writing Assistant (CCC_META_00000224), # 55 Brannen Decl. Ex. 86 - Article re Meta AI Story Writing (CCC_META_00000252), # 56 Brannen Decl. Ex. 87 - Meta Webpage - How to Create an Ebook with AI (CCC_META_00000267), # 57 Brannen Decl. Ex. 88 - Sankararman Dep. Ex. 3, # 58 Brannen Decl. Ex. 89 - Filed Under Seal, # 59 Brannen Decl. Ex. 90 - Filed Under Seal, # 60 Brannen Decl. Ex. 91 - Filed Under Seal, # 61 Brannen Decl. Ex. 92 - Filed Under Seal, # 62 Brannen Decl. Ex. 93 - Filed Under Seal, # 63 Brannen Decl. Ex. 94 - Berger Dep. Ex. 7, # 64 Brannen Decl. Ex. 95 - Sundararajan Dep. Ex. 4, # 65 Brannen Decl. Ex. 96 - Filed Under Seal, # 66 Brannen Decl. Ex. 97 - Tucker Dep. Ex. 20, # 67 Brannen Decl. Ex. 98 - Filed Under Seal, # 68 Brannen Decl. Ex. 99 - Filed Under Seal, # 69 Brannen Decl. Ex. 100 - Meta Webpage - How to Study with AI (CCC_META_00000275), # 70 Brannen Decl. Ex. 101 - Meta Webpage - Writing with AI (CCC_META_00000283), # 71 Brannen Decl. Ex. 102 - Meta Webpage - How to Write a Story with AI, # 72 Brannen Decl. Ex. 103 - Filed Under Seal, # 73 Brannen Decl. Ex. 104 - Filed Under Seal, # 74 Brannen Decl. Ex. 105 - Sundararajan Dep. Ex. 5, # 75 Brannen Decl. Ex. 106 - Zuckerberg Dep. Ex. 19, # 76 Brannen Decl. Ex. 107 - Filed Under Seal, # 77 Brannen Decl. Ex. 108 - Filed Under Seal, # 78 Brannen Decl. Ex. 109 - Filed Under Seal, # 79 Brannen Decl. Ex. 110 - Filed Under Seal, # 80 Brannen Decl. Ex. 111 - Filed Under Seal)(Related document(s) 178 ) (Brannen, Elizabeth) (Filed on 12/17/2026) (Entered: 12/17/2026)",
+        "summary": "“EXHIBITS re 178 MOTION for Partial Summary Judgment filed byCognella, Inc..”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489468401",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "178",
+        "date": "2026-12-16",
+        "raw_text": "MOTION for Partial Summary Judgment filed by Cognella, Inc.. Motion Hearing set for 2/25/2027 10:00 AM in San Francisco, Courtroom 04, 17th Floor before Judge Vince Chhabria. Responses due by 1/12/2027. Replies due by 1/29/2027. (Attachments: # 1 Declaration of Elizabeth Brannen in Support of Plaintiffs' Motion for Partial Summary Judgment, # 2 Brannen Decl. Appendix 1 - Rule 1006 Summary Chart of Chicken Soup Works, # 3 Brannen Decl. Appendix 2 - Rule 1006 Summary Chart of Cognella Works, # 4 Brannen Decl. Appendix 3, # 5 Brannen Decl. Appendix 4, # 6 Brannen Decl. Ex. 1 - Cambronne Pls. Copyright Registrations, # 7 Brannen Decl. Ex. 2 - Carreyrou Dep. Tr. Excerpts, # 8 Brannen Decl. Ex. 3 - Adams Dep. Tr. Excerpts, # 9 Brannen Decl. Ex. 4 - Barretta Dep. Tr. Excerpts, # 10 Brannen Decl. Ex. 5 - Sacks Dep. Tr. Excerpts, # 11 Brannen Decl. Ex. 6 - Beldock 30(b)(6) Dep. Ex. 3, # 12 Brannen Decl. Ex. 7 - Filed Under Seal, # 13 Brannen Decl. Ex. 8 - Filed Under Seal, # 14 Brannen Decl. Ex. 9 - Filed Under Seal, # 15 Brannen Decl. Ex. 10 - Filed Under Seal, # 16 Brannen Decl. Ex. 11 - Filed Under Seal, # 17 Brannen Decl. Ex. 12 - Meta 2025 Form 10-K, # 18 Brannen Decl. Ex. 13 - Filed Under Seal, # 19 Brannen Decl. Ex. 14 - Filed Under Seal, # 20 Brannen Decl. Ex. 15 - Filed Under Seal, # 21 Brannen Decl. Ex. 16 - Berger Dep. Ex. 4, # 22 Brannen Decl. Ex. 17 - Meta Comment to Copyright Office (META_KADRE_CCC_00000163), # 23 Brannen Decl. Ex. 18 - Filed Under Seal, # 24 Brannen Decl. Ex. 19 - Filed Under Seal, # 25 Brannen Decl. Ex. 20 - Filed Under Seal, # 26 Brannen Decl. Ex. 21 - Filed Under Seal, # 27 Brannen Decl. Ex. 22 - Filed Under Seal, # 28 Brannen Decl. Ex. 23 - Filed Under Seal, # 29 Brannen Decl. Ex. 24 - Filed Under Seal, # 30 Brannen Decl. Ex. 25 - Meta 2d Supp. Resp. to Chicken Soup 1st Interrogs. (9.4.26), # 31 Brannen Decl. Ex. 26 - Lindsay Verification of Meta Interrog. Resps. (9.18.26), # 32 Brannen Decl. Ex. 27 - Beldock Verification of Meta Interrog. Resps. (9.18.26), # 33 Brannen Decl. Ex. 28 - Meta Supp. Resp. to Pls.' 3d Interrogs. (9.4.26), # 34 Brannen Decl. Ex. 29 - Meta 2d Supp. Resp. to Cambronne 1st Interrogs. (9.4.26), # 35 Brannen Decl. Ex. 30 - Meta 2d Supp. Resp. to Cognella 1st Interrogs. (9.4.26))(Brannen, Elizabeth) (Filed on 12/16/2026) (Entered: 12/16/2026)",
+        "summary": "Cognella, Inc. filed a motion for partial summary judgment against Meta Platforms, Inc.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489460360",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "178",
+            "quote": "MOTION for Partial Summary Judgment filed by Cognella, Inc."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against Meta Platforms, Inc. ( Filing fee $ 405, receipt number ACANDC-21944007.). Filed by Cognella, Inc."
+          },
+          {
+            "ref": "166",
+            "quote": "ANSWER to Amended Complaint by Meta Platforms, Inc."
+          }
+        ]
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/73294395/cognella-inc-v-meta-platforms-inc/",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-18",
     "discovered_date": "2026-12-16",
     "brief": {
       "label": "Briefing",
@@ -31687,28 +31887,28 @@
       "method": "claude",
       "issue": "",
       "issue_refs": [],
-      "development": "Cognella, Inc. filed a corrected opposition to Meta Platforms, Inc.'s administrative motion for leave to serve discovery on third party Professor Tuhin Chakrabarty.",
+      "development": "Cognella, Inc. filed the Declaration of Paramveer Dhillon, with exhibits filed under seal, in support of its motion for partial summary judgment against Meta Platforms, Inc.",
       "effect": "The filing presents a party’s position on an issue.",
       "limit": "A reference to a motion in a brief does not say how the judge ruled.",
-      "focus": "176",
+      "focus": "186",
       "refs": [
-        "176",
-        "169"
+        "186",
+        "178"
       ],
-      "date": "2026-12-14",
-      "latest": "2026-12-15",
-      "count": 179,
+      "date": "2026-12-17",
+      "latest": "2026-12-17",
+      "count": 191,
       "status_ref": null,
       "coverage": "partial"
     },
-    "plain_language_summary": "Dec 14, 2026 · Cognella, Inc. filed a corrected opposition to Meta Platforms, Inc.'s administrative motion for leave to serve discovery on third party Professor Tuhin Chakrabarty.",
+    "plain_language_summary": "Dec 17, 2026 · Cognella, Inc. filed the Declaration of Paramveer Dhillon, with exhibits filed under seal, in support of its motion for partial summary judgment against Meta Platforms, Inc.",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Briefing",
       "why_it_matters": "The filing presents a party’s position on an issue.",
-      "latest_change": "Cognella, Inc. filed a corrected opposition to Meta Platforms, Inc.'s administrative motion for leave to serve discovery on third party Professor Tuhin Chakrabarty.",
-      "latest_meaningful_event": "Cognella, Inc. filed a corrected opposition to Meta Platforms, Inc.'s administrative motion for leave to serve discovery on third party Professor Tuhin Chakrabarty.",
-      "latest_meaningful_event_date": "2026-12-14",
+      "latest_change": "Cognella, Inc. filed the Declaration of Paramveer Dhillon, with exhibits filed under seal, in support of its motion for partial summary judgment against Meta Platforms, Inc.",
+      "latest_meaningful_event": "Cognella, Inc. filed the Declaration of Paramveer Dhillon, with exhibits filed under seal, in support of its motion for partial summary judgment against Meta Platforms, Inc.",
+      "latest_meaningful_event_date": "2026-12-17",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
@@ -31723,16 +31923,16 @@
       ],
       "source_references": [
         {
-          "entry_number": "169",
-          "date": "2026-12-09"
+          "entry_number": "178",
+          "date": "2026-12-16"
         },
         {
-          "entry_number": "176",
-          "date": "2026-12-14"
+          "entry_number": "186",
+          "date": "2026-12-17"
         }
       ]
     },
-    "docket_last_checked": "2026-12-16"
+    "docket_last_checked": "2026-12-18"
   },
   {
     "id": "ted-entertainment-inc-v-amazon-com-inc",

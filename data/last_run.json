@@ -503,9 +503,9 @@
     "id:75533665",
     "id:75534962"
   ],
-  "entries_updated": 43,
+  "entries_updated": 13,
   "docket_update_complete": false,
-  "summaries_generated": 43,
+  "summaries_generated": 13,
   "docket_last_run_date": "2026-12-14",
   "courtlistener_rate_limited": false,
   "docket_entry_cap_reached": false,
@@ -523,6 +523,6 @@
   "discovery_passes_run": 2,
   "max_discovery_passes_per_job": 20,
   "discovery_job_stop_reason": "complete",
-  "docket_rotation_remaining": 98,
-  "dockets_checked": 24
+  "docket_rotation_remaining": 99,
+  "dockets_checked": 28
 }
