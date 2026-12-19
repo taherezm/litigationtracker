@@ -503,9 +503,9 @@
     "id:75542634",
     "id:75541881"
   ],
-  "entries_updated": 7,
+  "entries_updated": 3,
   "docket_update_complete": false,
-  "summaries_generated": 7,
+  "summaries_generated": 3,
   "docket_last_run_date": "2026-12-14",
   "courtlistener_rate_limited": true,
   "docket_entry_cap_reached": false,
@@ -524,5 +524,5 @@
   "max_discovery_passes_per_job": 20,
   "discovery_job_stop_reason": "complete",
   "docket_rotation_remaining": 100,
-  "dockets_checked": 14
+  "dockets_checked": 16
 }
