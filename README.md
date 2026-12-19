@@ -398,6 +398,8 @@ This prevents the pipeline from publishing data into a site template that no lon
 
 ## Data Model
 
+The [SQLite schema](sqlite/schema.sql) defines the seven tables and full-text search index for the Sidebar build. See the [Supabase mapping](sqlite/README.md) for keys, types and source fields. The scheduled pipeline still publishes JSON.
+
 ### Case Object
 
 - `brief` contains the source-linked reading and its limits.
