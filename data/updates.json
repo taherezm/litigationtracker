@@ -1,5 +1,75 @@
 [
   {
+    "case_id": "encyclopaedia-britannica-inc-v-anthropic-pbc",
+    "case_name": "Encyclopaedia Britannica, Inc. v. Anthropic, PBC",
+    "entry_date": "2026-12-18",
+    "summary": "“Pro Hac Vice Fee - Credit Card Payment received for Ian B. Crosby, Davida Brook, Y. Gloria Park, and Parker Ferguson. ( re 7 MOTION for Pro Hac Vice Appearance of Attorney Ian B. Crosby, Davida Brook, Y.…”",
+    "significance": "minor_update",
+    "entry_number": "8",
+    "logged_at": "2026-12-19T06:09:48Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "encyclopaedia-britannica-inc-v-anthropic-pbc",
+    "case_name": "Encyclopaedia Britannica, Inc. v. Anthropic, PBC",
+    "entry_date": "2026-12-18",
+    "summary": "“MOTION for Pro Hac Vice Appearance of Attorney Ian B. Crosby, Davida Brook, Y. Gloria Park, and Parker Ferguson - filed by Encyclopaedia Britannica, Inc.. (Farnan, Brian)”",
+    "significance": "minor_update",
+    "entry_number": "7",
+    "logged_at": "2026-12-19T06:09:48Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "emmerich-newspapers-inc-v-microsoft-corporation-2",
+    "case_name": "Emmerich Newspapers, Inc. v. Microsoft Corporation",
+    "entry_date": "2026-12-18",
+    "summary": "“ORDER: IT IS HEREBY ORDERED that the parties are directed to file the original copies of Dr. Etzioni's reports by December 21, 2026. (And as further set forth herein.) SO ORDERED. (Signed by Judge Sidney H.…”",
+    "significance": "minor_update",
+    "entry_number": "24",
+    "logged_at": "2026-12-19T06:09:48Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "emmerich-newspapers-inc-v-microsoft-corporation-2",
+    "case_name": "Emmerich Newspapers, Inc. v. Microsoft Corporation",
+    "entry_date": "2026-12-14",
+    "summary": "“JOINT STIPULATION AND ORDER STAYING EMMERICH NEWSPAPERS ACTION: NOW, THEREFORE, IT IS HEREBY STIPULATED BY AND BETWEEN THE PARTIES THAT, subject to the Court's approval, as follows: 1. All proceedings and…”",
+    "significance": "significant_ruling",
+    "entry_number": "23",
+    "logged_at": "2026-12-19T06:09:48Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "emmerich-newspapers-inc-v-microsoft-corporation-2",
+    "case_name": "Emmerich Newspapers, Inc. v. Microsoft Corporation",
+    "entry_date": "2026-12-14",
+    "summary": "The OpenAI defendants filed a proposed stipulation and order in this action transferred to the Southern District of New York.",
+    "significance": "minor_update",
+    "entry_number": "22",
+    "logged_at": "2026-12-19T06:09:48Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "emmerich-newspapers-inc-v-microsoft-corporation-2",
+    "case_name": "Emmerich Newspapers, Inc. v. Microsoft Corporation",
+    "entry_date": "2026-12-14",
+    "summary": "“NOTICE OF APPEARANCE by Paven Malhotra on behalf of OAI Corporation LLC, OpenAI Foundation, OpenAI GP LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI Holdings LLC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI…”",
+    "significance": "minor_update",
+    "entry_number": "21",
+    "logged_at": "2026-12-19T06:09:48Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "emmerich-newspapers-inc-v-microsoft-corporation-2",
+    "case_name": "Emmerich Newspapers, Inc. v. Microsoft Corporation",
+    "entry_date": "2026-12-14",
+    "summary": "“ORDER: Plaintiffs are ORDERED TO SHOW CAUSE in writing on or before December 28, 2026, why this action should not be stayed pending the resolution of summary judgment motions in the other active cases in this…”",
+    "significance": "minor_update",
+    "entry_number": "20",
+    "logged_at": "2026-12-19T06:09:48Z",
+    "summary_method": "excerpt"
+  },
+  {
     "case_id": "bmg-rights-management-us-llc-v-anthropic-pbc",
     "case_name": "BMG Rights Management (US) LLC v. Anthropic PBC",
     "entry_date": "2026-12-17",

@@ -1119,7 +1119,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73034151/beaulier-v-roblox-corporation/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-19",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -1425,7 +1425,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73043521/beaulier-v-nvidia-corporation/",
     "last_updated": "2026-09-02",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-18",
+    "docket_last_checked": "2026-12-19",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Two separate motions",
@@ -2951,7 +2951,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72505713/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/",
     "last_updated": "2026-12-17",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-18",
+    "docket_last_checked": "2026-12-19",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Briefing",
@@ -15598,7 +15598,7 @@
       ]
     },
     "plain_language_summary": "Oct 23, 2026 · Microsoft asked to present oral argument on the book and news plaintiffs’ partial summary judgment motions in the coordinated litigation.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-19",
     "brief": {
       "label": "Oral argument requested",
       "stage": "motion_practice",
@@ -16621,7 +16621,8 @@
       "count": 20,
       "status_ref": null,
       "coverage": "partial"
-    }
+    },
+    "docket_backlog": true
   },
   {
     "id": "neural-ai-llc-v-tesla-inc",
@@ -17451,7 +17452,7 @@
       ]
     },
     "plain_language_summary": "Sep 9, 2026 · Judge Stein stayed proceedings and deadlines in the wikiHow action pending summary judgment rulings in other cases in the multidistrict litigation.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-19",
     "brief": {
       "label": "Stay ordered",
       "stage": "stayed",
@@ -20786,7 +20787,7 @@
       ]
     },
     "plain_language_summary": "Sep 17, 2026 · The New York court reported the opening of Times Publishing’s copyright action against Microsoft and other defendants to the Register of Copyrights.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-19",
     "brief": {
       "label": "Copyright filing",
       "stage": "newly_filed",
@@ -22205,7 +22206,7 @@
       ]
     },
     "plain_language_summary": "Nov 3, 2026 · Several organizations and individuals asked to be added as filers of a particular document on the USA Today docket.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-19",
     "brief": {
       "label": "Additional filers requested",
       "stage": "motion_practice",
@@ -24516,7 +24517,7 @@
       "source_references": []
     },
     "plain_language_summary": "Cognella, Inc. v. SpaceX Super Intelligence Corp. · November 4, 2026. Only the case record is available.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-19",
     "brief": {
       "stage": "unknown",
       "label": "Case record only",
@@ -24597,7 +24598,7 @@
       ]
     },
     "plain_language_summary": "Dec 16, 2026 · “CLERK'S NOTICE RESETTING INITIAL CASE MANAGEMENT CONFERENCE. Initial Case Management Conference previously set for 2/18/2027 is RESET for 2/16/2027 at 02:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case…”",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-19",
     "brief": {
       "label": "Docket administration",
       "stage": "service_or_initial_admin",
@@ -24727,7 +24728,7 @@
       ]
     },
     "plain_language_summary": "Nov 17, 2026 · The Cambronne plaintiffs filed executed waivers of service in their copyright case against SpaceX Super Intelligence entities. The complaint lists an exhibit of the plaintiffs’ works.",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-19",
     "brief": {
       "label": "Service waived",
       "stage": "service_or_initial_admin",
@@ -26299,7 +26300,7 @@
       ]
     },
     "plain_language_summary": "Dec 9, 2026 · The Southern District of New York received Boone Newsmedia’s case from Mississippi following a conditional transfer order.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-19",
     "brief": {
       "label": "Transfer received",
       "stage": "motion_practice",
@@ -26559,7 +26560,7 @@
       "status_ref": null,
       "coverage": "partial"
     },
-    "docket_last_checked": "2026-12-17"
+    "docket_last_checked": "2026-12-19"
   },
   {
     "id": "encyclopaedia-britannica-inc-v-anthropic-pbc",
@@ -26626,11 +26627,29 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "488119551",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "8",
+        "date": "2026-12-18",
+        "raw_text": "Pro Hac Vice Fee - Credit Card Payment received for Ian B. Crosby, Davida Brook, Y. Gloria Park, and Parker Ferguson. ( re 7 MOTION for Pro Hac Vice Appearance of Attorney Ian B. Crosby, Davida Brook, Y. Gloria Park, and Parker Ferguson )( Payment of $ 200, receipt number ADEDC-5142096).(Farnan, Brian) (Entered: 12/18/2026)",
+        "summary": "“Pro Hac Vice Fee - Credit Card Payment received for Ian B. Crosby, Davida Brook, Y. Gloria Park, and Parker Ferguson. ( re 7 MOTION for Pro Hac Vice Appearance of Attorney Ian B. Crosby, Davida Brook, Y.…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489698081",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "7",
+        "date": "2026-12-18",
+        "raw_text": "MOTION for Pro Hac Vice Appearance of Attorney Ian B. Crosby, Davida Brook, Y. Gloria Park, and Parker Ferguson - filed by Encyclopaedia Britannica, Inc.. (Farnan, Brian) (Entered: 12/18/2026)",
+        "summary": "“MOTION for Pro Hac Vice Appearance of Attorney Ian B. Crosby, Davida Brook, Y. Gloria Park, and Parker Ferguson - filed by Encyclopaedia Britannica, Inc.. (Farnan, Brian)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489698080",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75385786/encyclopaedia-britannica-inc-v-anthropic-pbc/",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-19",
     "discovered_date": "2026-12-16",
     "brief": {
       "label": "Complaint filed",
@@ -26648,8 +26667,8 @@
         "5"
       ],
       "date": "2026-12-07",
-      "latest": "2026-12-07",
-      "count": 5,
+      "latest": "2026-12-18",
+      "count": 7,
       "status_ref": null,
       "coverage": "partial"
     },
@@ -26688,7 +26707,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-16"
+    "docket_last_checked": "2026-12-19"
   },
   {
     "id": "carlson-llc-v-anthropic-pbc",
@@ -29084,14 +29103,22 @@
       "copyright infringement"
     ],
     "legal_theories": [],
-    "status": "active",
+    "status": "stayed",
     "procedural_posture": "Court entry",
     "parties": {
       "plaintiff": "Emmerich Newspapers, Inc.",
       "defendant": "Microsoft Corporation"
     },
     "judges": [],
-    "key_rulings": [],
+    "key_rulings": [
+      {
+        "entry_number": "23",
+        "date": "2026-12-14",
+        "description": "Stay ordered",
+        "summary": "“JOINT STIPULATION AND ORDER STAYING EMMERICH NEWSPAPERS ACTION: NOW, THEREFORE, IT IS HEREBY STIPULATED BY AND BETWEEN THE PARTIES THAT, subject to the Court's approval, as follows: 1. All proceedings and…”",
+        "significance": "significant_ruling"
+      }
+    ],
     "docket_entries": [
       {
         "entry_number": "488951400",
@@ -29343,11 +29370,70 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "488951369",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "24",
+        "date": "2026-12-18",
+        "raw_text": "ORDER: IT IS HEREBY ORDERED that the parties are directed to file the original copies of Dr. Etzioni's reports by December 21, 2026. (And as further set forth herein.) SO ORDERED. (Signed by Judge Sidney H. Stein on 12/18/2026) Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (jca) (Entered: 12/18/2026)",
+        "summary": "“ORDER: IT IS HEREBY ORDERED that the parties are directed to file the original copies of Dr. Etzioni's reports by December 21, 2026. (And as further set forth herein.) SO ORDERED. (Signed by Judge Sidney H.…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489741004",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "23",
+        "date": "2026-12-14",
+        "raw_text": "JOINT STIPULATION AND ORDER STAYING EMMERICH NEWSPAPERS ACTION: NOW, THEREFORE, IT IS HEREBY STIPULATED BY AND BETWEEN THE PARTIES THAT, subject to the Court's approval, as follows: 1. All proceedings and deadlines in the above-captioned Action are hereby stayed pending resolution of summary judgment motions in the other active cases in this MDL. 2. Within 30 days of rulings on such motion(s) in the MDL, the Parties shall file a joint status report in this Action to propose a case management conference and any appropriate further proceedings in light of the MDL decision. 3. While this stay is in effect, any party may move to lift the stay for good cause shown. Nothing in this stipulation shall preclude any party from seeking such relief, if necessary, or from seeking any other appropriate relief from the Court. SO ORDERED. Case stayed. (Signed by Judge Sidney H. Stein on 12/14/2026) Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:26-cv-10941-SHS (jca) (Entered: 12/14/2026)",
+        "summary": "“JOINT STIPULATION AND ORDER STAYING EMMERICH NEWSPAPERS ACTION: NOW, THEREFORE, IT IS HEREBY STIPULATED BY AND BETWEEN THE PARTIES THAT, subject to the Court's approval, as follows: 1. All proceedings and…”",
+        "significance": "significant_ruling",
+        "courtlistener_entry_id": "489051562",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "22",
+        "date": "2026-12-14",
+        "raw_text": "PROPOSED STIPULATION AND ORDER. Document filed by OAI Corporation LLC, OpenAI Foundation, OpenAI GP LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI Holdings LLC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC..(Malhotra, Paven) (Entered: 12/14/2026)",
+        "summary": "The OpenAI defendants filed a proposed stipulation and order in this action transferred to the Southern District of New York.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489021067",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "22",
+            "quote": "PROPOSED STIPULATION AND ORDER. Document filed by OAI Corporation LLC, OpenAI Foundation, OpenAI GP LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI Holdings LLC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC."
+          },
+          {
+            "ref": "18",
+            "quote": "CERTIFIED COPY OF CONDITIONAL TRANSFER ORDER: Transferring this case to the Southern District of New York and assigned to Honorable Sidney H. Stein."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against Microsoft Corporation, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI Holdings, LLC, OpenAI LP, OpenAI OpCo, LLC, OpenAI, Inc., OpenAI, LLC"
+          }
+        ]
+      },
+      {
+        "entry_number": "21",
+        "date": "2026-12-14",
+        "raw_text": "NOTICE OF APPEARANCE by Paven Malhotra on behalf of OAI Corporation LLC, OpenAI Foundation, OpenAI GP LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI Holdings LLC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:26-cv-10941-SHS.(Malhotra, Paven) (Entered: 12/14/2026)",
+        "summary": "“NOTICE OF APPEARANCE by Paven Malhotra on behalf of OAI Corporation LLC, OpenAI Foundation, OpenAI GP LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI Holdings LLC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489021075",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "20",
+        "date": "2026-12-14",
+        "raw_text": "ORDER: Plaintiffs are ORDERED TO SHOW CAUSE in writing on or before December 28, 2026, why this action should not be stayed pending the resolution of summary judgment motions in the other active cases in this multidistrict litigation. Defendants' response, if any, shall be filed by January 6, 2027. SO ORDERED. Show Cause Response due by 1/6/2027. (Signed by Judge Sidney H. Stein on 12/14/2026) Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:26-cv-10941-SHS (mml) Modified on 12/14/2026 (mml). (Entered: 12/14/2026)",
+        "summary": "“ORDER: Plaintiffs are ORDERED TO SHOW CAUSE in writing on or before December 28, 2026, why this action should not be stayed pending the resolution of summary judgment motions in the other active cases in this…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "488995869",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75500386/emmerich-newspapers-inc-v-microsoft-corporation/",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-19",
     "discovered_date": "2026-12-16",
     "brief": {
       "label": "Court entry",
@@ -29355,27 +29441,27 @@
       "method": "excerpt",
       "issue": "",
       "issue_refs": [],
-      "development": "“CERTIFIED COPY OF CONDITIONAL TRANSFER ORDER: Transferring this case to the Southern District of New York and assigned to Honorable Sidney H. Stein. (CO) [Transferred from Mississippi Southern on 12/11/2026.]”",
+      "development": "“ORDER: IT IS HEREBY ORDERED that the parties are directed to file the original copies of Dr. Etzioni's reports by December 21, 2026. (And as further set forth herein.) SO ORDERED. (Signed by Judge Sidney H.…”",
       "effect": "The entry records court activity.",
-      "limit": "The order or minutes are needed to determine the precise scope and effect.",
-      "focus": "18",
+      "limit": "The order or minutes are needed to determine the precise scope and effect. A stay was ordered earlier. Its current scope needs confirmation.",
+      "focus": "24",
       "refs": [
-        "18"
+        "24"
       ],
-      "date": "2026-12-08",
-      "latest": "2026-12-11",
-      "count": 27,
-      "status_ref": null,
+      "date": "2026-12-18",
+      "latest": "2026-12-18",
+      "count": 32,
+      "status_ref": "23",
       "coverage": "limited"
     },
-    "plain_language_summary": "Dec 8, 2026 · “CERTIFIED COPY OF CONDITIONAL TRANSFER ORDER: Transferring this case to the Southern District of New York and assigned to Honorable Sidney H. Stein. (CO) [Transferred from Mississippi Southern on 12/11/2026.]”",
+    "plain_language_summary": "Dec 18, 2026 · “ORDER: IT IS HEREBY ORDERED that the parties are directed to file the original copies of Dr. Etzioni's reports by December 21, 2026. (And as further set forth herein.) SO ORDERED. (Signed by Judge Sidney H.…”",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Court entry",
+      "current_posture": "Court entry · stay order recorded",
       "why_it_matters": "The entry records court activity.",
-      "latest_change": "“CERTIFIED COPY OF CONDITIONAL TRANSFER ORDER: Transferring this case to the Southern District of New York and assigned to Honorable Sidney H. Stein. (CO) [Transferred from Mississippi Southern on 12/11/2026.]”",
-      "latest_meaningful_event": "“CERTIFIED COPY OF CONDITIONAL TRANSFER ORDER: Transferring this case to the Southern District of New York and assigned to Honorable Sidney H. Stein. (CO) [Transferred from Mississippi Southern on 12/11/2026.]”",
-      "latest_meaningful_event_date": "2026-12-08",
+      "latest_change": "“ORDER: IT IS HEREBY ORDERED that the parties are directed to file the original copies of Dr. Etzioni's reports by December 21, 2026. (And as further set forth herein.) SO ORDERED. (Signed by Judge Sidney H.…”",
+      "latest_meaningful_event": "“ORDER: IT IS HEREBY ORDERED that the parties are directed to file the original copies of Dr. Etzioni's reports by December 21, 2026. (And as further set forth herein.) SO ORDERED. (Signed by Judge Sidney H.…”",
+      "latest_meaningful_event_date": "2026-12-18",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
@@ -29386,16 +29472,20 @@
       "related_cases": [],
       "confidence_level": "low",
       "missing_information": [
-        "The order or minutes are needed to determine the precise scope and effect."
+        "The order or minutes are needed to determine the precise scope and effect. A stay was ordered earlier. Its current scope needs confirmation."
       ],
       "source_references": [
         {
-          "entry_number": "18",
-          "date": "2026-12-08"
+          "entry_number": "23",
+          "date": "2026-12-14"
+        },
+        {
+          "entry_number": "24",
+          "date": "2026-12-18"
         }
       ]
     },
-    "docket_last_checked": "2026-12-16"
+    "docket_last_checked": "2026-12-19"
   },
   {
     "id": "s-a-jamendo-v-nvidia-corporation",
