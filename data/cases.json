@@ -509,7 +509,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73359710/tanzer-v-adobe-inc/",
     "last_updated": "2026-10-28",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "The complaint includes a jury demand.",
       "current_posture": "Discovery",
@@ -687,7 +687,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73352930/kwon-v-anthropic-pbc/",
     "last_updated": "2026-09-24",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Dismissal notice",
@@ -1743,7 +1743,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73061569/beaulier-v-microsoft-corporation/",
     "last_updated": "2026-08-27",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "The plaintiff filed a proposed class action.",
       "current_posture": "Dismissal briefing",
@@ -1814,7 +1814,7 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Dismissal denied",
+    "procedural_posture": "Court entry",
     "parties": {
       "plaintiff": "Ted Entertainment, Inc.",
       "defendant": "Apple, Inc."
@@ -2229,38 +2229,43 @@
         "summary": "“CLERKS NOTICE SETTING ZOOM HEARING. Notice is hereby given that a Hearing regarding ECF 69 is set for 12/7/2026 11:00 AM in San Francisco, - Videoconference Only before Magistrate Judge Thomas S. Hixson. This…”",
         "significance": "minor_update",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "80",
+        "date": "2026-12-15",
+        "raw_text": "ORDER by Judge Thomas S. Hixson Granting 79 NOTICE OF AGREEMENT AND JOINT STIPULATION. (amg, COURT STAFF) (Filed on 12/15/2026)",
+        "summary": "“ORDER by Judge Thomas S. Hixson Granting 79 NOTICE OF AGREEMENT AND JOINT STIPULATION. (amg, COURT STAFF)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489282922",
+        "summary_method": "excerpt"
       }
     ],
-    "plain_language_summary": "Oct 9, 2026 · Judge Richard Seeborg denied Apple’s motion to dismiss the amended complaint after the plaintiffs opposed it and the judge heard argument on October 1.",
+    "plain_language_summary": "Dec 15, 2026 · “ORDER by Judge Thomas S. Hixson Granting 79 NOTICE OF AGREEMENT AND JOINT STIPULATION. (amg, COURT STAFF)”",
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/73145933/ted-entertainment-inc-v-apple-inc/",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-20",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
-      "case_theory": "Which challenge did the court decide? The order identifies motion 35 against the amended complaint, separate from Apple’s earlier motion 28.",
-      "current_posture": "Dismissal denied",
-      "why_it_matters": "The amended complaint cleared this challenge. Apple later filed a stipulation seeking more time to answer.",
-      "latest_change": "Judge Richard Seeborg denied Apple’s motion to dismiss the amended complaint after the plaintiffs opposed it and the judge heard argument on October 1.",
-      "latest_meaningful_event": "Judge Richard Seeborg denied Apple’s motion to dismiss the amended complaint after the plaintiffs opposed it and the judge heard argument on October 1.",
-      "latest_meaningful_event_date": "2026-10-09",
+      "case_theory": "Specific allegations require the underlying filings.",
+      "current_posture": "Court entry",
+      "why_it_matters": "The entry records court activity.",
+      "latest_change": "“ORDER by Judge Thomas S. Hixson Granting 79 NOTICE OF AGREEMENT AND JOINT STIPULATION. (amg, COURT STAFF)”",
+      "latest_meaningful_event": "“ORDER by Judge Thomas S. Hixson Granting 79 NOTICE OF AGREEMENT AND JOINT STIPULATION. (amg, COURT STAFF)”",
+      "latest_meaningful_event_date": "2026-12-15",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "significant_ruling",
+      "procedural_stage": "unknown",
       "pending_motion_or_next_event": null,
       "related_cases": [],
       "confidence_level": "medium",
       "missing_information": [
-        "The docket line gives no reason for the denial and establishes no finding of infringement. The stipulation alone does not confirm a new deadline."
+        "The order or minutes are needed to determine the precise scope and effect."
       ],
       "source_references": [
-        {
-          "entry_number": "28",
-          "date": "2026-07-01"
-        },
         {
           "entry_number": "35",
           "date": "2026-07-28"
@@ -2280,35 +2285,42 @@
         {
           "entry_number": "62",
           "date": "2026-10-16"
+        },
+        {
+          "entry_number": "80",
+          "date": "2026-12-15"
         }
       ]
     },
     "brief": {
-      "label": "Dismissal denied",
-      "stage": "significant_ruling",
-      "method": "record",
-      "issue": "Which challenge did the court decide? The order identifies motion 35 against the amended complaint, separate from Apple’s earlier motion 28.",
-      "issue_refs": [
-        "28",
-        "35",
-        "61"
-      ],
-      "development": "Judge Richard Seeborg denied Apple’s motion to dismiss the amended complaint after the plaintiffs opposed it and the judge heard argument on October 1.",
-      "effect": "The amended complaint cleared this challenge. Apple later filed a stipulation seeking more time to answer.",
-      "limit": "The docket line gives no reason for the denial and establishes no finding of infringement. The stipulation alone does not confirm a new deadline.",
-      "focus": "61",
+      "label": "Court entry",
+      "stage": "unknown",
+      "method": "excerpt",
+      "issue": "",
+      "issue_refs": [],
+      "development": "“ORDER by Judge Thomas S. Hixson Granting 79 NOTICE OF AGREEMENT AND JOINT STIPULATION. (amg, COURT STAFF)”",
+      "effect": "The entry records court activity.",
+      "limit": "The order or minutes are needed to determine the precise scope and effect.",
+      "focus": "80",
       "refs": [
-        "61",
-        "35",
-        "46",
-        "57",
-        "62"
+        "80"
       ],
-      "date": "2026-10-09",
-      "latest": "2026-12-01",
-      "count": 50,
+      "date": "2026-12-15",
+      "latest": "2026-12-15",
+      "count": 51,
       "status_ref": null,
-      "coverage": "partial"
+      "coverage": "partial",
+      "background": {
+        "text": "Judge Richard Seeborg denied Apple’s motion to dismiss the amended complaint after the plaintiffs opposed it and the judge heard argument on October 1.",
+        "refs": [
+          "61",
+          "35",
+          "46",
+          "57",
+          "62"
+        ],
+        "date": "2026-10-09"
+      }
     }
   },
   {
@@ -3195,7 +3207,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73339887/cruz-v-anthropic-pbc/",
     "last_updated": "2026-09-15",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay and scheduling · stay order recorded",
@@ -3383,7 +3395,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73294478/cognella-inc-v-anthropic-pbc/",
     "last_updated": "2026-09-19",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay and scheduling · stay order recorded",
@@ -3502,7 +3514,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73391100/david-vance-gardner-v-runway-ai-inc/",
     "last_updated": "2026-06-06",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Transfer received",
@@ -3672,7 +3684,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73314131/chicken-soup-for-the-soul-llc-v-anthropic-pbc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay proposed",
@@ -5360,7 +5372,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73145732/ted-entertainment-inc-v-openai-inc/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Dismissal notice",
@@ -13270,7 +13282,7 @@
       ]
     },
     "plain_language_summary": "Nov 23, 2026 · Judge Preska entered an order governing confidential material in Hachette’s case against Google after extending the briefing schedule.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Protective order",
       "stage": "discovery",
@@ -13636,7 +13648,7 @@
       ]
     },
     "plain_language_summary": "Nov 30, 2026 · The court reassigned Sony Music’s copyright case against Uncharted Labs, which does business as Udio.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Reassignment",
       "stage": "service_or_initial_admin",
@@ -14441,7 +14453,7 @@
       ]
     },
     "plain_language_summary": "Nov 13, 2026 · In Berliner’s stockholder derivative action, the court called for responses to a request by Kamille Rodney and the Treppel Family Trust to intervene and pause the case.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Intervention requested",
       "stage": "motion_practice",
@@ -17108,7 +17120,7 @@
       ]
     },
     "plain_language_summary": "Aug 19, 2026 · The pretrial order lists February 18, 2027 for discovery and March 25, 2027 for motions that could resolve claims in FALI Rehab’s case.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Pretrial schedule",
       "stage": "discovery",
@@ -17128,8 +17140,7 @@
       "count": 14,
       "status_ref": null,
       "coverage": "partial"
-    },
-    "docket_backlog": true
+    }
   },
   {
     "id": "wikihow-inc-v-openai-inc",
@@ -17810,7 +17821,7 @@
       ]
     },
     "plain_language_summary": "Nov 16, 2026 · Judge Fitzgerald denied Luma AI’s dismissal motion as moot after the plaintiffs filed a first amended complaint.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Motion moot",
       "stage": "motion_to_dismiss",
@@ -17919,7 +17930,7 @@
       ]
     },
     "plain_language_summary": "Aug 24, 2026 · Wyoming Technology Licensing requested a jury in its case against FCA US and filed a notice of patent litigation with the patent office.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Patent action",
       "stage": "newly_filed",
@@ -18024,7 +18035,7 @@
       ]
     },
     "plain_language_summary": "Aug 24, 2026 · Wyoming Technology Licensing requested a jury in its case against Hyundai Motor America and filed a notice of patent litigation with the patent office.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Patent action",
       "stage": "newly_filed",
@@ -18161,7 +18172,7 @@
       ]
     },
     "plain_language_summary": "Aug 25, 2026 · The clerk issued a summons to Kialo in Convergence’s patent infringement action.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -19420,7 +19431,7 @@
       ]
     },
     "plain_language_summary": "Aug 31, 2026 · Many Worlds 2T Innovations demanded a jury after filing a patent infringement complaint against OpenAI OpCo.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Jury demand",
       "stage": "newly_filed",
@@ -19557,7 +19568,7 @@
       ]
     },
     "plain_language_summary": "Nov 24, 2026 · After allowing BTF IP Holdings to amend, Judge Koeltl directed the parties to submit a report on how discovery should proceed.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Discovery planning",
       "stage": "discovery",
@@ -19828,7 +19839,7 @@
       ]
     },
     "plain_language_summary": "Sep 28, 2026 · Judge Stein stayed proceedings and deadlines in the The Seattle Times action pending summary judgment rulings in other cases in the multidistrict litigation.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Stay ordered",
       "stage": "stayed",
@@ -21270,7 +21281,7 @@
       ]
     },
     "plain_language_summary": "Dec 11, 2026 · Plaintiffs filed a sur-reply in further partial opposition to Suno, Inc.'s motion to stay.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Briefing",
       "stage": "motion_practice",
@@ -21418,7 +21429,7 @@
       ]
     },
     "plain_language_summary": "Sep 17, 2026 · The clerk issued a summons to ASRock in ExactoJoin’s patent infringement action.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -21516,7 +21527,7 @@
       ]
     },
     "plain_language_summary": "Sep 28, 2026 · Emmanuel Bass named OpenAI, Anthropic, xAI, Sam Altman, Dario Amodei and Elon Musk in a single complaint.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Complaint filed",
       "stage": "newly_filed",
@@ -21658,7 +21669,7 @@
       ]
     },
     "plain_language_summary": "Sep 29, 2026 · PulseLink attached five patent exhibits and five claim charts to its complaint against NVIDIA. It requested a jury, and the clerk issued a summons.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Patent complaint",
       "stage": "service_or_initial_admin",
@@ -22279,7 +22290,7 @@
       "source_references": []
     },
     "plain_language_summary": "Doe 2 v. X. AI Corp. · October 13, 2026. Only the case record is available.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "stage": "unknown",
       "label": "Case record only",
@@ -25383,7 +25394,7 @@
       ]
     },
     "plain_language_summary": "Nov 13, 2026 · Flinn sued OpenAI OpCo for patent infringement. The patent report lists five patents, and a returned summons records service on November 13.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Service recorded",
       "stage": "service_or_initial_admin",
@@ -25545,7 +25556,7 @@
       ]
     },
     "plain_language_summary": "Nov 30, 2026 · Judge Williams extended the time to respond to Flinn’s patent complaint against Anthropic to January 19, 2027.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Response extended",
       "stage": "motion_practice",
@@ -25776,7 +25787,7 @@
       ]
     },
     "plain_language_summary": "Nov 17, 2026 · LeBron James and LBJ Trademarks filed a complaint against PlayVision, Anish Gupta and Marc Zoghby.",
-    "docket_last_checked": "2026-12-14",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Complaint filed",
       "stage": "newly_filed",
