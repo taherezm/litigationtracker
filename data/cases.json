@@ -187,7 +187,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73020880/beaulier-v-meta-platforms-inc/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Case schedule",
@@ -3806,7 +3806,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72344359/businessing-llc-v-runway-ai-inc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Consolidation ordered",
@@ -4008,7 +4008,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73328849/poseidon-wave-media-llc-v-suno-inc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Pleading schedule",
@@ -9042,7 +9042,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72502129/amazoncom-services-llc-v-perplexity-ai-inc/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -10742,7 +10742,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72495765/doe-1-v-xai-corp/",
     "last_updated": "2026-12-17",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Two motions denied",
@@ -10975,7 +10975,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73488419/apress-media-llc-v-welib/",
     "last_updated": "2026-11-10",
     "discovered_date": "2026-06-16",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-20",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Default judgment",
@@ -12091,7 +12091,7 @@
       ]
     },
     "plain_language_summary": "Aug 13, 2026 · Jamendo filed a voluntary dismissal notice in its action against Suno.",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Dismissal notice",
       "stage": "motion_practice",
@@ -12750,7 +12750,7 @@
       ]
     },
     "plain_language_summary": "Dec 8, 2026 · After Abnormal AI answered Anthropic’s trademark and unfair competition complaint, Judge Kim scheduled a settlement conference for January 21, 2027.",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Conference scheduled",
       "stage": "motion_practice",
@@ -16123,7 +16123,7 @@
       ]
     },
     "plain_language_summary": "Oct 19, 2026 · The Round Hill plaintiffs filed a dismissal notice naming two Bright Data entities and filed an amended complaint against Suno.",
-    "docket_last_checked": "2026-12-17",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Amended complaint",
       "stage": "motion_practice",
@@ -18283,7 +18283,7 @@
       ]
     },
     "plain_language_summary": "Aug 26, 2026 · Outleads filed a patent infringement complaint and a proposed summons for Salesforce.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Patent complaint",
       "stage": "service_or_initial_admin",
@@ -19022,7 +19022,7 @@
       ]
     },
     "plain_language_summary": "Aug 31, 2026 · After Gerencia 360 Music filed its complaint against Suno, the clerk requested a copyright report and the court set an initial case management schedule.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Case management",
       "stage": "service_or_initial_admin",
@@ -19280,7 +19280,7 @@
       ]
     },
     "plain_language_summary": "Dec 8, 2026 · After Lowery amended the complaint, Judge Kelley denied Suno’s first dismissal motion. Suno then filed a new motion challenging the amended complaint.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Renewed dismissal motion",
       "stage": "motion_to_dismiss",
@@ -19909,7 +19909,7 @@
       "source_references": []
     },
     "plain_language_summary": "Gray v. Nadella · September 8, 2026. Only the case record is available.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "stage": "unknown",
       "label": "Case record only",
@@ -20115,7 +20115,7 @@
       ]
     },
     "plain_language_summary": "Sep 9, 2026 · Vicor filed a patent infringement complaint against Flex. The court posted its standing order on sealed filings and redacted public versions.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Filing procedures",
       "stage": "service_or_initial_admin",
@@ -20249,7 +20249,7 @@
       ]
     },
     "plain_language_summary": "Sep 10, 2026 · The Association of Corporate Counsel demanded a jury in its case against The Suite. The docket lists copyright number TX0009611029 and two numbers in a separate patent and trademark report.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Rights identified",
       "stage": "newly_filed",
@@ -20336,7 +20336,7 @@
       ]
     },
     "plain_language_summary": "Sep 15, 2026 · Miada Yousfi filed a complaint in Maryland against the defendants in the Meta case, attaching six exhibits.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Complaint filed",
       "stage": "newly_filed",
@@ -20473,7 +20473,7 @@
       ]
     },
     "plain_language_summary": "Sep 14, 2026 · The clerk issued a summons to Planner5D in Arbor Systems’s patent infringement action.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -20611,7 +20611,7 @@
       ]
     },
     "plain_language_summary": "Sep 14, 2026 · The clerk issued a summons to nDreams in Arbor Systems’s patent infringement action.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -23323,7 +23323,7 @@
       ]
     },
     "plain_language_summary": "Nov 11, 2026 · Reservoir Media filed an amended complaint against Suno, followed by exhibits comparing the pleadings.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Amended complaint",
       "stage": "motion_practice",
@@ -25937,7 +25937,7 @@
       ]
     },
     "plain_language_summary": "Dec 3, 2026 · Great Bowery, doing business as Trunk Archive, filed a copyright action naming Goodfire AI and ten unidentified defendants.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Copyright filing",
       "stage": "newly_filed",
@@ -26066,7 +26066,7 @@
       ]
     },
     "plain_language_summary": "Dec 3, 2026 · XSELL Technologies sued Cresta Intelligence for patent infringement and demanded a jury. The court’s report identifies patent 10,586,237.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Patent complaint",
       "stage": "newly_filed",
@@ -26436,7 +26436,7 @@
       ]
     },
     "plain_language_summary": "Dec 10, 2026 · King filed a class action complaint against Snowflake.",
-    "docket_last_checked": "2026-12-15",
+    "docket_last_checked": "2026-12-20",
     "brief": {
       "label": "Proposed class action",
       "stage": "newly_filed",
@@ -26852,7 +26852,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-16"
+    "docket_last_checked": "2026-12-20"
   },
   {
     "id": "abg-epe-ip-llc-v-anthropic-pbc",
@@ -27735,7 +27735,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-16"
+    "docket_last_checked": "2026-12-20"
   },
   {
     "id": "elvis-presley-enterprises-llc-v-suno-inc",
@@ -28798,7 +28798,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-16"
+    "docket_last_checked": "2026-12-20"
   },
   {
     "id": "bishop-v-uncharted-labs-inc",
@@ -28895,7 +28895,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-16"
+    "docket_last_checked": "2026-12-20"
   },
   {
     "id": "emmerich-newspapers-inc-v-microsoft-corporation",
@@ -29127,7 +29127,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-16",
+    "docket_last_checked": "2026-12-20",
     "case_transfer": {
       "to_docket_id": "75500386",
       "order_entry": "18",
@@ -30055,7 +30055,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-16"
+    "docket_last_checked": "2026-12-20"
   },
   {
     "id": "cognella-inc-v-meta-platforms-inc",
