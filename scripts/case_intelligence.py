@@ -9,9 +9,10 @@ from datetime import date
 from typing import Any
 
 try:
-    from scripts import briefs
+    from scripts import briefs, case_transfers
 except ModuleNotFoundError:
     import briefs
+    import case_transfers
 
 
 CASE_INTELLIGENCE_FIELDS = (
@@ -238,9 +239,15 @@ def refresh_case_intelligence(case: dict[str, Any], updates: list[dict[str, Any]
 
 
 def refresh_all_case_intelligence(cases: list[dict[str, Any]], updates: list[dict[str, Any]] | None = None) -> None:
+    transfers = case_transfers.verified_transfers(cases)
     for case in cases:
         if isinstance(case, dict):
             refresh_case_intelligence(case, updates)
+            link = transfers.get(str(case.get("courtlistener_docket_id")))
+            if link:
+                case["case_transfer"] = link
+            else:
+                case.pop("case_transfer", None)
 
 
 def summary_case_specific_terms(case: dict[str, Any], intelligence: dict[str, Any]) -> list[str]:

@@ -14,10 +14,11 @@ from pathlib import Path
 from typing import Any
 
 try:
-    from scripts import briefs
+    from scripts import briefs, case_transfers
     from scripts.case_intelligence import summary_boilerplate_fingerprint, validate_case_summary
 except ModuleNotFoundError:  # pragma: no cover - supports direct script execution.
     import briefs
+    import case_transfers
     from case_intelligence import summary_boilerplate_fingerprint, validate_case_summary  # type: ignore
 
 
@@ -89,6 +90,7 @@ def validate_cases(cases: Any) -> list[str]:
     if not isinstance(cases, list):
         return ["cases.json must contain a list."]
 
+    transfers = case_transfers.verified_transfers(cases)
     seen_ids: set[str] = set()
     seen_dockets: set[tuple[str, str]] = set()
     summary_fingerprints: dict[str, list[str]] = {}
@@ -98,6 +100,8 @@ def validate_cases(cases: Any) -> list[str]:
             continue
 
         label = clean_text(case.get("name")) or f"cases[{index}]"
+        if case.get("case_transfer") != transfers.get(str(case.get("courtlistener_docket_id"))):
+            errors.append(f"{label}: stale or unsupported case_transfer.")
         if "tags" in case:
             errors.append(f"{label}: tags field must not be published.")
 

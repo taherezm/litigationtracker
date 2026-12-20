@@ -29116,7 +29116,12 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-16"
+    "docket_last_checked": "2026-12-16",
+    "case_transfer": {
+      "to_docket_id": "75500386",
+      "order_entry": "18",
+      "receipt_entry": "19"
+    }
   },
   {
     "id": "emmerich-newspapers-inc-v-microsoft-corporation-2",

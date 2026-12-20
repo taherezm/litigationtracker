@@ -57,6 +57,7 @@ The static site repository (`taherezm/undergradtechlaw`) owns the browser UI. Th
 | `scripts/run_discovery_passes.py` | Bounded automatic discovery drain; repeats resumable candidate-cap passes and stops on completion, quota/provider deferral, no progress, or job limits. |
 | `scripts/briefs.py` | Structured briefs, record limits, historical regeneration and citation checks. |
 | `scripts/evidence.py` | Source order, context selection, quote validation and conservative event classification. |
+| `scripts/case_transfers.py` | Verifies whole-case transfers against the sending and receiving courts' docket entries. |
 | `scripts/record_notes.json` | Docket-specific historical interpretations with source numbers and a fingerprint of the reviewed record. |
 | `scripts/case_intelligence.py` | Deterministic case-card intelligence and public plain-language summaries. |
 | `scripts/regenerate_case_summaries.py` | Maintenance-only regeneration of case intelligence from existing data; not part of the scheduled job. |
@@ -426,6 +427,24 @@ The [SQLite schema](sqlite/schema.sql) defines the seven tables and full-text se
 - `courtlistener_url`: source link for provenance.
 - `last_updated`: last pipeline update date.
 - `discovered_date`: discovery date.
+
+### Court transfers and Open Cases
+
+The optional `case_transfer` on a sending docket contains the receiving
+CourtListener ID (`to_docket_id`) and the entry numbers on the sending
+(`order_entry`) and receiving (`receipt_entry`) dockets. Regeneration and
+summarization rebuild these links from the raw entries. Validation checks them
+again before publication.
+
+The sending court must order a transfer of the civil action to the destination
+district. The receiving clerk's transfer notice must cite the exact originating
+district and full docket number. A link to a transferred copy must agree with
+the receiving ID. Ambiguous transfers, MDL associations alone and ancillary
+subpoena proceedings stay separate.
+
+Open Cases uses the last receiving docket's status for each verified chain.
+Only `resolved` is excluded. All dockets retain their individual histories,
+statuses, source links and polling checkpoints.
 
 ### Docket Entry Object
 
