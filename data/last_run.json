@@ -503,10 +503,10 @@
     "id:75547963",
     "id:75541902"
   ],
-  "entries_updated": 0,
+  "entries_updated": 23,
   "docket_update_complete": false,
-  "summaries_generated": 0,
-  "docket_last_run_date": "2026-12-18",
+  "summaries_generated": 23,
+  "docket_last_run_date": "2026-12-19",
   "courtlistener_rate_limited": false,
   "docket_entry_cap_reached": false,
   "summaries_deferred": 0,
