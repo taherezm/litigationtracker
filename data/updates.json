@@ -1,5 +1,105 @@
 [
   {
+    "case_id": "carlson-llc-v-anthropic-pbc",
+    "case_name": "Carlson LLC v. Anthropic PBC",
+    "entry_date": "2026-12-21",
+    "summary": "“Certificate of Interested Entities by Anthropic PBC identifying Other Affiliate Alphabet, Inc., Other Affiliate Google LLC, Other Affiliate Amazon Web Services, Inc., which is a wholly owned subsidiary of…”",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2026-12-22T07:30:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "carlson-llc-v-anthropic-pbc",
+    "case_name": "Carlson LLC v. Anthropic PBC",
+    "entry_date": "2026-12-21",
+    "summary": "“Rule 7.1 Disclosures by Meta Platforms, Inc. (Mark, Weinstein)”",
+    "significance": "minor_update",
+    "entry_number": "25",
+    "logged_at": "2026-12-22T07:30:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "carlson-llc-v-anthropic-pbc",
+    "case_name": "Carlson LLC v. Anthropic PBC",
+    "entry_date": "2026-12-21",
+    "summary": "Meta Platforms, Inc. filed a stipulation to extend its time to respond to the complaint filed by Carlson LLC.",
+    "significance": "minor_update",
+    "entry_number": "24",
+    "logged_at": "2026-12-22T07:30:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "carlson-llc-v-anthropic-pbc",
+    "case_name": "Carlson LLC v. Anthropic PBC",
+    "entry_date": "2026-12-21",
+    "summary": "“NOTICE of Appearance filed by Weinstein R. Mark on behalf of Meta Platforms, Inc. (Mark, Weinstein)”",
+    "significance": "minor_update",
+    "entry_number": "23",
+    "logged_at": "2026-12-22T07:30:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "carlson-llc-v-anthropic-pbc",
+    "case_name": "Carlson LLC v. Anthropic PBC",
+    "entry_date": "2026-12-21",
+    "summary": "“NOTICE of Appearance filed by Elizabeth Lee Stameshkin on behalf of Meta Platforms, Inc. (Stameshkin, Elizabeth)”",
+    "significance": "minor_update",
+    "entry_number": "22",
+    "logged_at": "2026-12-22T07:30:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "music-sales-corporation-d-b-a-wise-music-v-suno-inc",
+    "case_name": "MUSIC SALES CORPORATION d/b/a WISE MUSIC v. Suno , Inc.",
+    "entry_date": "2026-12-18",
+    "summary": "“REPORT on the filing or determination of an action regarding Copyright (cc: form mailed to register). (Busch, Richard)”",
+    "significance": "minor_update",
+    "entry_number": "2",
+    "logged_at": "2026-12-22T07:30:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "music-sales-corporation-d-b-a-wise-music-v-suno-inc",
+    "case_name": "MUSIC SALES CORPORATION d/b/a WISE MUSIC v. Suno , Inc.",
+    "entry_date": "2026-12-18",
+    "summary": "“COMPLAINT against Suno, Inc. ( Filing fee $ 411, receipt number ACANDC-22889304.). Filed by THREE WISE BOYS MUSIC LLC, MUSIC SALES CORPORATION d/b/a WISE MUSIC, ASSOCIATED MUSIC PUBLISHERS, INC., G. SCHIRMER,…”",
+    "significance": "minor_update",
+    "entry_number": "1",
+    "logged_at": "2026-12-22T07:30:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "music-sales-corporation-d-b-a-wise-music-v-anthropic-pbc",
+    "case_name": "MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC",
+    "entry_date": "2026-12-21",
+    "summary": "“Case assigned to Judge Beth Labson Freeman. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and all…”",
+    "significance": "minor_update",
+    "entry_number": "3",
+    "logged_at": "2026-12-22T07:30:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "music-sales-corporation-d-b-a-wise-music-v-anthropic-pbc",
+    "case_name": "MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC",
+    "entry_date": "2026-12-18",
+    "summary": "“REPORT on the filing or determination of an action regarding Copyright (cc: form mailed to register). (Busch, Richard)”",
+    "significance": "minor_update",
+    "entry_number": "2",
+    "logged_at": "2026-12-22T07:30:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "music-sales-corporation-d-b-a-wise-music-v-anthropic-pbc",
+    "case_name": "MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC",
+    "entry_date": "2026-12-18",
+    "summary": "“COMPLAINT against Anthropic PBC ( Filing fee $ 411, receipt number ACANDC-22889538.). Filed by THREE WISE BOYS MUSIC LLC,, MUSIC SALES CORPORATION, d/b/a WISE MUSIC, ASSOCIATED MUSIC PUBLISHERS, INC., G.…”",
+    "significance": "minor_update",
+    "entry_number": "1",
+    "logged_at": "2026-12-22T07:30:38Z",
+    "summary_method": "excerpt"
+  },
+  {
     "case_id": "cognella-inc-v-meta-platforms-inc",
     "case_name": "Cognella, Inc. v. Meta Platforms, Inc.",
     "entry_date": "2026-12-21",

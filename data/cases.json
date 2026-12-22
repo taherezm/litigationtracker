@@ -187,7 +187,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73020880/beaulier-v-meta-platforms-inc/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-22",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Case schedule",
@@ -3014,7 +3014,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72505713/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/",
     "last_updated": "2026-12-21",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-22",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Motion moot",
@@ -4978,7 +4978,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73284844/carreyrou-v-openai-inc/",
     "last_updated": "2026-10-31",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-22",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay under consideration",
@@ -6291,7 +6291,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72492986/encyclopaedia-britannica-inc-v-openai-inc/",
     "last_updated": "2026-11-01",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-22",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Stay ordered · stay order recorded",
@@ -6869,7 +6869,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73446028/american-federation-of-musicians-of-the-united-states-and-canada-v/",
     "last_updated": "2026-08-22",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-22",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Partial dismissal",
@@ -7644,7 +7644,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72505829/bmg-rights-management-us-llc-v-anthropic-pbc/",
     "last_updated": "2026-12-18",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-19",
+    "docket_last_checked": "2026-12-22",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -10376,7 +10376,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72384605/gracenote-media-services-llc-v-openai-foundation/",
     "last_updated": "2026-10-28",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-22",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Stay ordered · stay order recorded",
@@ -11943,7 +11943,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Coordinated proceedings",
       "stage": "motion_practice",
@@ -12488,7 +12488,7 @@
       ]
     },
     "plain_language_summary": "Jul 2, 2026 · EVOX filed a complaint with four exhibits. The docket also records the opening of a copyright action.",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Copyright filing",
       "stage": "newly_filed",
@@ -15661,7 +15661,7 @@
       ]
     },
     "plain_language_summary": "Oct 23, 2026 · Microsoft asked to present oral argument on the book and news plaintiffs’ partial summary judgment motions in the coordinated litigation.",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Oral argument requested",
       "stage": "motion_practice",
@@ -15902,7 +15902,7 @@
       ]
     },
     "plain_language_summary": "Oct 19, 2026 · Round Hill’s complaint alleges copyright infringement, circumvention of protection measures and changes to copyright management information. The parties proposed a timetable for amendment and dismissal briefing.",
-    "docket_last_checked": "2026-12-19",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Proposed schedule",
       "stage": "motion_practice",
@@ -16663,7 +16663,7 @@
       ]
     },
     "plain_language_summary": "Oct 7, 2026 · Judge Tse issued an order concerning Neural AI’s motion to compel. OAI International filed a response to the order.",
-    "docket_last_checked": "2026-12-19",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Discovery order",
       "stage": "discovery",
@@ -16849,7 +16849,7 @@
       ]
     },
     "plain_language_summary": "Aug 31, 2026 · Neural AI filed a reply supporting its corrected request to enforce a subpoena served on Tesla as a third party.",
-    "docket_last_checked": "2026-12-19",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Subpoena briefing",
       "stage": "discovery",
@@ -16978,7 +16978,7 @@
       ]
     },
     "plain_language_summary": "Aug 20, 2026 · The clerk issued a summons to Arctic Wolf Networks in Taasera Licensing’s patent infringement action.",
-    "docket_last_checked": "2026-12-19",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -17514,7 +17514,7 @@
       ]
     },
     "plain_language_summary": "Sep 9, 2026 · Judge Stein stayed proceedings and deadlines in the wikiHow action pending summary judgment rulings in other cases in the multidistrict litigation.",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Stay ordered",
       "stage": "stayed",
@@ -17614,7 +17614,7 @@
       ]
     },
     "plain_language_summary": "Aug 23, 2026 · IOT Innovations listed six patent use charts in its complaint against Signify Netherlands, including a chart for reissue patent RE44,742.",
-    "docket_last_checked": "2026-12-19",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Patent complaint",
       "stage": "newly_filed",
@@ -18854,7 +18854,7 @@
       ]
     },
     "plain_language_summary": "Dec 16, 2026 · The court held an initial case management conference and directed the parties to file a joint statement regarding the use of a special master, with a further case management conference scheduled.",
-    "docket_last_checked": "2026-12-19",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Case schedule",
       "stage": "motion_practice",
@@ -19619,7 +19619,7 @@
       ]
     },
     "plain_language_summary": "Nov 24, 2026 · After allowing BTF IP Holdings to amend, Judge Koeltl directed the parties to submit a report on how discovery should proceed.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Discovery planning",
       "stage": "discovery",
@@ -23587,7 +23587,7 @@
       ]
     },
     "plain_language_summary": "Nov 3, 2026 · Anthropic gave notice of a request to consider whether Reservoir Media’s copyright action should be related to other cases.",
-    "docket_last_checked": "2026-12-19",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Related cases requested",
       "stage": "motion_practice",
@@ -24579,7 +24579,7 @@
       "source_references": []
     },
     "plain_language_summary": "Cognella, Inc. v. SpaceX Super Intelligence Corp. · November 4, 2026. Only the case record is available.",
-    "docket_last_checked": "2026-12-19",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "stage": "unknown",
       "label": "Case record only",
@@ -24660,7 +24660,7 @@
       ]
     },
     "plain_language_summary": "Dec 16, 2026 · “CLERK'S NOTICE RESETTING INITIAL CASE MANAGEMENT CONFERENCE. Initial Case Management Conference previously set for 2/18/2027 is RESET for 2/16/2027 at 02:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case…”",
-    "docket_last_checked": "2026-12-19",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Docket administration",
       "stage": "service_or_initial_admin",
@@ -24790,7 +24790,7 @@
       ]
     },
     "plain_language_summary": "Nov 17, 2026 · The Cambronne plaintiffs filed executed waivers of service in their copyright case against SpaceX Super Intelligence entities. The complaint lists an exhibit of the plaintiffs’ works.",
-    "docket_last_checked": "2026-12-19",
+    "docket_last_checked": "2026-12-22",
     "brief": {
       "label": "Service waived",
       "stage": "service_or_initial_admin",
@@ -25156,7 +25156,8 @@
       "count": 8,
       "status_ref": null,
       "coverage": "partial"
-    }
+    },
+    "docket_backlog": true
   },
   {
     "id": "rosen-v-pichai-2",
@@ -26784,7 +26785,7 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Complaint filed",
+    "procedural_posture": "Party proposal",
     "parties": {
       "plaintiff": "Carlson LLC",
       "defendant": "Anthropic PBC"
@@ -26836,53 +26837,116 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "486315857",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "26",
+        "date": "2026-12-21",
+        "raw_text": "Certificate of Interested Entities by Anthropic PBC identifying Other Affiliate Alphabet, Inc., Other Affiliate Google LLC, Other Affiliate Amazon Web Services, Inc., which is a wholly owned subsidiary of Amazon.com for Anthropic PBC. (Chaikovsky, Yar) (Filed on 12/21/2026) (Entered: 12/21/2026)",
+        "summary": "“Certificate of Interested Entities by Anthropic PBC identifying Other Affiliate Alphabet, Inc., Other Affiliate Google LLC, Other Affiliate Amazon Web Services, Inc., which is a wholly owned subsidiary of…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489965972",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "25",
+        "date": "2026-12-21",
+        "raw_text": "Rule 7.1 Disclosures by Meta Platforms, Inc. (Mark, Weinstein) (Filed on 12/21/2026) (Entered: 12/21/2026)",
+        "summary": "“Rule 7.1 Disclosures by Meta Platforms, Inc. (Mark, Weinstein)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489950256",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "24",
+        "date": "2026-12-21",
+        "raw_text": "STIPULATION TO EXTEND TIME FOR DEFENDANT META PLATFORMS, INC. TO RESPOND TO THE COMPLAINT (CIV. L.R. 6-1(a)) filed by Meta Platforms, Inc.. (Mark, Weinstein) (Filed on 12/21/2026) (Entered: 12/21/2026)",
+        "summary": "Meta Platforms, Inc. filed a stipulation to extend its time to respond to the complaint filed by Carlson LLC.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489950311",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "24",
+            "quote": "STIPULATION TO EXTEND TIME FOR DEFENDANT META PLATFORMS, INC. TO RESPOND TO THE COMPLAINT"
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against Anthropic PBC, Meta Platforms, Inc. ( Filing fee $ 405, receipt number ACANDC-22750656.). Filed by Carlson LLC."
+          }
+        ]
+      },
+      {
+        "entry_number": "23",
+        "date": "2026-12-21",
+        "raw_text": "NOTICE of Appearance filed by Weinstein R. Mark on behalf of Meta Platforms, Inc. (Mark, Weinstein) (Filed on 12/21/2026) (Entered: 12/21/2026)",
+        "summary": "“NOTICE of Appearance filed by Weinstein R. Mark on behalf of Meta Platforms, Inc. (Mark, Weinstein)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489975957",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "22",
+        "date": "2026-12-21",
+        "raw_text": "NOTICE of Appearance filed by Elizabeth Lee Stameshkin on behalf of Meta Platforms, Inc. (Stameshkin, Elizabeth) (Filed on 12/21/2026) (Entered: 12/21/2026)",
+        "summary": "“NOTICE of Appearance filed by Elizabeth Lee Stameshkin on behalf of Meta Platforms, Inc. (Stameshkin, Elizabeth)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489975956",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75148502/carlson-llc-v-anthropic-pbc/",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-22",
     "discovered_date": "2026-12-16",
     "brief": {
-      "label": "Complaint filed",
-      "stage": "newly_filed",
-      "method": "record",
+      "label": "Party proposal",
+      "stage": "motion_practice",
+      "method": "claude",
       "issue": "",
       "issue_refs": [],
-      "development": "Carlson sued both Anthropic and Meta Platforms. The opening filings include a copyright report and two proposed summonses.",
-      "effect": "The complaint names both companies as defendants, even though the short case title lists only Anthropic.",
-      "limit": "The filing descriptions do not identify the works or explain what Carlson alleges each company did.",
-      "focus": "1",
+      "development": "Meta Platforms, Inc. filed a stipulation to extend its time to respond to the complaint filed by Carlson LLC.",
+      "effect": "The entry records what the parties proposed.",
+      "limit": "Check for a signed order before relying on proposed terms.",
+      "focus": "24",
       "refs": [
-        "1",
-        "2",
-        "3",
-        "5"
+        "24",
+        "1"
       ],
-      "date": "2026-11-19",
-      "latest": "2026-11-19",
-      "count": 5,
+      "date": "2026-12-21",
+      "latest": "2026-12-21",
+      "count": 10,
       "status_ref": null,
-      "coverage": "partial"
+      "coverage": "partial",
+      "background": {
+        "text": "Carlson sued both Anthropic and Meta Platforms. The opening filings include a copyright report and two proposed summonses.",
+        "refs": [
+          "1",
+          "2",
+          "3",
+          "5"
+        ],
+        "date": "2026-11-19"
+      }
     },
-    "plain_language_summary": "Nov 19, 2026 · Carlson sued both Anthropic and Meta Platforms. The opening filings include a copyright report and two proposed summonses.",
+    "plain_language_summary": "Dec 21, 2026 · Meta Platforms, Inc. filed a stipulation to extend its time to respond to the complaint filed by Carlson LLC.",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Complaint filed",
-      "why_it_matters": "The complaint names both companies as defendants, even though the short case title lists only Anthropic.",
-      "latest_change": "Carlson sued both Anthropic and Meta Platforms. The opening filings include a copyright report and two proposed summonses.",
-      "latest_meaningful_event": "Carlson sued both Anthropic and Meta Platforms. The opening filings include a copyright report and two proposed summonses.",
-      "latest_meaningful_event_date": "2026-11-19",
+      "current_posture": "Party proposal",
+      "why_it_matters": "The entry records what the parties proposed.",
+      "latest_change": "Meta Platforms, Inc. filed a stipulation to extend its time to respond to the complaint filed by Carlson LLC.",
+      "latest_meaningful_event": "Meta Platforms, Inc. filed a stipulation to extend its time to respond to the complaint filed by Carlson LLC.",
+      "latest_meaningful_event_date": "2026-12-21",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "newly_filed",
+      "procedural_stage": "motion_practice",
       "pending_motion_or_next_event": null,
       "related_cases": [],
       "confidence_level": "medium",
       "missing_information": [
-        "The filing descriptions do not identify the works or explain what Carlson alleges each company did."
+        "Check for a signed order before relying on proposed terms."
       ],
       "source_references": [
         {
@@ -26900,10 +26964,14 @@
         {
           "entry_number": "5",
           "date": "2026-11-19"
+        },
+        {
+          "entry_number": "24",
+          "date": "2026-12-21"
         }
       ]
     },
-    "docket_last_checked": "2026-12-20"
+    "docket_last_checked": "2026-12-22"
   },
   {
     "id": "abg-epe-ip-llc-v-anthropic-pbc",
@@ -33127,57 +33195,84 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Case record only",
+    "procedural_posture": "Complaint filed",
     "parties": {
       "plaintiff": "MUSIC SALES CORPORATION d/b/a WISE MUSIC",
       "defendant": "Suno , Inc."
     },
     "judges": [],
     "key_rulings": [],
-    "docket_entries": [],
+    "docket_entries": [
+      {
+        "entry_number": "2",
+        "date": "2026-12-18",
+        "raw_text": "REPORT on the filing or determination of an action regarding Copyright (cc: form mailed to register). (Busch, Richard) (Filed on 12/18/2026) (Entered: 12/18/2026)",
+        "summary": "“REPORT on the filing or determination of an action regarding Copyright (cc: form mailed to register). (Busch, Richard)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489762192",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-12-18",
+        "raw_text": "COMPLAINT against Suno, Inc. ( Filing fee $ 411, receipt number ACANDC-22889304.). Filed by THREE WISE BOYS MUSIC LLC, MUSIC SALES CORPORATION d/b/a WISE MUSIC, ASSOCIATED MUSIC PUBLISHERS, INC., G. SCHIRMER, INC., Embassy Music Corporation, WISE BROTHERS MUSIC, LLC. (Attachments: # 1 Civil Cover Sheet, # 2 Exhibit A - List of Works, # 3 Exhibit B - List of Works, # 4 Exhibit C -Infringing Copies of The Wise Plaintiffs Copyrights - Lodged Manually, # 5 Exhibit D -Infringing Copies of The Wise Plaintiffs Copyrights - Lodged Manually, # 6 Exhibit E -Infringing Copies of The Wise Plaintiffs Copyrights - Lodged Manually, # 7 Exhibit F-Infringing Copy of The Wise Plaintiffs Copyright - Lodged Manually)(Busch, Richard) (Filed on 12/18/2026) (Entered: 12/18/2026)",
+        "summary": "“COMPLAINT against Suno, Inc. ( Filing fee $ 411, receipt number ACANDC-22889304.). Filed by THREE WISE BOYS MUSIC LLC, MUSIC SALES CORPORATION d/b/a WISE MUSIC, ASSOCIATED MUSIC PUBLISHERS, INC., G. SCHIRMER,…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489752128",
+        "summary_method": "excerpt"
+      }
+    ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75546638/music-sales-corporation-dba-wise-music-v-suno-inc/",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-22",
     "discovered_date": "2026-12-18",
     "brief": {
-      "stage": "unknown",
-      "label": "Case record only",
-      "method": "metadata",
+      "label": "Complaint filed",
+      "stage": "newly_filed",
+      "method": "record",
       "issue": "",
-      "development": "MUSIC SALES CORPORATION d/b/a WISE MUSIC v. Suno , Inc. · December 18, 2026. Only the case record is available.",
-      "effect": "The caption and filing information identify the case.",
-      "limit": "The complaint and later filings are needed to assess the allegations and posture.",
-      "refs": [],
-      "focus": null,
-      "date": null,
-      "latest": null,
-      "count": 0,
-      "coverage": "limited",
+      "issue_refs": [],
+      "development": "MUSIC SALES CORPORATION d/b/a WISE MUSIC v. Suno , Inc. — The docket records the filing of a complaint.",
+      "effect": "The complaint states the plaintiff’s allegations.",
+      "limit": "The docket description does not establish what conduct occurred or whether the claims have merit.",
+      "focus": "1",
+      "refs": [
+        "1"
+      ],
+      "date": "2026-12-18",
+      "latest": "2026-12-18",
+      "count": 2,
       "status_ref": null,
-      "issue_refs": []
+      "coverage": "limited"
     },
-    "plain_language_summary": "MUSIC SALES CORPORATION d/b/a WISE MUSIC v. Suno , Inc. · December 18, 2026. Only the case record is available.",
+    "plain_language_summary": "Dec 18, 2026 · MUSIC SALES CORPORATION d/b/a WISE MUSIC v. Suno , Inc. — The docket records the filing of a complaint.",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Case record only",
-      "why_it_matters": "The caption and filing information identify the case.",
-      "latest_change": "MUSIC SALES CORPORATION d/b/a WISE MUSIC v. Suno , Inc. · December 18, 2026. Only the case record is available.",
-      "latest_meaningful_event": "MUSIC SALES CORPORATION d/b/a WISE MUSIC v. Suno , Inc. · December 18, 2026. Only the case record is available.",
-      "latest_meaningful_event_date": null,
+      "current_posture": "Complaint filed",
+      "why_it_matters": "The complaint states the plaintiff’s allegations.",
+      "latest_change": "MUSIC SALES CORPORATION d/b/a WISE MUSIC v. Suno , Inc. — The docket records the filing of a complaint.",
+      "latest_meaningful_event": "MUSIC SALES CORPORATION d/b/a WISE MUSIC v. Suno , Inc. — The docket records the filing of a complaint.",
+      "latest_meaningful_event_date": "2026-12-18",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "unknown",
+      "procedural_stage": "newly_filed",
       "pending_motion_or_next_event": null,
       "related_cases": [],
       "confidence_level": "low",
       "missing_information": [
-        "The complaint and later filings are needed to assess the allegations and posture."
+        "The docket description does not establish what conduct occurred or whether the claims have merit."
       ],
-      "source_references": []
-    }
+      "source_references": [
+        {
+          "entry_number": "1",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "docket_last_checked": "2026-12-22"
   },
   {
     "id": "music-sales-corporation-d-b-a-wise-music-v-anthropic-pbc",
@@ -33192,56 +33287,92 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Case record only",
+    "procedural_posture": "Complaint filed",
     "parties": {
       "plaintiff": "MUSIC SALES CORPORATION, d/b/a WISE MUSIC",
       "defendant": "Anthropic PBC"
     },
     "judges": [],
     "key_rulings": [],
-    "docket_entries": [],
+    "docket_entries": [
+      {
+        "entry_number": "3",
+        "date": "2026-12-21",
+        "raw_text": "Case assigned to Judge Beth Labson Freeman. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and all other new case documents upon the opposing parties. For information, visit E-Filing A New Civil Case at http://cand.uscourts.gov/ecf/caseopening.Standing orders can be downloaded from the court's web page at www.cand.uscourts.gov/judges. Upon receipt, the summons will be issued and returned electronically. A scheduling order will be sent by Notice of Electronic Filing (NEF) within two business days. (amf, COURT STAFF) (Filed on 12/21/2026) (Entered: 12/21/2026)",
+        "summary": "“Case assigned to Judge Beth Labson Freeman. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and all…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489929690",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "2",
+        "date": "2026-12-18",
+        "raw_text": "REPORT on the filing or determination of an action regarding Copyright (cc: form mailed to register). (Busch, Richard) (Filed on 12/18/2026) (Entered: 12/18/2026)",
+        "summary": "“REPORT on the filing or determination of an action regarding Copyright (cc: form mailed to register). (Busch, Richard)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489758155",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-12-18",
+        "raw_text": "COMPLAINT against Anthropic PBC ( Filing fee $ 411, receipt number ACANDC-22889538.). Filed by THREE WISE BOYS MUSIC LLC,, MUSIC SALES CORPORATION, d/b/a WISE MUSIC, ASSOCIATED MUSIC PUBLISHERS, INC., G. SCHIRMER, INC.;, Embassy Music Corporation, WISE BROTHERS MUSIC, LLC. (Attachments: # 1 Civil Cover Sheet, # 2 Exhibit A - List of Works, # 3 Exhibit B - List of Works)(Busch, Richard) (Filed on 12/18/2026) (Entered: 12/18/2026)",
+        "summary": "“COMPLAINT against Anthropic PBC ( Filing fee $ 411, receipt number ACANDC-22889538.). Filed by THREE WISE BOYS MUSIC LLC,, MUSIC SALES CORPORATION, d/b/a WISE MUSIC, ASSOCIATED MUSIC PUBLISHERS, INC., G.…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489758179",
+        "summary_method": "excerpt"
+      }
+    ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-22",
     "discovered_date": "2026-12-19",
     "brief": {
-      "stage": "unknown",
-      "label": "Case record only",
-      "method": "metadata",
+      "label": "Complaint filed",
+      "stage": "newly_filed",
+      "method": "record",
       "issue": "",
-      "development": "MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC · December 18, 2026. Only the case record is available.",
-      "effect": "The caption and filing information identify the case.",
-      "limit": "The complaint and later filings are needed to assess the allegations and posture.",
-      "refs": [],
-      "focus": null,
-      "date": null,
-      "latest": null,
-      "count": 0,
-      "coverage": "limited",
+      "issue_refs": [],
+      "development": "MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC — The docket records the filing of a complaint.",
+      "effect": "The complaint states the plaintiff’s allegations.",
+      "limit": "The docket description does not establish what conduct occurred or whether the claims have merit.",
+      "focus": "1",
+      "refs": [
+        "1"
+      ],
+      "date": "2026-12-18",
+      "latest": "2026-12-21",
+      "count": 3,
       "status_ref": null,
-      "issue_refs": []
+      "coverage": "limited"
     },
-    "plain_language_summary": "MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC · December 18, 2026. Only the case record is available.",
+    "plain_language_summary": "Dec 18, 2026 · MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC — The docket records the filing of a complaint.",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Case record only",
-      "why_it_matters": "The caption and filing information identify the case.",
-      "latest_change": "MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC · December 18, 2026. Only the case record is available.",
-      "latest_meaningful_event": "MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC · December 18, 2026. Only the case record is available.",
-      "latest_meaningful_event_date": null,
+      "current_posture": "Complaint filed",
+      "why_it_matters": "The complaint states the plaintiff’s allegations.",
+      "latest_change": "MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC — The docket records the filing of a complaint.",
+      "latest_meaningful_event": "MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC — The docket records the filing of a complaint.",
+      "latest_meaningful_event_date": "2026-12-18",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "unknown",
+      "procedural_stage": "newly_filed",
       "pending_motion_or_next_event": null,
       "related_cases": [],
       "confidence_level": "low",
       "missing_information": [
-        "The complaint and later filings are needed to assess the allegations and posture."
+        "The docket description does not establish what conduct occurred or whether the claims have merit."
       ],
-      "source_references": []
-    }
+      "source_references": [
+        {
+          "entry_number": "1",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "docket_last_checked": "2026-12-22"
   }
 ]

@@ -503,9 +503,9 @@
     "id:75541902",
     "id:75549985"
   ],
-  "entries_updated": 23,
+  "entries_updated": 10,
   "docket_update_complete": false,
-  "summaries_generated": 23,
+  "summaries_generated": 10,
   "docket_last_run_date": "2026-12-19",
   "courtlistener_rate_limited": true,
   "docket_entry_cap_reached": false,
@@ -524,7 +524,7 @@
   "max_discovery_passes_per_job": 20,
   "discovery_job_stop_reason": "rate_limit",
   "docket_rotation_remaining": 101,
-  "dockets_checked": 28,
+  "dockets_checked": 25,
   "discovery_incomplete_reason": "rate_limit",
   "discovery_incomplete_since": "2026-12-22",
   "discovery_cursor": {
