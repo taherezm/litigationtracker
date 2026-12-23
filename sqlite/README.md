@@ -1,4 +1,4 @@
-# Litigation tracker SQLite schema
+# Sidebar SQLite database
 
 [schema.sql](schema.sql) creates the seven tables used by the Sidebar build and
 its SQLite full-text index. The scheduled pipeline still writes `data/cases.json`

@@ -1,4 +1,4 @@
--- Litigation tracker | SQLite with FTS5
+-- Sidebar | SQLite with FTS5
 -- From the repository root: sqlite3 -bail tracker.db < sqlite/schema.sql
 -- Table definitions follow the Sidebar builder. See README.md in this
 -- directory for the JSON sources and Supabase column types.

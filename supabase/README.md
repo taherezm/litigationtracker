@@ -8,7 +8,7 @@ on the next sync. See the [table mapping](../sqlite/README.md) for each source f
 
 ## Run and verify
 
-From **Actions → Scheduled Update → Run workflow**, select `main` and the
+From **Actions → Sidebar — Scheduled Update → Run workflow**, select `main` and the
 `mirror` phase. This tests and republishes the current snapshot without polling
 CourtListener or calling the summarizer. The mirror job fails on a missing
 configuration, rejected write or mismatch. On scheduled updates, sync errors

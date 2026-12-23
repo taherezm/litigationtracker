@@ -1,12 +1,12 @@
-# Litigation Tracker For Undergraduate Technology Law
+# Sidebar
 
 [![Production Pipeline](https://github.com/taherezm/litigationtracker/actions/workflows/scheduled_update.yml/badge.svg?branch=main)](https://github.com/taherezm/litigationtracker/actions/workflows/scheduled_update.yml?query=branch%3Amain)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
 
-Automated litigation data pipeline for Undergraduate Technology Law at IU. The system discovers federal cases involving artificial intelligence and intellectual property, monitors docket activity through CourtListener, summarizes new entries with legal-precision guardrails, and publishes normalized JSON data to the static website served from `taherezm/undergradtechlaw`.
+Sidebar tracks U.S. federal cases involving artificial intelligence and intellectual property for Undergraduate Technology Law at IU. It monitors CourtListener for new filings, summarizes docket entries, publishes JSON to the website and keeps a PostgreSQL mirror in sync.
 
-Live tracker: [undergradtechlaw.org/tools/litigation-tracker](https://www.undergradtechlaw.org/tools/litigation-tracker/).
+[Open Sidebar](https://www.undergradtechlaw.org/tools/litigation-tracker/).
 
 ## Glance
 
@@ -14,7 +14,7 @@ Live tracker: [undergradtechlaw.org/tools/litigation-tracker](https://www.underg
 - Public site repository: `taherezm/undergradtechlaw`
 - Public data path: `tools/litigation-tracker/cases.json` and `tools/litigation-tracker/updates.json`
 - Docket checks are scheduled at 01:17 and 13:17 UTC. Discovery runs at 18:47 UTC each day.
-- Pipeline: run one quota-isolated phase, validate JSON, publish progress, then enforce discovery freshness
+- Each scheduled run validates and publishes JSON, checks discovery freshness and mirrors the published snapshot to Supabase.
 - Cost controls: discovery classifies at most 5 candidates per pass and automatically runs up to 20 passes or 45 minutes per job; docket summaries are capped at 100 new entries per pass, with up to 2 passes per job
 - Publication rule: unsummarized or placeholder docket activity is not allowed into public JSON
 

@@ -1,4 +1,4 @@
-name: Litigation Tracker — Scheduled Update
+name: Sidebar — Scheduled Update
 
 on:
   schedule:
@@ -92,7 +92,7 @@ jobs:
 
       - name: Commit data to pipeline repo
         run: |
-          git config user.name "Litigation Tracker Bot"
+          git config user.name "Sidebar Bot"
           git config user.email "bot@iuiptechlaw.org"
           git add data/
           if git diff --staged --quiet; then
@@ -122,13 +122,13 @@ jobs:
       - name: Push data to site repo
         working-directory: iptl-iu-site
         run: |
-          git config user.name "Litigation Tracker Bot"
+          git config user.name "Sidebar Bot"
           git config user.email "bot@iuiptechlaw.org"
           git add tools/litigation-tracker/cases.json tools/litigation-tracker/updates.json
           if git diff --staged --quiet; then
             git pull --ff-only origin main
           else
-            git commit -m "Tracker data update: $(date +'%Y-%m-%d')"
+            git commit -m "Sidebar data update: $(date +'%Y-%m-%d')"
             git pull --rebase origin main
             git push origin HEAD:main
           fi

@@ -798,7 +798,7 @@ def classify_case(client: Anthropic, candidate: dict[str, Any]) -> dict[str, Any
     evidence_text = "\n".join(f"- {snippet}" for snippet in evidence)
     evidence_text = evidence_text[:MAX_CLASSIFIER_EVIDENCE_CHARS] or "(No substantive filing excerpt available.)"
     cause = clean_text(first_value(raw, ("cause", "suitNature", "nature_of_suit", "natureOfSuit")))
-    prompt = f"""You are a legal classifier for an AI/IP litigation tracker.
+    prompt = f"""You are a legal classifier for Sidebar, an index of AI/IP litigation.
 
 Case: {candidate["case_name"]}
 Court: {candidate.get("court", "")}
@@ -902,7 +902,7 @@ def use_model_case_summaries() -> bool:
 def generate_plain_language_summary(client: Anthropic, case_name: str, claims: list[str], parties: dict[str, str]) -> str:
     if not use_model_case_summaries():
         return deterministic_case_summary(case_name, claims, parties)
-    prompt = f"""Write exactly 2 sentences about this lawsuit for a public AI/IP litigation tracker.
+    prompt = f"""Write exactly 2 sentences about this lawsuit for Sidebar, a public index of AI/IP litigation.
 Audience: law students, lawyers, and interested non-lawyers.
 
 Legal precision rules:
