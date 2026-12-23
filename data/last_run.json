@@ -503,11 +503,11 @@
     "id:75553904",
     "id:75554184"
   ],
-  "entries_updated": 15,
+  "entries_updated": 0,
   "docket_update_complete": false,
-  "summaries_generated": 15,
+  "summaries_generated": 0,
   "docket_last_run_date": "2026-12-20",
-  "courtlistener_rate_limited": false,
+  "courtlistener_rate_limited": true,
   "docket_entry_cap_reached": false,
   "summaries_deferred": 0,
   "max_summaries_per_run": 100,
@@ -523,6 +523,6 @@
   "discovery_passes_run": 2,
   "max_discovery_passes_per_job": 20,
   "discovery_job_stop_reason": "complete",
-  "docket_rotation_remaining": 101,
-  "dockets_checked": 28
+  "docket_rotation_remaining": 129,
+  "dockets_checked": 0
 }
