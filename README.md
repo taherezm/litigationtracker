@@ -317,14 +317,14 @@ When `docket_entry_cap_reached` is `true`, the run hit the configured summary bu
 
 ## Publication Flow
 
-GitHub Actions runs the scheduled workflow on main twice a day for docket activity and once for new-case discovery. No manual dispatch is required. Queued runs check out the latest main so they resume from up-to-date checkpoints. The manual dockets and discovery options remain available for recovery.
+GitHub Actions runs the scheduled workflow on main twice a day for docket activity and once for new-case discovery. No manual dispatch is required. Queued runs check out the latest main so they resume from up-to-date checkpoints. The manual `mirror` option revalidates and publishes the current snapshot without polling external data providers.
 
 The job runs on Ubuntu with Python 3.11:
 
 1. Check out this pipeline repository.
 2. Install Python dependencies from `requirements.txt`.
 3. Run the deterministic unit and workflow-contract tests before any live API call.
-4. Run only the selected phase: bounded docket/summarization passes or the bounded automatic discovery drain.
+4. Run the bounded docket or discovery phase. A manual `mirror` run skips both.
 5. Validate generated tracker data in warning mode.
 6. Commit any changed files in `data/` back to this repository.
 7. Check out `taherezm/undergradtechlaw` using `IPTL_SITE_TOKEN`.
@@ -332,12 +332,13 @@ The job runs on Ubuntu with Python 3.11:
 9. Copy `data/cases.json` and `data/updates.json` into `iptl-iu-site/tools/litigation-tracker/`.
 10. Commit and push changed tracker data to the site repository.
 11. Enforce the two-day discovery-coverage and incomplete-cycle health window after publication.
+12. A separate job [mirrors the published commit to Supabase](supabase/README.md) and compares all seven tables with the expected rows. It also runs if publication succeeded but the freshness gate failed.
 
 Because the site repository is served by GitHub Pages from `main`, the copied JSON files become available to the public tracker after the site repo deploys.
 
 ## Operations
 
-Use the scheduled workflow for routine updates. Manual `workflow_dispatch` runs require a phase choice and use live CourtListener and model-provider API calls, so they should be treated as real production runs.
+Use the scheduled workflow for routine updates. Manual `dockets` and `discovery` runs make live CourtListener and model-provider API calls. Select `mirror` to retry database publication without spending those quotas. All three options validate and publish data.
 
 Avoid cancelling in-flight runs and avoid back-to-back manual dispatches. Cancellation before the pipeline-data commit loses that run's fetched progress while still spending CourtListener quota; cancellation after that commit can leave the site copy temporarily behind canonical data until the next queued run reconciles it.
 
@@ -399,7 +400,9 @@ This prevents the pipeline from publishing data into a site template that no lon
 
 ## Data Model
 
-The [SQLite schema](sqlite/schema.sql) defines the seven tables and full-text search index for the Sidebar build. See the [Supabase mapping](sqlite/README.md) for keys, types and source fields. The scheduled pipeline still publishes JSON.
+The site reads the published JSON. The [SQLite snapshot](sqlite/README.md) and [Supabase PostgreSQL mirror](supabase/README.md) both derive seven tables from `data/cases.json`. Build a local copy with `python -m scripts.db.build_sqlite` or validate the rows offline with `python -m scripts.db.sync_supabase --dry-run --strict`.
+
+Ibrahim Nazer contributed the database model and SQLite design. Taila Iwase contributed the Supabase mirror, reconciliation safeguards and database tests.
 
 ### Case Object
 

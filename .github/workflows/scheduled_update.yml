@@ -15,6 +15,7 @@ on:
         options:
           - dockets
           - discovery
+          - mirror
 
 concurrency:
   group: litigation-tracker-update
@@ -28,6 +29,8 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    outputs:
+      published_sha: ${{ steps.published.outputs.sha }}
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
       MAX_DOCKET_UPDATE_PASSES: 2
@@ -130,7 +133,42 @@ jobs:
             git push origin HEAD:main
           fi
 
+      - name: Record the published snapshot
+        id: published
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
       # Publish valid partial progress first, then make persistent discovery
       # staleness visible as a failed workflow instead of discarding the cursor.
       - name: Enforce pipeline freshness
         run: python scripts/validate_tracker_data.py --enforce-pipeline-freshness
+
+  mirror:
+    needs: update
+    # A failed freshness gate must not leave a valid published snapshot out of sync.
+    if: >-
+      ${{ !cancelled() && needs.update.outputs.published_sha != '' &&
+      (vars.SUPABASE_MIRROR_ENABLED == 'true' || inputs.phase == 'mirror') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.update.outputs.published_sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Mirror published dockets to Supabase
+        id: sync
+        timeout-minutes: 5
+        continue-on-error: ${{ inputs.phase != 'mirror' }}
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+        run: python -m scripts.db.sync_supabase --github-oidc --strict
+      - name: Report mirror failure
+        if: always() && steps.sync.outcome == 'failure'
+        run: echo "::warning::Database verification failed after publication. Rerun the mirror phase to reconcile."

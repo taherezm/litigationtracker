@@ -52,6 +52,19 @@ class WorkflowContractTests(unittest.TestCase):
         health_at = self.workflow.index("python scripts/validate_tracker_data.py --enforce-pipeline-freshness")
         self.assertLess(publish_at, health_at)
 
+    def test_database_follows_published_snapshot_in_a_separate_job(self) -> None:
+        update, mirror = self.workflow.split("\n  mirror:\n")
+        self.assertLess(update.index("Push data to site repo"), update.index("id: published"))
+        self.assertIn("          - mirror", update)
+        self.assertNotIn("id-token: write", update)
+        self.assertIn("needs: update", mirror)
+        self.assertIn("ref: ${{ needs.update.outputs.published_sha }}", mirror)
+        self.assertIn("id-token: write", mirror)
+        self.assertIn("contents: read", mirror)
+        self.assertNotIn("secrets.", mirror)
+        self.assertIn("continue-on-error: ${{ inputs.phase != 'mirror' }}", mirror)
+        self.assertIn("python -m scripts.db.sync_supabase --github-oidc --strict", mirror)
+
     def test_daily_budget_and_no_checkpoint_advancement_from_search(self) -> None:
         self.assertIn("CL_REQUESTS_PER_HOUR: ${{ vars.CL_REQUESTS_PER_HOUR }}", self.workflow)
         self.assertIn("MAX_DIRECT_DOCKETS: 28", self.workflow)

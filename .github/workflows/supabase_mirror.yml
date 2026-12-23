@@ -1,0 +1,65 @@
+name: Check the Supabase mirror on real Postgres
+
+# Runs tests/test_supabase_mirror.py with a throwaway Postgres 17 (what Supabase
+# runs), so the RealPostgres tests run too: the schema (applied twice), its
+# security for the public roles, and two full syncs of the real data/cases.json.
+# Needs no secrets and never touches the real Supabase project.
+
+on:
+  push:
+    paths:
+      - 'supabase/**'
+      - 'scripts/db/**'
+      - 'tests/mirror_policy.test.mjs'
+      - '.github/workflows/scheduled_update.yml'
+      - 'tests/test_supabase_mirror.py'
+      - 'tests/supabase_stores.py'
+      - 'sqlite/schema.sql'
+      - 'requirements.txt'
+      - '.github/workflows/supabase_mirror.yml'
+  pull_request:
+    paths:
+      - 'supabase/**'
+      - 'scripts/db/**'
+      - 'tests/mirror_policy.test.mjs'
+      - '.github/workflows/scheduled_update.yml'
+      - 'tests/test_supabase_mirror.py'
+      - 'tests/supabase_stores.py'
+      - 'sqlite/schema.sql'
+      - 'requirements.txt'
+      - '.github/workflows/supabase_mirror.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: mirror_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: pip install -r requirements.txt "psycopg[binary]==3.3.10"
+      - name: Check allowed mirror operations and workflow identity
+        run: node --test tests/mirror_policy.test.mjs
+      - name: Run the mirror tests
+        env:
+          SUPABASE_TEST_DATABASE_URL: postgresql://postgres:postgres@localhost:5432/mirror_test
+        run: python -m unittest discover -s tests -p test_supabase_mirror.py -v

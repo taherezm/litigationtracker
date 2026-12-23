@@ -2,12 +2,21 @@
 
 [schema.sql](schema.sql) creates the seven tables used by the Sidebar build and
 its SQLite full-text index. The scheduled pipeline still writes `data/cases.json`
-and `data/updates.json`. This script creates an empty database. It leaves the
-JSON files and the live site alone.
+and `data/updates.json`. The [Supabase mirror](../supabase/README.md) and the local builder use
+the same row mapping. Both leave the source JSON intact.
 
 ## Create a local database
 
-From the repository root, use SQLite with FTS5 enabled.
+From the repository root, use Python with SQLite FTS5 enabled. The builder
+replaces the local snapshot after a successful import.
+
+```sh
+python -m scripts.db.build_sqlite
+sqlite3 -readonly build/tracker.db 'PRAGMA integrity_check; PRAGMA foreign_key_check;'
+sqlite3 -readonly build/tracker.db 'SELECT count(*) FROM entries;'
+```
+
+To work with an empty database instead, apply only the schema.
 
 ```sh
 sqlite3 -bail tracker.db < sqlite/schema.sql
