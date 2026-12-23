@@ -509,7 +509,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73359710/tanzer-v-adobe-inc/",
     "last_updated": "2026-10-28",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "case_intelligence": {
       "case_theory": "The complaint includes a jury demand.",
       "current_posture": "Discovery",
@@ -687,7 +687,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73352930/kwon-v-anthropic-pbc/",
     "last_updated": "2026-09-24",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Dismissal notice",
@@ -1743,7 +1743,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73061569/beaulier-v-microsoft-corporation/",
     "last_updated": "2026-08-27",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "case_intelligence": {
       "case_theory": "The plaintiff filed a proposed class action.",
       "current_posture": "Dismissal briefing",
@@ -2245,7 +2245,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73145933/ted-entertainment-inc-v-apple-inc/",
     "last_updated": "2026-12-20",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -3258,7 +3258,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73339887/cruz-v-anthropic-pbc/",
     "last_updated": "2026-09-15",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay and scheduling · stay order recorded",
@@ -3446,7 +3446,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73294478/cognella-inc-v-anthropic-pbc/",
     "last_updated": "2026-09-19",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay and scheduling · stay order recorded",
@@ -3565,7 +3565,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73391100/david-vance-gardner-v-runway-ai-inc/",
     "last_updated": "2026-06-06",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Transfer received",
@@ -3735,7 +3735,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73314131/chicken-soup-for-the-soul-llc-v-anthropic-pbc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay proposed",
@@ -3857,7 +3857,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72344359/businessing-llc-v-runway-ai-inc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Consolidation ordered",
@@ -4059,7 +4059,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73328849/poseidon-wave-media-llc-v-suno-inc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Pleading schedule",
@@ -4978,7 +4978,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73284844/carreyrou-v-openai-inc/",
     "last_updated": "2026-10-31",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-23",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay under consideration",
@@ -5423,7 +5423,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73145732/ted-entertainment-inc-v-openai-inc/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Dismissal notice",
@@ -9093,7 +9093,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72502129/amazoncom-services-llc-v-perplexity-ai-inc/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -16174,7 +16174,7 @@
       ]
     },
     "plain_language_summary": "Oct 19, 2026 · The Round Hill plaintiffs filed a dismissal notice naming two Bright Data entities and filed an amended complaint against Suno.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "brief": {
       "label": "Amended complaint",
       "stage": "motion_practice",
@@ -19073,7 +19073,7 @@
       ]
     },
     "plain_language_summary": "Aug 31, 2026 · After Gerencia 360 Music filed its complaint against Suno, the clerk requested a copyright report and the court set an initial case management schedule.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "brief": {
       "label": "Case management",
       "stage": "service_or_initial_admin",
@@ -20849,7 +20849,7 @@
       ]
     },
     "plain_language_summary": "Sep 17, 2026 · The New York court reported the opening of Times Publishing’s copyright action against Microsoft and other defendants to the Register of Copyrights.",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-23",
     "brief": {
       "label": "Copyright filing",
       "stage": "newly_filed",
@@ -22268,7 +22268,7 @@
       ]
     },
     "plain_language_summary": "Nov 3, 2026 · Several organizations and individuals asked to be added as filers of a particular document on the USA Today docket.",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-23",
     "brief": {
       "label": "Additional filers requested",
       "stage": "motion_practice",
@@ -23374,7 +23374,7 @@
       ]
     },
     "plain_language_summary": "Nov 11, 2026 · Reservoir Media filed an amended complaint against Suno, followed by exhibits comparing the pleadings.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-23",
     "brief": {
       "label": "Amended complaint",
       "stage": "motion_practice",
@@ -24079,7 +24079,7 @@
       ]
     },
     "plain_language_summary": "Dec 15, 2026 · “ORDER RE SCHEDULING AND INITIAL PRETRIAL CONFERENCE: This action having been assigned to me for all purposes, it is hereby, ORDERED as follows: 1. Counsel receiving this order shall promptly mail copies hereof…”",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-23",
     "brief": {
       "label": "Case schedule",
       "stage": "motion_practice",
@@ -24961,11 +24961,20 @@
         "summary": "“Order by Judge Rita F. Lin granting 26 Motion for Pro Hac Vice as to David M. Niemierzycki. (ejk, COURT STAFF)”",
         "significance": "minor_update",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "28",
+        "date": "2026-12-21",
+        "raw_text": "WAIVER OF SERVICE Returned Executed filed by Eight Mile Style, LLC, Martin Affliated LLC. Service waived by Suno, Inc. waiver sent on 12/4/2026, answer due 2/2/2027. (Busch, Richard) (Filed on 12/21/2026) (Entered: 12/21/2026)",
+        "summary": "“WAIVER OF SERVICE Returned Executed filed by Eight Mile Style, LLC, Martin Affliated LLC. Service waived by Suno, Inc. waiver sent on 12/4/2026, answer due 2/2/2027. (Busch, Richard)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489989322",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75087642/eight-mile-style-llc-v-suno-inc/",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-23",
     "discovered_date": "2026-11-07",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
@@ -24994,7 +25003,7 @@
       ]
     },
     "plain_language_summary": "Nov 25, 2026 · Judge Lin found the Eight Mile Style action against Suno related to three other cases.",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-23",
     "brief": {
       "label": "Related cases",
       "stage": "motion_practice",
@@ -25009,8 +25018,8 @@
         "21"
       ],
       "date": "2026-11-25",
-      "latest": "2026-12-02",
-      "count": 16,
+      "latest": "2026-12-21",
+      "count": 17,
       "status_ref": null,
       "coverage": "partial"
     }
@@ -25136,7 +25145,7 @@
       ]
     },
     "plain_language_summary": "Nov 10, 2026 · NVentures and NVIDIA sought to quash subpoenas. NVIDIA also requested a protective order as an alternative.",
-    "docket_last_checked": "2026-12-19",
+    "docket_last_checked": "2026-12-23",
     "brief": {
       "label": "Subpoenas challenged",
       "stage": "discovery",
@@ -25156,8 +25165,7 @@
       "count": 8,
       "status_ref": null,
       "coverage": "partial"
-    },
-    "docket_backlog": true
+    }
   },
   {
     "id": "rosen-v-pichai-2",
@@ -26363,7 +26371,7 @@
       ]
     },
     "plain_language_summary": "Dec 9, 2026 · The Southern District of New York received Boone Newsmedia’s case from Mississippi following a conditional transfer order.",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-23",
     "brief": {
       "label": "Transfer received",
       "stage": "motion_practice",
@@ -26623,7 +26631,7 @@
       "status_ref": null,
       "coverage": "partial"
     },
-    "docket_last_checked": "2026-12-19"
+    "docket_last_checked": "2026-12-23"
   },
   {
     "id": "encyclopaedia-britannica-inc-v-anthropic-pbc",
@@ -26770,7 +26778,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-19"
+    "docket_last_checked": "2026-12-23"
   },
   {
     "id": "carlson-llc-v-anthropic-pbc",
@@ -27128,11 +27136,20 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "482705464",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "18",
+        "date": "2026-12-18",
+        "raw_text": "Transcript of Proceedings held on December 16, 2026, before Judge Eumi K. Lee. Court Reporter/Transcriber Velvet Quill Communications, telephone number info@velvetquill.com. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter/Transcriber until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re (59 in 5:26-cv-09217-EKL) Transcript Order,,,,, ) Release of Transcript Restriction set for 3/18/2027. (Bazier, Jaquetta) (Filed on 12/18/2026) (Entered: 12/18/2026)",
+        "summary": "“Transcript of Proceedings held on December 16, 2026, before Judge Eumi K. Lee. Court Reporter/Transcriber Velvet Quill Communications, telephone number info@velvetquill.com. Per General Order No. 59 and…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489662827",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75016087/abg-epe-ip-llc-v-anthropic-pbc/",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-23",
     "discovered_date": "2026-12-16",
     "brief": {
       "label": "Briefing schedule",
@@ -27152,8 +27169,8 @@
         "9"
       ],
       "date": "2026-11-24",
-      "latest": "2026-12-11",
-      "count": 15,
+      "latest": "2026-12-18",
+      "count": 16,
       "status_ref": null,
       "coverage": "partial"
     },
@@ -27196,7 +27213,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-19"
+    "docket_last_checked": "2026-12-23"
   },
   {
     "id": "gilbert-v-anthropic-pbc",
@@ -28225,7 +28242,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-19"
+    "docket_last_checked": "2026-12-23"
   },
   {
     "id": "woulard-v-uncharted-labs-inc",
@@ -29647,7 +29664,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-21"
+    "docket_last_checked": "2026-12-23"
   },
   {
     "id": "s-a-jamendo-v-nvidia-corporation",
@@ -33130,57 +33147,198 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Case record only",
+    "procedural_posture": "Complaint filed",
     "parties": {
       "plaintiff": "Newsweek LLC",
       "defendant": "OpenAI Foundation"
     },
     "judges": [],
     "key_rulings": [],
-    "docket_entries": [],
+    "docket_entries": [
+      {
+        "entry_number": "489659644",
+        "date": "2026-12-18",
+        "raw_text": "CASE OPENING INITIAL ASSIGNMENT NOTICE: The above-entitled action is assigned to Judge Unassigned. .(pc)",
+        "summary": "“CASE OPENING INITIAL ASSIGNMENT NOTICE: The above-entitled action is assigned to Judge Unassigned. .(pc)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489659644",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "489659646",
+        "date": "2026-12-18",
+        "raw_text": "CASE REFERRED to Judge Sidney H. Stein as possibly related to 25md3143. (pc)",
+        "summary": "“CASE REFERRED to Judge Sidney H. Stein as possibly related to 25md3143. (pc)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489659646",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "489659645",
+        "date": "2026-12-18",
+        "raw_text": "Case Designated ECF. (pc)",
+        "summary": "“Case Designated ECF. (pc)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489659645",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "10",
+        "date": "2026-12-18",
+        "raw_text": "AO 121 FORM COPYRIGHT - CASE OPENING - SUBMITTED. In compliance with the provisions of 17 U.S.C. 508, the Register of Copyrights is hereby advised that a court action has been filed on the following copyright(s) in the U.S. District Court Southern District of New York. Form e-mailed to Register of Copyrights..(pc) (Entered: 12/18/2026)",
+        "summary": "“AO 121 FORM COPYRIGHT - CASE OPENING - SUBMITTED. In compliance with the provisions of 17 U.S.C. 508, the Register of Copyrights is hereby advised that a court action has been filed on the following…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489659648",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "9",
+        "date": "2026-12-18",
+        "raw_text": "ELECTRONIC SUMMONS ISSUED as to OAI Corporation, OAI International, Inc., OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLC..(pc) (Entered: 12/18/2026)",
+        "summary": "“ELECTRONIC SUMMONS ISSUED as to OAI Corporation, OAI International, Inc., OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489659647",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "8",
+        "date": "2026-12-17",
+        "raw_text": "NOTICE OF APPEARANCE by Benjamin Foster Jackson on behalf of NW Media Holdings Corp., Newsweek LLC, Newsweek Magazine LLC, Newsweek Publishing LLC..(Jackson, Benjamin) (Entered: 12/17/2026)",
+        "summary": "“NOTICE OF APPEARANCE by Benjamin Foster Jackson on behalf of NW Media Holdings Corp., Newsweek LLC, Newsweek Magazine LLC, Newsweek Publishing LLC..(Jackson, Benjamin)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489478035",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "7",
+        "date": "2026-12-17",
+        "raw_text": "REQUEST FOR ISSUANCE OF SUMMONS as to OpenAI Foundation, OpenAI Group PBC, OpenAI GP, LLC, OAI Corporation, OpenAI Global, LLC, OpenAI OpCo, LLC, OAI International, Inc., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, and OpenAI Startup Fund Management LLC, re: 1 Complaint,. Document filed by NW Media Holdings Corp., Newsweek LLC, Newsweek Magazine LLC, Newsweek Publishing LLC..(Eisenkraft, Michael) (Entered: 12/17/2026)",
+        "summary": "“REQUEST FOR ISSUANCE OF SUMMONS as to OpenAI Foundation, OpenAI Group PBC, OpenAI GP, LLC, OAI Corporation, OpenAI Global, LLC, OpenAI OpCo, LLC, OAI International, Inc., OpenAI Startup Fund GP I LLC, OpenAI…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489478045",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "6",
+        "date": "2026-12-17",
+        "raw_text": "RULE 7.1 CORPORATE DISCLOSURE STATEMENT. Identifying Corporate Parent NW Media Holdings Corp. for Newsweek LLC, Newsweek Magazine LLC, Newsweek Publishing LLC. Document filed by NW Media Holdings Corp., Newsweek LLC, Newsweek Magazine LLC, Newsweek Publishing LLC..(Eisenkraft, Michael) (Entered: 12/17/2026)",
+        "summary": "“RULE 7.1 CORPORATE DISCLOSURE STATEMENT. Identifying Corporate Parent NW Media Holdings Corp. for Newsweek LLC, Newsweek Magazine LLC, Newsweek Publishing LLC. Document filed by NW Media Holdings Corp.,…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489478054",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "5",
+        "date": "2026-12-17",
+        "raw_text": "NOTICE OF APPEARANCE by Michael Benjamin Eisenkraft on behalf of NW Media Holdings Corp., Newsweek LLC, Newsweek Magazine LLC, Newsweek Publishing LLC..(Eisenkraft, Michael) (Entered: 12/17/2026)",
+        "summary": "“NOTICE OF APPEARANCE by Michael Benjamin Eisenkraft on behalf of NW Media Holdings Corp., Newsweek LLC, Newsweek Magazine LLC, Newsweek Publishing LLC..(Eisenkraft, Michael)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489478061",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "4",
+        "date": "2026-12-17",
+        "raw_text": "STATEMENT OF RELATEDNESS re: that this action be filed as related to 25-md-3143. Document filed by NW Media Holdings Corp., Newsweek LLC, Newsweek Magazine LLC, Newsweek Publishing LLC..(Eisenkraft, Michael) (Entered: 12/17/2026)",
+        "summary": "“STATEMENT OF RELATEDNESS re: that this action be filed as related to 25-md-3143. Document filed by NW Media Holdings Corp., Newsweek LLC, Newsweek Magazine LLC, Newsweek Publishing LLC..(Eisenkraft, Michael)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489474583",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "3",
+        "date": "2026-12-17",
+        "raw_text": "AO 121 FORM COPYRIGHT - NOTICE OF SUBMISSION BY ATTORNEY. AO 121 Form Copyright for case opening submitted to court for review..(Eisenkraft, Michael) (Entered: 12/17/2026)",
+        "summary": "“AO 121 FORM COPYRIGHT - NOTICE OF SUBMISSION BY ATTORNEY. AO 121 Form Copyright for case opening submitted to court for review..(Eisenkraft, Michael)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489474582",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "2",
+        "date": "2026-12-17",
+        "raw_text": "CIVIL COVER SHEET filed..(Eisenkraft, Michael) (Entered: 12/17/2026)",
+        "summary": "“CIVIL COVER SHEET filed..(Eisenkraft, Michael)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489474581",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-12-17",
+        "raw_text": "COMPLAINT against OAI Corporation, OAI International, Inc., OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLC. (Filing Fee $ 411.00, Receipt Number ANYSDC-33947016)Document filed by Newsweek LLC, Newsweek Publishing LLC, NW Media Holdings Corp., Newsweek Magazine LLC. (Attachments: # 1 Exhibit A - Newsweek Copyright Registrations).(Eisenkraft, Michael) (Entered: 12/17/2026)",
+        "summary": "Newsweek LLC and related plaintiffs filed a complaint against OpenAI Foundation and multiple associated OpenAI entities.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489474580",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against OAI Corporation, OAI International, Inc., OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLC."
+          }
+        ]
+      }
+    ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75533672/newsweek-llc-v-openai-foundation/",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-23",
     "discovered_date": "2026-12-17",
     "brief": {
-      "stage": "unknown",
-      "label": "Case record only",
-      "method": "metadata",
-      "issue": "",
-      "development": "Newsweek LLC v. OpenAI Foundation · December 17, 2026. Only the case record is available.",
-      "effect": "The caption and filing information identify the case.",
-      "limit": "The complaint and later filings are needed to assess the allegations and posture.",
-      "refs": [],
-      "focus": null,
-      "date": null,
-      "latest": null,
-      "count": 0,
-      "coverage": "limited",
+      "label": "Complaint filed",
+      "stage": "newly_filed",
+      "method": "claude",
+      "issue": "The docket includes a copyright filing report.",
+      "issue_refs": [
+        "3"
+      ],
+      "development": "Newsweek LLC and related plaintiffs filed a complaint against OpenAI Foundation and multiple associated OpenAI entities.",
+      "effect": "The complaint states the plaintiff’s allegations.",
+      "limit": "The docket description does not establish what conduct occurred or whether the claims have merit.",
+      "focus": "1",
+      "refs": [
+        "1"
+      ],
+      "date": "2026-12-17",
+      "latest": "2026-12-18",
+      "count": 13,
       "status_ref": null,
-      "issue_refs": []
+      "coverage": "partial"
     },
-    "plain_language_summary": "Newsweek LLC v. OpenAI Foundation · December 17, 2026. Only the case record is available.",
+    "plain_language_summary": "Dec 17, 2026 · Newsweek LLC and related plaintiffs filed a complaint against OpenAI Foundation and multiple associated OpenAI entities.",
     "case_intelligence": {
-      "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Case record only",
-      "why_it_matters": "The caption and filing information identify the case.",
-      "latest_change": "Newsweek LLC v. OpenAI Foundation · December 17, 2026. Only the case record is available.",
-      "latest_meaningful_event": "Newsweek LLC v. OpenAI Foundation · December 17, 2026. Only the case record is available.",
-      "latest_meaningful_event_date": null,
+      "case_theory": "The docket includes a copyright filing report.",
+      "current_posture": "Complaint filed",
+      "why_it_matters": "The complaint states the plaintiff’s allegations.",
+      "latest_change": "Newsweek LLC and related plaintiffs filed a complaint against OpenAI Foundation and multiple associated OpenAI entities.",
+      "latest_meaningful_event": "Newsweek LLC and related plaintiffs filed a complaint against OpenAI Foundation and multiple associated OpenAI entities.",
+      "latest_meaningful_event_date": "2026-12-17",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "unknown",
+      "procedural_stage": "newly_filed",
       "pending_motion_or_next_event": null,
       "related_cases": [],
-      "confidence_level": "low",
+      "confidence_level": "medium",
       "missing_information": [
-        "The complaint and later filings are needed to assess the allegations and posture."
+        "The docket description does not establish what conduct occurred or whether the claims have merit."
       ],
-      "source_references": []
-    }
+      "source_references": [
+        {
+          "entry_number": "1",
+          "date": "2026-12-17"
+        },
+        {
+          "entry_number": "3",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "docket_last_checked": "2026-12-23"
   },
   {
     "id": "music-sales-corporation-d-b-a-wise-music-v-suno-inc",
