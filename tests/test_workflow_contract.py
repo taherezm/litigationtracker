@@ -79,8 +79,9 @@ class WorkflowContractTests(unittest.TestCase):
         self.assertNotIn("10 / 100 / 250", self.workflow)
 
     def test_readme_badge_tracks_the_latest_main_pipeline_run(self) -> None:
-        self.assertIn("badge.svg?branch=main)", self.readme)
-        self.assertIn("query=branch%3Amain)", self.readme)
+        workflow = "https://github.com/taherezm/sidebar/actions/workflows/scheduled_update.yml"
+        self.assertIn(f"{workflow}/badge.svg?branch=main)", self.readme)
+        self.assertIn(f"{workflow}?query=branch%3Amain)", self.readme)
         self.assertNotIn("badge.svg?branch=main&event=schedule", self.readme)
 
 

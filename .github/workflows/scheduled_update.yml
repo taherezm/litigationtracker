@@ -18,7 +18,7 @@ on:
           - mirror
 
 concurrency:
-  group: litigation-tracker-update
+  group: sidebar-update
   queue: max
 
 permissions:

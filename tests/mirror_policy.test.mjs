@@ -4,9 +4,9 @@ import { allows, canSync } from "../supabase/functions/mirror-sync/policy.mjs";
 
 test("only the main publication workflow can write", () => {
   const claims = {
-    repository: "taherezm/litigationtracker", repository_id: "1250837555",
+    repository: "taherezm/sidebar", repository_id: "1250837555",
     repository_owner_id: "268070065", ref: "refs/heads/main", event_name: "schedule",
-    workflow_ref: "taherezm/litigationtracker/.github/workflows/scheduled_update.yml@refs/heads/main",
+    workflow_ref: "taherezm/sidebar/.github/workflows/scheduled_update.yml@refs/heads/main",
   };
   assert.ok(canSync(claims));
   assert.ok(canSync({ ...claims, event_name: "workflow_dispatch" }));

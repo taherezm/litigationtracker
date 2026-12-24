@@ -1,6 +1,6 @@
 # Sidebar
 
-[![Production Pipeline](https://github.com/taherezm/litigationtracker/actions/workflows/scheduled_update.yml/badge.svg?branch=main)](https://github.com/taherezm/litigationtracker/actions/workflows/scheduled_update.yml?query=branch%3Amain)
+[![Production Pipeline](https://github.com/taherezm/sidebar/actions/workflows/scheduled_update.yml/badge.svg?branch=main)](https://github.com/taherezm/sidebar/actions/workflows/scheduled_update.yml?query=branch%3Amain)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
 
@@ -10,7 +10,7 @@ Sidebar tracks U.S. federal cases involving artificial intelligence and intellec
 
 ## Glance
 
-- Source repository: `taherezm/litigationtracker`
+- Source repository: `taherezm/sidebar`
 - Public site repository: `taherezm/undergradtechlaw`
 - Public data path: `tools/sidebar/cases.json` and `tools/sidebar/updates.json`
 - Docket checks are scheduled at 01:17 and 13:17 UTC. Discovery runs at 18:47 UTC each day.
@@ -26,7 +26,7 @@ Daily docket polling and discovery run in separate rolling-hour quota windows. P
 
 ### Verified Production Snapshot — July 22, 2026
 
-- The bounded discovery runner shipped in [PR #5](https://github.com/taherezm/litigationtracker/pull/5). Its [production verification run](https://github.com/taherezm/litigationtracker/actions/runs/29892410696) completed four automatic passes, reached the current UTC date, published both repositories, and passed the strict discovery-freshness gate.
+- The bounded discovery runner shipped in [PR #5](https://github.com/taherezm/sidebar/pull/5). Its [production verification run](https://github.com/taherezm/sidebar/actions/runs/29892410696) completed four automatic passes, reached the current UTC date, published both repositories, and passed the strict discovery-freshness gate.
 - Canonical and live data contain 44 tracked cases and 764 activity records. Discovery is complete through July 22 across all 36 queries; the latest qualifying docket activity is dated July 20.
 - Forty-three existing dockets were checked through July 21. The case discovered on July 22 is eligible for its first poll in the next regular docket phase, scheduled for `13:17 UTC`; that normal handoff is distinct from discovery freshness.
 - The live `cases.json` and `updates.json` matched the canonical repository byte-for-byte at verification, and the public tracker returned HTTP 200 with the current activity renderer.

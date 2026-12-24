@@ -1,6 +1,6 @@
 // This function only trusts signed tokens for this workflow on this repository.
 export function canSync(claims) {
-  const repo = "taherezm/litigationtracker";
+  const repo = "taherezm/sidebar";
   return claims.repository === repo &&
     claims.repository_id === "1250837555" &&
     claims.repository_owner_id === "268070065" &&
