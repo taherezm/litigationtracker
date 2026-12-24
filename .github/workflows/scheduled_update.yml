@@ -111,20 +111,18 @@ jobs:
           path: iptl-iu-site
 
       - name: Validate site tracker renderer
-        run: python scripts/validate_site_renderer.py iptl-iu-site/tools/litigation-tracker/index.html
+        run: python scripts/validate_site_renderer.py iptl-iu-site/tools/sidebar/index.html
 
       - name: Copy data files to site repo
         run: |
-          mkdir -p iptl-iu-site/tools/litigation-tracker
-          cp data/cases.json iptl-iu-site/tools/litigation-tracker/cases.json
-          cp data/updates.json iptl-iu-site/tools/litigation-tracker/updates.json
+          cp data/cases.json data/updates.json iptl-iu-site/tools/sidebar/
 
       - name: Push data to site repo
         working-directory: iptl-iu-site
         run: |
           git config user.name "Sidebar Bot"
           git config user.email "bot@iuiptechlaw.org"
-          git add tools/litigation-tracker/cases.json tools/litigation-tracker/updates.json
+          git add tools/sidebar/cases.json tools/sidebar/updates.json
           if git diff --staged --quiet; then
             git pull --ff-only origin main
           else

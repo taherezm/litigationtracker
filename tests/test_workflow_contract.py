@@ -52,6 +52,12 @@ class WorkflowContractTests(unittest.TestCase):
         health_at = self.workflow.index("python scripts/validate_tracker_data.py --enforce-pipeline-freshness")
         self.assertLess(publish_at, health_at)
 
+    def test_publisher_targets_the_sidebar_renderer_and_feeds(self) -> None:
+        self.assertIn("validate_site_renderer.py iptl-iu-site/tools/sidebar/index.html", self.workflow)
+        self.assertIn("cp data/cases.json data/updates.json iptl-iu-site/tools/sidebar/", self.workflow)
+        self.assertIn("git add tools/sidebar/cases.json tools/sidebar/updates.json", self.workflow)
+        self.assertNotIn("tools/litigation-tracker/", self.workflow)
+
     def test_database_follows_published_snapshot_in_a_separate_job(self) -> None:
         update, mirror = self.workflow.split("\n  mirror:\n")
         self.assertLess(update.index("Push data to site repo"), update.index("id: published"))

@@ -6,13 +6,13 @@
 
 Sidebar tracks U.S. federal cases involving artificial intelligence and intellectual property for Undergraduate Technology Law at IU. It monitors CourtListener for new filings, summarizes docket entries, publishes JSON to the website and keeps a PostgreSQL mirror in sync.
 
-[Open Sidebar](https://www.undergradtechlaw.org/tools/litigation-tracker/).
+[Open Sidebar](https://www.undergradtechlaw.org/tools/sidebar/).
 
 ## Glance
 
 - Source repository: `taherezm/litigationtracker`
 - Public site repository: `taherezm/undergradtechlaw`
-- Public data path: `tools/litigation-tracker/cases.json` and `tools/litigation-tracker/updates.json`
+- Public data path: `tools/sidebar/cases.json` and `tools/sidebar/updates.json`
 - Docket checks are scheduled at 01:17 and 13:17 UTC. Discovery runs at 18:47 UTC each day.
 - Each scheduled run validates and publishes JSON, checks discovery freshness and mirrors the published snapshot to Supabase.
 - Cost controls: discovery classifies at most 5 candidates per pass and automatically runs up to 20 passes or 45 minutes per job; docket summaries are capped at 100 new entries per pass, with up to 2 passes per job
@@ -20,7 +20,7 @@ Sidebar tracks U.S. federal cases involving artificial intelligence and intellec
 
 ## Current Public Version
 
-The public tracker is the static UI in `taherezm/undergradtechlaw` at `tools/litigation-tracker/`. This repository owns the canonical data and automation; each workflow run that reaches publication copies `data/cases.json` and `data/updates.json` into the site repo. Publication precedes the strict discovery-freshness check, so a run can publish valid progress and still end red when an incomplete discovery sweep has aged beyond its grace window. The browser page renders case counts, court counts, significant-ruling totals, and `Latest Activity` from the newest qualifying case activity. Per-case docket checkpoints remain in the canonical data for resumable polling but are not shown as a public statistic.
+The public tracker is the static UI in `taherezm/undergradtechlaw` at `tools/sidebar/`. This repository owns the canonical data and automation; each workflow run that reaches publication copies `data/cases.json` and `data/updates.json` into the site repo. Publication precedes the strict discovery-freshness check, so a run can publish valid progress and still end red when an incomplete discovery sweep has aged beyond its grace window. The browser page renders case counts, court counts, significant-ruling totals, and `Latest Activity` from the newest qualifying case activity. Per-case docket checkpoints remain in the canonical data for resumable polling but are not shown as a public statistic.
 
 Daily docket polling and discovery run in separate rolling-hour quota windows. Per-case checkpoints, a discovery cursor that preserves query/page progress, durable pending classifier candidates, and a persisted request ledger let interrupted or budget-limited work continue without restarting a sweep. A successful run does not guarantee a visible activity change: new cards or entries appear only when qualifying cases or docket activity are found.
 
@@ -42,7 +42,7 @@ This repository is the data and automation layer. It does not render the public 
 - `data/last_run.json`: scheduler and rate-limit state, resumable discovery cursor, durable pending candidates, counters, and rejected identity cache.
 - `data/cl_request_log.json`: CourtListener request timestamps retained for roughly 24 hours so later passes and jobs share the same rolling-window budget.
 
-The static site repository (`taherezm/undergradtechlaw`) owns the browser UI. The GitHub Actions workflow in this repository checks that repository out into a local `iptl-iu-site/` directory, pushes updated `cases.json` and `updates.json` into `tools/litigation-tracker/`, and lets GitHub Pages serve them as static assets. The public tracker page fetches those JSON files client-side.
+The static site repository (`taherezm/undergradtechlaw`) owns the browser UI. The GitHub Actions workflow in this repository checks that repository out into a local `iptl-iu-site/` directory, pushes updated `cases.json` and `updates.json` into `tools/sidebar/`, and lets GitHub Pages serve them as static assets. The public tracker page fetches those JSON files client-side.
 
 ## Code Guide
 
@@ -256,7 +256,7 @@ python scripts/validate_tracker_data.py
 python -m unittest discover -s tests
 ```
 
-The site renderer lives in `taherezm/undergradtechlaw` under `tools/litigation-tracker/index.html`. Coordinate both repositories at release. The pipeline validates the renderer before it copies the JSON data. If daily updates have moved ahead, keep the newer canonical data, rerun the local regeneration and copy that result to the site. Keep the current quota ledger and cursor files.
+The site renderer lives in `taherezm/undergradtechlaw` under `tools/sidebar/index.html`. Coordinate both repositories at release. The pipeline validates the renderer before it copies the JSON data. If daily updates have moved ahead, keep the newer canonical data, rerun the local regeneration and copy that result to the site. Keep the current quota ledger and cursor files.
 
 ## Scheduler State
 
@@ -329,7 +329,7 @@ The job runs on Ubuntu with Python 3.11:
 6. Commit any changed files in `data/` back to this repository.
 7. Check out `taherezm/undergradtechlaw` using `IPTL_SITE_TOKEN`.
 8. Validate the site tracker renderer contract, including the two distinct status-date labels.
-9. Copy `data/cases.json` and `data/updates.json` into `iptl-iu-site/tools/litigation-tracker/`.
+9. Copy `data/cases.json` and `data/updates.json` into `iptl-iu-site/tools/sidebar/`.
 10. Commit and push changed tracker data to the site repository.
 11. Enforce the two-day discovery-coverage and incomplete-cycle health window after publication.
 12. A separate job [mirrors the published commit to Supabase](supabase/README.md) and compares all seven tables with the expected rows. It also runs if publication succeeded but the freshness gate failed.
@@ -555,7 +555,7 @@ For production-equivalent ordering, run `scripts/run_docket_update_passes.py` be
 Validate the site renderer contract against a local checkout of the site repository:
 
 ```bash
-python scripts/validate_site_renderer.py /path/to/undergradtechlaw/tools/litigation-tracker/index.html
+python scripts/validate_site_renderer.py /path/to/undergradtechlaw/tools/sidebar/index.html
 ```
 
 Use `scripts/regenerate_case_summaries.py` only for an intentional maintenance/backfill pass over existing data; it is not part of the scheduled workflow. On environments where the interpreter is named `python3`, substitute `python3` in the commands above.

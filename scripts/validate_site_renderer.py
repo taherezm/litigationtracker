@@ -52,7 +52,7 @@ def validation_errors(html: str) -> list[str]:
 
 def main() -> int:
     if len(sys.argv) != 2:
-        print("Usage: validate_site_renderer.py path/to/tools/litigation-tracker/index.html", file=sys.stderr)
+        print("Usage: validate_site_renderer.py path/to/tools/sidebar/index.html", file=sys.stderr)
         return 2
 
     template_path = Path(sys.argv[1])
