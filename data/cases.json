@@ -3014,7 +3014,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72505713/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/",
     "last_updated": "2026-12-21",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-24",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Motion moot",
@@ -7644,7 +7644,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72505829/bmg-rights-management-us-llc-v-anthropic-pbc/",
     "last_updated": "2026-12-18",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-24",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -10793,7 +10793,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72495765/doe-1-v-xai-corp/",
     "last_updated": "2026-12-17",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Two motions denied",
@@ -11026,7 +11026,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73488419/apress-media-llc-v-welib/",
     "last_updated": "2026-11-10",
     "discovered_date": "2026-06-16",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Default judgment",
@@ -11434,7 +11434,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73494355/shakespeare-v-anthropic-pbc/",
     "last_updated": "2026-12-03",
     "discovered_date": "2026-06-21",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-24",
     "case_intelligence": {
       "case_theory": "The complaint lists an exhibit of allegedly infringed works. The immediate dispute is whether discovery should wait.",
       "current_posture": "Discovery pause requested",
@@ -12142,7 +12142,7 @@
       ]
     },
     "plain_language_summary": "Aug 13, 2026 · Jamendo filed a voluntary dismissal notice in its action against Suno.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Dismissal notice",
       "stage": "motion_practice",
@@ -12801,7 +12801,7 @@
       ]
     },
     "plain_language_summary": "Dec 8, 2026 · After Abnormal AI answered Anthropic’s trademark and unfair competition complaint, Judge Kim scheduled a settlement conference for January 21, 2027.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Conference scheduled",
       "stage": "motion_practice",
@@ -13333,7 +13333,7 @@
       ]
     },
     "plain_language_summary": "Nov 23, 2026 · Judge Preska entered an order governing confidential material in Hachette’s case against Google after extending the briefing schedule.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Protective order",
       "stage": "discovery",
@@ -13699,7 +13699,7 @@
       ]
     },
     "plain_language_summary": "Nov 30, 2026 · The court reassigned Sony Music’s copyright case against Uncharted Labs, which does business as Udio.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Reassignment",
       "stage": "service_or_initial_admin",
@@ -14504,7 +14504,7 @@
       ]
     },
     "plain_language_summary": "Nov 13, 2026 · In Berliner’s stockholder derivative action, the court called for responses to a request by Kamille Rodney and the Treppel Family Trust to intervene and pause the case.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Intervention requested",
       "stage": "motion_practice",
@@ -15902,7 +15902,7 @@
       ]
     },
     "plain_language_summary": "Oct 19, 2026 · Round Hill’s complaint alleges copyright infringement, circumvention of protection measures and changes to copyright management information. The parties proposed a timetable for amendment and dismissal briefing.",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Proposed schedule",
       "stage": "motion_practice",
@@ -17171,7 +17171,7 @@
       ]
     },
     "plain_language_summary": "Aug 19, 2026 · The pretrial order lists February 18, 2027 for discovery and March 25, 2027 for motions that could resolve claims in FALI Rehab’s case.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Pretrial schedule",
       "stage": "discovery",
@@ -17872,7 +17872,7 @@
       ]
     },
     "plain_language_summary": "Nov 16, 2026 · Judge Fitzgerald denied Luma AI’s dismissal motion as moot after the plaintiffs filed a first amended complaint.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Motion moot",
       "stage": "motion_to_dismiss",
@@ -17981,7 +17981,7 @@
       ]
     },
     "plain_language_summary": "Aug 24, 2026 · Wyoming Technology Licensing requested a jury in its case against FCA US and filed a notice of patent litigation with the patent office.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Patent action",
       "stage": "newly_filed",
@@ -18086,7 +18086,7 @@
       ]
     },
     "plain_language_summary": "Aug 24, 2026 · Wyoming Technology Licensing requested a jury in its case against Hyundai Motor America and filed a notice of patent litigation with the patent office.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Patent action",
       "stage": "newly_filed",
@@ -18223,7 +18223,7 @@
       ]
     },
     "plain_language_summary": "Aug 25, 2026 · The clerk issued a summons to Kialo in Convergence’s patent infringement action.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -18334,7 +18334,7 @@
       ]
     },
     "plain_language_summary": "Aug 26, 2026 · Outleads filed a patent infringement complaint and a proposed summons for Salesforce.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Patent complaint",
       "stage": "service_or_initial_admin",
@@ -18854,7 +18854,7 @@
       ]
     },
     "plain_language_summary": "Dec 16, 2026 · The court held an initial case management conference and directed the parties to file a joint statement regarding the use of a special master, with a further case management conference scheduled.",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Case schedule",
       "stage": "motion_practice",
@@ -19331,7 +19331,7 @@
       ]
     },
     "plain_language_summary": "Dec 8, 2026 · After Lowery amended the complaint, Judge Kelley denied Suno’s first dismissal motion. Suno then filed a new motion challenging the amended complaint.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Renewed dismissal motion",
       "stage": "motion_to_dismiss",
@@ -21720,7 +21720,7 @@
       ]
     },
     "plain_language_summary": "Sep 29, 2026 · PulseLink attached five patent exhibits and five claim charts to its complaint against NVIDIA. It requested a jury, and the clerk issued a summons.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Patent complaint",
       "stage": "service_or_initial_admin",
@@ -23587,7 +23587,7 @@
       ]
     },
     "plain_language_summary": "Nov 3, 2026 · Anthropic gave notice of a request to consider whether Reservoir Media’s copyright action should be related to other cases.",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Related cases requested",
       "stage": "motion_practice",
@@ -24579,7 +24579,7 @@
       "source_references": []
     },
     "plain_language_summary": "Cognella, Inc. v. SpaceX Super Intelligence Corp. · November 4, 2026. Only the case record is available.",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "stage": "unknown",
       "label": "Case record only",
@@ -24660,7 +24660,7 @@
       ]
     },
     "plain_language_summary": "Dec 16, 2026 · “CLERK'S NOTICE RESETTING INITIAL CASE MANAGEMENT CONFERENCE. Initial Case Management Conference previously set for 2/18/2027 is RESET for 2/16/2027 at 02:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case…”",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Docket administration",
       "stage": "service_or_initial_admin",
@@ -24790,7 +24790,7 @@
       ]
     },
     "plain_language_summary": "Nov 17, 2026 · The Cambronne plaintiffs filed executed waivers of service in their copyright case against SpaceX Super Intelligence entities. The complaint lists an exhibit of the plaintiffs’ works.",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Service waived",
       "stage": "service_or_initial_admin",
@@ -25847,7 +25847,7 @@
       ]
     },
     "plain_language_summary": "Nov 17, 2026 · LeBron James and LBJ Trademarks filed a complaint against PlayVision, Anish Gupta and Marc Zoghby.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Complaint filed",
       "stage": "newly_filed",
@@ -26496,7 +26496,7 @@
       ]
     },
     "plain_language_summary": "Dec 10, 2026 · King filed a class action complaint against Snowflake.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-24",
     "brief": {
       "label": "Proposed class action",
       "stage": "newly_filed",
@@ -32269,7 +32269,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-21"
+    "docket_last_checked": "2026-12-24"
   },
   {
     "id": "ted-entertainment-inc-v-amazon-com-inc",
@@ -33132,7 +33132,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-21"
+    "docket_last_checked": "2026-12-24"
   },
   {
     "id": "newsweek-llc-v-openai-foundation",

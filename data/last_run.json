@@ -523,6 +523,6 @@
   "discovery_passes_run": 2,
   "max_discovery_passes_per_job": 20,
   "discovery_job_stop_reason": "complete",
-  "docket_rotation_remaining": 129,
-  "dockets_checked": 0
+  "docket_rotation_remaining": 102,
+  "dockets_checked": 28
 }
