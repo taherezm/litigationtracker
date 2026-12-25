@@ -1,5 +1,15 @@
 [
   {
+    "case_id": "winspear-v-spacex-super-intelligence-corp",
+    "case_name": "Winspear v. SpaceX Super Intelligence Corp.",
+    "entry_date": "2026-12-22",
+    "summary": "Jacqueline Winspear and numerous co-plaintiffs filed a complaint against SpaceX Super Intelligence Corp., SpaceX Super Intelligence Holdings LLC, and SpaceX Super Intelligence LLC.",
+    "significance": "minor_update",
+    "entry_number": "1",
+    "logged_at": "2026-12-25T07:39:45Z",
+    "summary_method": "claude"
+  },
+  {
     "case_id": "newsweek-llc-v-openai-foundation",
     "case_name": "Newsweek LLC v. OpenAI Foundation",
     "entry_date": "2026-12-18",

@@ -1119,7 +1119,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73034151/beaulier-v-roblox-corporation/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-25",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -1425,7 +1425,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73043521/beaulier-v-nvidia-corporation/",
     "last_updated": "2026-09-02",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-25",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Two separate motions",
@@ -4512,7 +4512,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73294740/elsevier-inc-v-meta-platforms-inc/",
     "last_updated": "2026-09-27",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-25",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Transfer ordered",
@@ -5068,7 +5068,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73384790/hobbs-v-meta-platforms-inc/",
     "last_updated": "2026-06-11",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-25",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Complaint filed",
@@ -5513,7 +5513,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73243293/seiu-pension-plan-master-trust-v-adobe-inc/",
     "last_updated": "2026-11-07",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-25",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Related-case referral",
@@ -6427,7 +6427,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73399431/tesseract-systems-llc-v-soundhound-inc/",
     "last_updated": "2026-06-06",
     "discovered_date": "2026-06-01",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-25",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Patent complaint",
@@ -6562,7 +6562,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72392052/poulin-holdings-llc-v-databricks-inc/",
     "last_updated": "2026-06-11",
     "discovered_date": "2026-06-01",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-25",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Patent complaint",
@@ -6716,7 +6716,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72377338/kogon-v-google-llc/",
     "last_updated": "2026-07-29",
     "discovered_date": "2026-06-01",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-25",
     "case_intelligence": {
       "case_theory": "Google challenged the complaint. The plaintiffs opposed dismissal and asked to file another response.",
       "current_posture": "Dismissal briefing",
@@ -7031,7 +7031,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73166286/valtrus-innovations-limited-v-lumen-technologies-inc/",
     "last_updated": "2026-06-11",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-25",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Complaint filed",
@@ -9355,7 +9355,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73402641/cable-news-network-inc-v-perplexity-ai-inc/",
     "last_updated": "2026-10-01",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-25",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Partial dismissal requested",
@@ -9508,7 +9508,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73231690/true-footage-inc-v-automax-ai-inc/",
     "last_updated": "2026-12-06",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-25",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Order entered",
@@ -9838,7 +9838,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72518947/xai-llc-v-bonta/",
     "last_updated": "2026-11-19",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-25",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Appellate briefing",
@@ -10871,7 +10871,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73237887/semantic-engines-llc-v-microsoft-corporation/",
     "last_updated": "2026-06-06",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-21",
+    "docket_last_checked": "2026-12-25",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Case record only",
@@ -15902,7 +15902,7 @@
       ]
     },
     "plain_language_summary": "Oct 19, 2026 · Round Hill’s complaint alleges copyright infringement, circumvention of protection measures and changes to copyright management information. The parties proposed a timetable for amendment and dismissal briefing.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-25",
     "brief": {
       "label": "Proposed schedule",
       "stage": "motion_practice",
@@ -18854,7 +18854,7 @@
       ]
     },
     "plain_language_summary": "Dec 16, 2026 · The court held an initial case management conference and directed the parties to file a joint statement regarding the use of a special master, with a further case management conference scheduled.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-25",
     "brief": {
       "label": "Case schedule",
       "stage": "motion_practice",
@@ -23587,7 +23587,7 @@
       ]
     },
     "plain_language_summary": "Nov 3, 2026 · Anthropic gave notice of a request to consider whether Reservoir Media’s copyright action should be related to other cases.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-25",
     "brief": {
       "label": "Related cases requested",
       "stage": "motion_practice",
@@ -24579,7 +24579,7 @@
       "source_references": []
     },
     "plain_language_summary": "Cognella, Inc. v. SpaceX Super Intelligence Corp. · November 4, 2026. Only the case record is available.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-25",
     "brief": {
       "stage": "unknown",
       "label": "Case record only",
@@ -24660,7 +24660,7 @@
       ]
     },
     "plain_language_summary": "Dec 16, 2026 · “CLERK'S NOTICE RESETTING INITIAL CASE MANAGEMENT CONFERENCE. Initial Case Management Conference previously set for 2/18/2027 is RESET for 2/16/2027 at 02:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case…”",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-25",
     "brief": {
       "label": "Docket administration",
       "stage": "service_or_initial_admin",
@@ -26126,7 +26126,7 @@
       ]
     },
     "plain_language_summary": "Dec 3, 2026 · XSELL Technologies sued Cresta Intelligence for patent infringement and demanded a jury. The court’s report identifies patent 10,586,237.",
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-25",
     "brief": {
       "label": "Patent complaint",
       "stage": "newly_filed",
@@ -26496,7 +26496,7 @@
       ]
     },
     "plain_language_summary": "Dec 10, 2026 · King filed a class action complaint against Snowflake.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-25",
     "brief": {
       "label": "Proposed class action",
       "stage": "newly_filed",
@@ -26631,7 +26631,7 @@
       "status_ref": null,
       "coverage": "partial"
     },
-    "docket_last_checked": "2026-12-24"
+    "docket_last_checked": "2026-12-25"
   },
   {
     "id": "encyclopaedia-britannica-inc-v-anthropic-pbc",
@@ -27213,7 +27213,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-24"
+    "docket_last_checked": "2026-12-25"
   },
   {
     "id": "gilbert-v-anthropic-pbc",
@@ -27871,7 +27871,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-20"
+    "docket_last_checked": "2026-12-25"
   },
   {
     "id": "elvis-presley-enterprises-llc-v-suno-inc",
@@ -28934,7 +28934,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-20"
+    "docket_last_checked": "2026-12-25"
   },
   {
     "id": "bishop-v-uncharted-labs-inc",
@@ -29031,7 +29031,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-20"
+    "docket_last_checked": "2026-12-25"
   },
   {
     "id": "emmerich-newspapers-inc-v-microsoft-corporation",
@@ -29263,7 +29263,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-20",
+    "docket_last_checked": "2026-12-25",
     "case_transfer": {
       "to_docket_id": "75500386",
       "order_entry": "18",
@@ -30191,7 +30191,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-20"
+    "docket_last_checked": "2026-12-25"
   },
   {
     "id": "cognella-inc-v-meta-platforms-inc",
@@ -33546,56 +33546,80 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Case record only",
+    "procedural_posture": "Complaint filed",
     "parties": {
       "plaintiff": "Winspear",
       "defendant": "SpaceX Super Intelligence Corp."
     },
     "judges": [],
     "key_rulings": [],
-    "docket_entries": [],
+    "docket_entries": [
+      {
+        "entry_number": "1",
+        "date": "2026-12-22",
+        "raw_text": "COMPLAINT against SpaceX Super Intelligence Corp., SpaceX Super Intelligence Holdings LLC, SpaceX Super Intelligence LLC ( Filing fee $ 411, receipt number ACANDC-22904637.). Filed by Dave Kerpen, Mary Karlin, Eric Gale, Aaron Bubbico, Raymond Greenwell, Carol Ekarius, Blaise Aguirre, Jacqueline Winspear, Julen Etxabe, Paul Herman, John Ebert, Joshua Patrick, Robert Wettemann, Daniel Gumbiner, Jeannette Graulau, Owen Gutfreund, David Wolman, Oleksandr Maslov, Donald Firesmith, Stephen Diamond, Tony Rothman, Reyna Grande, Josephine Caust, Gordon Inkeles, Philippe Kruchten, Gene Cogorno, Mark Spragg, Bob Rosner, Marsha J. Means, Dawn Gilpin, Edward Pollack, Harvey Deutschendorf, Laura Gompertz, Andrew Hargreaves, Goldie Browning, Theodore Savas, Jeanne Marecek, Gary Lamberti, John Bair, Todd Shuster, Christine Carpenito, J. Dylan Yates, Robert McEntarffer, Jessa Crispin, David Rollins, Roger Dooley, Janet Sorensen, Elisabeth Lloyd, Jeff Carollo, Robert Bell, Joseph Kertes, Bettina Williford, Minxin Pei, Michelle Leder, Rachel Nuwer, Robert Ficociello, Richard Waters, Alexandra Berlina. (Attachments: # 1 Exhibit A - Plaintiffs' Works)(Brannen, Elizabeth) (Filed on 12/22/2026) (Entered: 12/22/2026)",
+        "summary": "Jacqueline Winspear and numerous co-plaintiffs filed a complaint against SpaceX Super Intelligence Corp., SpaceX Super Intelligence Holdings LLC, and SpaceX Super Intelligence LLC.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "490108131",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against SpaceX Super Intelligence Corp., SpaceX Super Intelligence Holdings LLC, SpaceX Super Intelligence LLC ( Filing fee $ 411, receipt number ACANDC-22904637.). Filed by Dave Kerpen, Mary Karlin, Eric Gale, Aaron Bubbico, Raymond Greenwell, Carol Ekarius, Blaise Aguirre, Jacqueline Winspear"
+          }
+        ]
+      }
+    ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75559468/winspear-v-spacex-super-intelligence-corp/",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-25",
     "discovered_date": "2026-12-23",
     "brief": {
-      "stage": "unknown",
-      "label": "Case record only",
-      "method": "metadata",
+      "label": "Complaint filed",
+      "stage": "newly_filed",
+      "method": "claude",
       "issue": "",
-      "development": "Winspear v. SpaceX Super Intelligence Corp. · December 22, 2026. Only the case record is available.",
-      "effect": "The caption and filing information identify the case.",
-      "limit": "The complaint and later filings are needed to assess the allegations and posture.",
-      "refs": [],
-      "focus": null,
-      "date": null,
-      "latest": null,
-      "count": 0,
-      "coverage": "limited",
+      "issue_refs": [],
+      "development": "Jacqueline Winspear and numerous co-plaintiffs filed a complaint against SpaceX Super Intelligence Corp., SpaceX Super Intelligence Holdings LLC, and SpaceX Super Intelligence LLC.",
+      "effect": "The complaint states the plaintiff’s allegations.",
+      "limit": "The docket description does not establish what conduct occurred or whether the claims have merit.",
+      "focus": "1",
+      "refs": [
+        "1"
+      ],
+      "date": "2026-12-22",
+      "latest": "2026-12-22",
+      "count": 1,
       "status_ref": null,
-      "issue_refs": []
+      "coverage": "limited"
     },
-    "plain_language_summary": "Winspear v. SpaceX Super Intelligence Corp. · December 22, 2026. Only the case record is available.",
+    "plain_language_summary": "Dec 22, 2026 · Jacqueline Winspear and numerous co-plaintiffs filed a complaint against SpaceX Super Intelligence Corp., SpaceX Super Intelligence Holdings LLC, and SpaceX Super Intelligence LLC.",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Case record only",
-      "why_it_matters": "The caption and filing information identify the case.",
-      "latest_change": "Winspear v. SpaceX Super Intelligence Corp. · December 22, 2026. Only the case record is available.",
-      "latest_meaningful_event": "Winspear v. SpaceX Super Intelligence Corp. · December 22, 2026. Only the case record is available.",
-      "latest_meaningful_event_date": null,
+      "current_posture": "Complaint filed",
+      "why_it_matters": "The complaint states the plaintiff’s allegations.",
+      "latest_change": "Jacqueline Winspear and numerous co-plaintiffs filed a complaint against SpaceX Super Intelligence Corp., SpaceX Super Intelligence Holdings LLC, and SpaceX Super Intelligence LLC.",
+      "latest_meaningful_event": "Jacqueline Winspear and numerous co-plaintiffs filed a complaint against SpaceX Super Intelligence Corp., SpaceX Super Intelligence Holdings LLC, and SpaceX Super Intelligence LLC.",
+      "latest_meaningful_event_date": "2026-12-22",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "unknown",
+      "procedural_stage": "newly_filed",
       "pending_motion_or_next_event": null,
       "related_cases": [],
       "confidence_level": "low",
       "missing_information": [
-        "The complaint and later filings are needed to assess the allegations and posture."
+        "The docket description does not establish what conduct occurred or whether the claims have merit."
       ],
-      "source_references": []
-    }
+      "source_references": [
+        {
+          "entry_number": "1",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "docket_last_checked": "2026-12-25"
   }
 ]
