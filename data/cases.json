@@ -527,7 +527,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73359710/tanzer-v-adobe-inc/",
     "last_updated": "2026-10-28",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "The complaint includes a jury demand.",
       "current_posture": "Discovery",
@@ -705,7 +705,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73352930/kwon-v-anthropic-pbc/",
     "last_updated": "2026-09-24",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Dismissal notice",
@@ -1761,7 +1761,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73061569/beaulier-v-microsoft-corporation/",
     "last_updated": "2026-08-27",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "The plaintiff filed a proposed class action.",
       "current_posture": "Dismissal briefing",
@@ -2263,7 +2263,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73145933/ted-entertainment-inc-v-apple-inc/",
     "last_updated": "2026-12-20",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -3276,7 +3276,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73339887/cruz-v-anthropic-pbc/",
     "last_updated": "2026-09-15",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay and scheduling · stay order recorded",
@@ -3464,7 +3464,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73294478/cognella-inc-v-anthropic-pbc/",
     "last_updated": "2026-09-19",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay and scheduling · stay order recorded",
@@ -3583,7 +3583,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73391100/david-vance-gardner-v-runway-ai-inc/",
     "last_updated": "2026-06-06",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Transfer received",
@@ -3753,7 +3753,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73314131/chicken-soup-for-the-soul-llc-v-anthropic-pbc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay proposed",
@@ -3875,7 +3875,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72344359/businessing-llc-v-runway-ai-inc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Consolidation ordered",
@@ -4077,7 +4077,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73328849/poseidon-wave-media-llc-v-suno-inc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Pleading schedule",
@@ -4996,7 +4996,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73284844/carreyrou-v-openai-inc/",
     "last_updated": "2026-10-31",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay under consideration",
@@ -5441,7 +5441,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73145732/ted-entertainment-inc-v-openai-inc/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Dismissal notice",
@@ -6309,7 +6309,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72492986/encyclopaedia-britannica-inc-v-openai-inc/",
     "last_updated": "2026-11-01",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Stay ordered · stay order recorded",
@@ -6360,8 +6360,7 @@
       "count": 87,
       "status_ref": "29",
       "coverage": "partial"
-    },
-    "docket_backlog": true
+    }
   },
   {
     "id": "tesseract-systems-llc-v-soundhound-inc",
@@ -6888,7 +6887,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73446028/american-federation-of-musicians-of-the-united-states-and-canada-v/",
     "last_updated": "2026-08-22",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Partial dismissal",
@@ -9112,7 +9111,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72502129/amazoncom-services-llc-v-perplexity-ai-inc/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -10395,7 +10394,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72384605/gracenote-media-services-llc-v-openai-foundation/",
     "last_updated": "2026-10-28",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-26",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Stay ordered · stay order recorded",
@@ -11962,7 +11961,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-26",
     "brief": {
       "label": "Coordinated proceedings",
       "stage": "motion_practice",
@@ -12351,7 +12350,7 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Copyright filing",
+    "procedural_posture": "Briefing",
     "parties": {
       "plaintiff": "EVOX PRODUCTIONS LLC, a Delaware limited liability company",
       "defendant": "Stability AI, Inc."
@@ -12470,30 +12469,96 @@
         "summary": "“ORDER by Judge Christina A. Snyder: granting 48 Non-Resident Attorney Jason A. Wietjes APPLICATION to Appear Pro Hac Vice on behalf of Defendant Hugging Face, Inc., designating Adam P. Daniels as local…”",
         "significance": "minor_update",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "111",
+        "date": "2026-12-21",
+        "raw_text": "REPLY In Support of Request for Judicial Notice filed by Defendant DeviantArt, Inc.. (Durham, Gina) (Entered: 12/21/2026)",
+        "summary": "Defendant DeviantArt, Inc. filed a reply in support of its request for judicial notice.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "490033539",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "111",
+            "quote": "REPLY In Support of Request for Judicial Notice filed by Defendant DeviantArt, Inc."
+          },
+          {
+            "ref": "110",
+            "quote": "REPLY In Support of NOTICE OF MOTION AND MOTION to Dismiss Counts 1, 2, 4 and 5 of Plaintiff's Complaint 72 filed by Defendant DeviantArt, Inc."
+          }
+        ]
+      },
+      {
+        "entry_number": "110",
+        "date": "2026-12-21",
+        "raw_text": "REPLY In Support of NOTICE OF MOTION AND MOTION to Dismiss Counts 1, 2, 4 and 5 of Plaintiff's Complaint 72 filed by Defendant DeviantArt, Inc.. (Durham, Gina) (Entered: 12/21/2026)",
+        "summary": "“REPLY In Support of NOTICE OF MOTION AND MOTION to Dismiss Counts 1, 2, 4 and 5 of Plaintiff's Complaint 72 filed by Defendant DeviantArt, Inc.. (Durham, Gina)”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "490033571",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "109",
+        "date": "2026-12-21",
+        "raw_text": "REPLY in Support NOTICE OF MOTION AND MOTION to Dismiss Complaint 70 filed by Defendants Stability AI Ltd, Stability AI US Services Corporation, Stability AI, Inc.. (Morgan, Shon) (Entered: 12/21/2026)",
+        "summary": "Defendants Stability AI Ltd, Stability AI US Services Corporation, and Stability AI, Inc. filed a reply in support of their motion to dismiss the complaint filed by plaintiff EVOX Productions LLC.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "490022445",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "109",
+            "quote": "REPLY in Support NOTICE OF MOTION AND MOTION to Dismiss Complaint 70 filed by Defendants Stability AI Ltd, Stability AI US Services Corporation, Stability AI, Inc.."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT Receipt No: ACACDC-42690155 - Fee: $405, filed by Plaintiff EVOX PRODUCTIONS LLC, a Delaware limited liability company."
+          }
+        ]
+      },
+      {
+        "entry_number": "108",
+        "date": "2026-12-21",
+        "raw_text": "REPLY in Support NOTICE OF MOTION AND MOTION to Dismiss Case 58 filed by Defendant Hugging Face, Inc.. (Wietjes, Jason) (Entered: 12/21/2026)",
+        "summary": "Hugging Face, Inc. filed a reply in support of its motion to dismiss the complaint filed by plaintiff EVOX PRODUCTIONS LLC.",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "490015050",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "108",
+            "quote": "REPLY in Support NOTICE OF MOTION AND MOTION to Dismiss Case 58 filed by Defendant Hugging Face, Inc.."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT Receipt No: ACACDC-42690155 - Fee: $405, filed by Plaintiff EVOX PRODUCTIONS LLC, a Delaware limited liability company."
+          }
+        ]
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/73569472/evox-productions-llc-a-delaware-limited-liability-company-v-stability-ai/",
-    "last_updated": "2026-09-17",
+    "last_updated": "2026-12-26",
     "discovered_date": "2026-07-06",
     "case_intelligence": {
-      "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Copyright filing",
-      "why_it_matters": "The copyright report identifies the area of dispute.",
-      "latest_change": "EVOX filed a complaint with four exhibits. The docket also records the opening of a copyright action.",
-      "latest_meaningful_event": "EVOX filed a complaint with four exhibits. The docket also records the opening of a copyright action.",
-      "latest_meaningful_event_date": "2026-07-02",
+      "case_theory": "The docket includes a copyright filing report.",
+      "current_posture": "Briefing",
+      "why_it_matters": "The filing presents a party’s position on an issue.",
+      "latest_change": "Defendant DeviantArt, Inc. filed a reply in support of its request for judicial notice.",
+      "latest_meaningful_event": "Defendant DeviantArt, Inc. filed a reply in support of its request for judicial notice.",
+      "latest_meaningful_event_date": "2026-12-21",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "newly_filed",
+      "procedural_stage": "motion_practice",
       "pending_motion_or_next_event": null,
       "related_cases": [],
       "confidence_level": "medium",
       "missing_information": [
-        "The exhibit titles do not identify which works or alleged uses are at issue."
+        "A reference to a motion in a brief does not say how the judge ruled."
       ],
       "source_references": [
         {
@@ -12503,30 +12568,48 @@
         {
           "entry_number": "11",
           "date": "2026-07-02"
+        },
+        {
+          "entry_number": "110",
+          "date": "2026-12-21"
+        },
+        {
+          "entry_number": "111",
+          "date": "2026-12-21"
         }
       ]
     },
-    "plain_language_summary": "Jul 2, 2026 · EVOX filed a complaint with four exhibits. The docket also records the opening of a copyright action.",
-    "docket_last_checked": "2026-12-22",
+    "plain_language_summary": "Dec 21, 2026 · Defendant DeviantArt, Inc. filed a reply in support of its request for judicial notice.",
+    "docket_last_checked": "2026-12-26",
     "brief": {
-      "label": "Copyright filing",
-      "stage": "newly_filed",
-      "method": "record",
-      "issue": "",
-      "issue_refs": [],
-      "development": "EVOX filed a complaint with four exhibits. The docket also records the opening of a copyright action.",
-      "effect": "The copyright report identifies the area of dispute.",
-      "limit": "The exhibit titles do not identify which works or alleged uses are at issue.",
-      "focus": "11",
-      "refs": [
-        "11",
-        "1"
+      "label": "Briefing",
+      "stage": "motion_practice",
+      "method": "claude",
+      "issue": "The docket includes a copyright filing report.",
+      "issue_refs": [
+        "11"
       ],
-      "date": "2026-07-02",
-      "latest": "2026-09-14",
-      "count": 14,
+      "development": "Defendant DeviantArt, Inc. filed a reply in support of its request for judicial notice.",
+      "effect": "The filing presents a party’s position on an issue.",
+      "limit": "A reference to a motion in a brief does not say how the judge ruled.",
+      "focus": "111",
+      "refs": [
+        "111",
+        "110"
+      ],
+      "date": "2026-12-21",
+      "latest": "2026-12-21",
+      "count": 18,
       "status_ref": null,
-      "coverage": "partial"
+      "coverage": "partial",
+      "background": {
+        "text": "EVOX filed a complaint with four exhibits. The docket also records the opening of a copyright action.",
+        "refs": [
+          "11",
+          "1"
+        ],
+        "date": "2026-07-02"
+      }
     }
   },
   {
@@ -15680,7 +15763,7 @@
       ]
     },
     "plain_language_summary": "Oct 23, 2026 · Microsoft asked to present oral argument on the book and news plaintiffs’ partial summary judgment motions in the coordinated litigation.",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-26",
     "brief": {
       "label": "Oral argument requested",
       "stage": "motion_practice",
@@ -16193,7 +16276,7 @@
       ]
     },
     "plain_language_summary": "Oct 19, 2026 · The Round Hill plaintiffs filed a dismissal notice naming two Bright Data entities and filed an amended complaint against Suno.",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-26",
     "brief": {
       "label": "Amended complaint",
       "stage": "motion_practice",
@@ -16682,7 +16765,7 @@
       ]
     },
     "plain_language_summary": "Oct 7, 2026 · Judge Tse issued an order concerning Neural AI’s motion to compel. OAI International filed a response to the order.",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-26",
     "brief": {
       "label": "Discovery order",
       "stage": "discovery",
@@ -16868,7 +16951,7 @@
       ]
     },
     "plain_language_summary": "Aug 31, 2026 · Neural AI filed a reply supporting its corrected request to enforce a subpoena served on Tesla as a third party.",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-26",
     "brief": {
       "label": "Subpoena briefing",
       "stage": "discovery",
@@ -16997,7 +17080,7 @@
       ]
     },
     "plain_language_summary": "Aug 20, 2026 · The clerk issued a summons to Arctic Wolf Networks in Taasera Licensing’s patent infringement action.",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-26",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -17533,7 +17616,7 @@
       ]
     },
     "plain_language_summary": "Sep 9, 2026 · Judge Stein stayed proceedings and deadlines in the wikiHow action pending summary judgment rulings in other cases in the multidistrict litigation.",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-26",
     "brief": {
       "label": "Stay ordered",
       "stage": "stayed",
@@ -17633,7 +17716,7 @@
       ]
     },
     "plain_language_summary": "Aug 23, 2026 · IOT Innovations listed six patent use charts in its complaint against Signify Netherlands, including a chart for reissue patent RE44,742.",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-26",
     "brief": {
       "label": "Patent complaint",
       "stage": "newly_filed",
@@ -19638,7 +19721,7 @@
       ]
     },
     "plain_language_summary": "Nov 24, 2026 · After allowing BTF IP Holdings to amend, Judge Koeltl directed the parties to submit a report on how discovery should proceed.",
-    "docket_last_checked": "2026-12-22",
+    "docket_last_checked": "2026-12-26",
     "brief": {
       "label": "Discovery planning",
       "stage": "discovery",
@@ -26998,7 +27081,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-22"
+    "docket_last_checked": "2026-12-26"
   },
   {
     "id": "abg-epe-ip-llc-v-anthropic-pbc",
@@ -33397,11 +33480,20 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "489752128",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "3",
+        "date": "2026-12-21",
+        "raw_text": "NOTICE by ASSOCIATED MUSIC PUBLISHERS, INC., Embassy Music Corporation, G. SCHIRMER, INC., MUSIC SALES CORPORATION d/b/a WISE MUSIC, THREE WISE BOYS MUSIC LLC, WISE BROTHERS MUSIC, LLC of Manual Lodging of Collective Exhibits C-F of the Complaint (Busch, Richard) (Filed on 12/21/2026) (Entered: 12/21/2026)",
+        "summary": "“NOTICE by ASSOCIATED MUSIC PUBLISHERS, INC., Embassy Music Corporation, G. SCHIRMER, INC., MUSIC SALES CORPORATION d/b/a WISE MUSIC, THREE WISE BOYS MUSIC LLC, WISE BROTHERS MUSIC, LLC of Manual Lodging of…”",
+        "significance": "minor_update",
+        "courtlistener_entry_id": "489983575",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75546638/music-sales-corporation-dba-wise-music-v-suno-inc/",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-26",
     "discovered_date": "2026-12-18",
     "brief": {
       "label": "Complaint filed",
@@ -33417,8 +33509,8 @@
         "1"
       ],
       "date": "2026-12-18",
-      "latest": "2026-12-18",
-      "count": 2,
+      "latest": "2026-12-21",
+      "count": 3,
       "status_ref": null,
       "coverage": "limited"
     },
@@ -33449,7 +33541,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-22"
+    "docket_last_checked": "2026-12-26"
   },
   {
     "id": "music-sales-corporation-d-b-a-wise-music-v-anthropic-pbc",

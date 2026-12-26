@@ -1,5 +1,55 @@
 [
   {
+    "case_id": "evox-productions-llc-a-delaware-limited-liability-company-v-stability-ai-inc",
+    "case_name": "EVOX PRODUCTIONS LLC, a Delaware limited liability company v. Stability AI, Inc.",
+    "entry_date": "2026-12-21",
+    "summary": "Defendant DeviantArt, Inc. filed a reply in support of its request for judicial notice.",
+    "significance": "minor_update",
+    "entry_number": "111",
+    "logged_at": "2026-12-26T18:10:20Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "evox-productions-llc-a-delaware-limited-liability-company-v-stability-ai-inc",
+    "case_name": "EVOX PRODUCTIONS LLC, a Delaware limited liability company v. Stability AI, Inc.",
+    "entry_date": "2026-12-21",
+    "summary": "“REPLY In Support of NOTICE OF MOTION AND MOTION to Dismiss Counts 1, 2, 4 and 5 of Plaintiff's Complaint 72 filed by Defendant DeviantArt, Inc.. (Durham, Gina)”",
+    "significance": "minor_update",
+    "entry_number": "110",
+    "logged_at": "2026-12-26T18:10:20Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "evox-productions-llc-a-delaware-limited-liability-company-v-stability-ai-inc",
+    "case_name": "EVOX PRODUCTIONS LLC, a Delaware limited liability company v. Stability AI, Inc.",
+    "entry_date": "2026-12-21",
+    "summary": "Defendants Stability AI Ltd, Stability AI US Services Corporation, and Stability AI, Inc. filed a reply in support of their motion to dismiss the complaint filed by plaintiff EVOX Productions LLC.",
+    "significance": "minor_update",
+    "entry_number": "109",
+    "logged_at": "2026-12-26T18:10:20Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "evox-productions-llc-a-delaware-limited-liability-company-v-stability-ai-inc",
+    "case_name": "EVOX PRODUCTIONS LLC, a Delaware limited liability company v. Stability AI, Inc.",
+    "entry_date": "2026-12-21",
+    "summary": "Hugging Face, Inc. filed a reply in support of its motion to dismiss the complaint filed by plaintiff EVOX PRODUCTIONS LLC.",
+    "significance": "minor_update",
+    "entry_number": "108",
+    "logged_at": "2026-12-26T18:10:20Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "music-sales-corporation-d-b-a-wise-music-v-suno-inc",
+    "case_name": "MUSIC SALES CORPORATION d/b/a WISE MUSIC v. Suno , Inc.",
+    "entry_date": "2026-12-21",
+    "summary": "“NOTICE by ASSOCIATED MUSIC PUBLISHERS, INC., Embassy Music Corporation, G. SCHIRMER, INC., MUSIC SALES CORPORATION d/b/a WISE MUSIC, THREE WISE BOYS MUSIC LLC, WISE BROTHERS MUSIC, LLC of Manual Lodging of…”",
+    "significance": "minor_update",
+    "entry_number": "3",
+    "logged_at": "2026-12-26T18:10:20Z",
+    "summary_method": "excerpt"
+  },
+  {
     "case_id": "beaulier-v-meta-platforms-inc",
     "case_name": "Beaulier v. Meta Platforms, Inc.",
     "entry_date": "2026-12-21",
